@@ -75,6 +75,10 @@
   "ko": "USB 없이 Windows 옆에 Linux 설치하기",
   "src": "Install Linux next to Windows without a USB stick"
  },
+ "Ash793318/windows-hardware-monitor": {
+  "ko": "CPU, GPU, RAM, SSD 온도, 팬 속도 및 시스템 성능을 모니터링하는 무료 오픈소스 Windows 하드웨어 모니터링 앱입니다.",
+  "src": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance."
+ },
  "AssassinCreator/steam-stash-value-report-card": {
   "ko": "터미널에서 Steam 보유 게임의 가치를 평가하고 공유용 카드로 출력합니다. 게임별, 시장별로 판매된 항목과 남은 항목을 보여줍니다. 계정 없이 사용하는 Windows 휴대용 빌드 하나로 제공됩니다.",
   "src": "Value your Steam stash in the terminal and print it as a share card: per game, per market, what sold and what sits. One Windows portable build, no account."
@@ -154,6 +158,10 @@
  "CodeSouvik/clion-standalone-enhancement": {
   "ko": "CLion 전체 설치 프로그램: 완전 독립형 설치본, 모든 기능 활성화",
   "src": "CLion full installer: complete standalone setup, all features activated"
+ },
+ "Codelab781/windows-clipboard-sync-manager": {
+  "ko": "기기 간 동기화, 클립보드 기록, 텍스트·이미지·파일 공유를 지원하는 무료 오픈소스 Windows 클립보드 관리자입니다.",
+  "src": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing."
  },
  "Comfy-Org/ComfyUI": {
   "ko": "가장 강력하고 모듈식인 확산 모델 GUI, API 및 백엔드(그래프/노드 인터페이스). 세계에서 가장 빠른 로컬 추론 엔진.",
@@ -455,6 +463,10 @@
   "ko": "Switch 게임을 iPhone/iPad에서 플레이하세요. 원클릭 macOS 앱, 터미널 불필요. | 그래픽 인터페이스로 원클릭 빌드하여 Switch 게임을 iPhone에 설치하며, 명령줄이 필요 없습니다. 본인의 게임을 가져오세요.",
   "src": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game."
  },
+ "Leaf82770/windows-mica-backdrop-customizer": {
+  "ko": "Win32 애플리케이션의 Mica, Acrylic 및 시스템 배경 효과를 사용자 지정할 수 있는 무료 Windows 11 데스크톱 앱입니다.",
+  "src": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications."
+ },
  "Lemxy/WinRust": {
   "ko": "Rust로 만든 Windows 셸 대체 프로그램: 작업 표시줄, 파일 관리자, NTFS 검색, 작업 관리자, 디스크 정리 도구를 포함합니다. 설치 파일은 exe 하나입니다.",
   "src": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."
@@ -482,6 +494,10 @@
  "Likely7/Veyra-NRVideo": {
   "ko": "DLSS 5로 PS5 GTA6를 120FPS로 구현합니다. 동영상, 이미지, 캡처 카드 소스를 실시간 미리보기로 지원하는 고급 Windows 비디오 플레이어 및 캡처 향상 도구입니다. AI 기반 초해상도, DLSS 5 이미지 향상, 프레임 생성을 결합해 차세대 시각 경험을 제공합니다.",
   "src": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience."
+ },
+ "Loris-593/notebook-fan-control-windows": {
+  "ko": "사용자 지정 냉각 프로필과 노트북 온도 관리를 지원하는 무료 오픈소스 Windows 노트북 팬 제어 소프트웨어입니다.",
+  "src": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management."
  },
  "Luk177Master/easy-worship-desktop": {
   "ko": "Easy-Worship 2026: 모든 기능이 활성화된 완전 독립형 데스크톱 설치본",
@@ -627,6 +643,10 @@
   "ko": "Windows에서 Roblox를 위한 경량 성능 유틸리티입니다. FPS를 높이고, 끊김을 해결하며, 입력 지연을 줄이고, 사용자 지정 프레임 제한을 허용합니다. 안전하고 오프라인에서 동작하며 오픈소스입니다.",
   "src": "Lightweight performance utility for Roblox on Windows. Boosts FPS, fixes stutter, reduces input lag, and allows custom frame limits. Safe, offline, and open-source"
  },
+ "Quill400/windows-image-viewer": {
+  "ko": "사진 탐색, 편집, 폴더 관리와 선택적 동영상 재생을 지원하는 빠르고 무료인 Windows 이미지 뷰어입니다.",
+  "src": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback."
+ },
  "QwenLM/qwen-code": {
   "ko": "터미널에서 동작하는 오픈소스 AI 코딩 에이전트",
   "src": "An open-source AI coding agent that lives in your terminal."
@@ -650,6 +670,10 @@
  "RikiyaT/lm_understand-logs": {
   "ko": "블로그 글 'LLM은 신경망 가중치를 이해하고 작성할 수 있다'의 실험 전체 로그",
   "src": "Complete logs of the experiments in the blog post 'LLMs can understand and write neural network weights'"
+ },
+ "Riven-639/windows-dwm-blur-glass-customizer": {
+  "ko": "Aero, Acrylic, Mica, 블러 및 투명 제목 표시줄 효과를 지원하는 무료 Windows 10·11 DWM 사용자 지정 도구입니다.",
+  "src": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects."
  },
  "Robbyant/lingbot-touch": {
   "ko": "범용 손재주 조작을 위한 이기종 촉각 표현 학습",
@@ -1403,6 +1427,10 @@
   "ko": "전문가용 사진 처리 워크플로를 위한 DxO PhotoLab 10 데스크톱 빌드",
   "src": "DxO PhotoLab 10 desktop build for professional photo processing workflows"
  },
+ "flint63-code/gitdesk-windows": {
+  "ko": "시각적 커밋 기록, 브랜치 관리, SSH, Git LFS 등을 지원하는 무료 오픈소스 Windows용 Git GUI 클라이언트입니다.",
+  "src": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more."
+ },
  "floci-io/floci": {
   "ko": "가볍고 푹신하며 언제나 무료 - AWS 로컬 에뮬레이터 대안",
   "src": "Light, fluffy, and always free - The AWS Local Emulator alternative"
@@ -1432,8 +1460,8 @@
   "src": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA"
  },
  "gary23w/f-ck_data_brokers": {
-  "ko": "사용자를 대신해 데이터 브로커에 옵트아웃 및 삭제 요청을 보내는 무료 오픈소스 Python 스크립트 fck_data_brokers.py",
-  "src": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+  "ko": "f*ck_data_brokers.py는 사용자를 대신해 데이터 브로커에게 수집 거부 및 삭제 요청을 보내는 무료 오픈소스 Python 스크립트입니다.",
+  "src": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
  },
  "getarcaneapp/arcane": {
   "ko": "누구나 쓸 수 있는 현대적인 Docker 관리 도구",
@@ -1542,6 +1570,10 @@
  "hoangsvit/google-ai": {
   "ko": "Windows와 macOS에서 Android, ADB, Frida, Google Play를 통해 Google AI Pro 혜택을 점검하는 터미널 도구입니다. 공유 Textual 대시보드는 Windows에서는 PowerShell/Python 런처를, macOS에서는 네이티브 Python 어댑터를 사용합니다.",
   "src": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS."
+ },
+ "hollow-445/windows-keyboard-manager": {
+  "ko": "사용자 지정 레이아웃, 프로그래밍 가능한 키, 레이어, 탭-홀드 동작을 지원하는 무료 오픈소스 Windows 키보드 리매핑 소프트웨어입니다.",
+  "src": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions."
  },
  "homeassistant-ai/ha-mcp": {
   "ko": "Claude, ChatGPT 등 다양한 AI 어시스턴트로 Home Assistant를 설정하고 자동화합니다.",
@@ -1694,6 +1726,10 @@
  "krisgfx9/Wireless-Device-Battery-Monitor": {
   "ko": "무선 마우스, 헤드셋, 키보드, 컨트롤러의 배터리 잔량을 Windows 10/11 작업 표시줄에 표시합니다. 가벼운 트레이 앱이며 제조사 소프트웨어가 필요 없습니다. Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox 및 블루투스 장치를 지원합니다.",
   "src": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices."
+ },
+ "leaf7684/windows-modern-media-player": {
+  "ko": "VLC 재생, 동영상 스트리밍, 자막, PIP(화면 속 화면)를 지원하는 무료 오픈소스 Windows 미디어 플레이어입니다.",
+  "src": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture."
  },
  "leanislizarzado/ibm-spss-desktop-suite": {
   "ko": "IBM SPSS Statistics 2026 독립 실행형 설치본(전체 기능 구성 포함)",
@@ -1859,6 +1895,10 @@
   "ko": "Switch 2 게임의 암호화되지 않은 romFS와 exeFS를 추출하는 도구",
   "src": "Tool to dump unencrypted romFS and exeFS for Switch 2 games"
  },
+ "mist-8659/windows-mouse-keyboard-sharing-kvm": {
+  "ko": "하나의 키보드와 마우스를 여러 Windows, macOS, Linux 컴퓨터에서 공유할 수 있는 무료 오픈소스 KVM 소프트웨어입니다.",
+  "src": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers."
+ },
  "mistralai/timestral": {
   "ko": "Mistral AI의 시계열 기반 모델 Timestral의 저장소",
   "src": "Repository for Timestral, the time-series foundation model by Mistral AI"
@@ -1872,8 +1912,8 @@
   "src": "Rust Google Drive direct downloader using pinned libaria2"
  },
  "mjmirza/app-store-compliance": {
-  "ko": "App Store와 Google Play 심사 반려를 미리 피하세요. 125개의 반려 사례와 해결법을 정리한 플레이북과 제출 전 점검 도구, 개인정보 매니페스트 및 데이터 안전성 점검, 117개의 추적 마감일(EU AI Act, DSA, COPPA, 연령 관련 법规 등), AI 코딩 에이전트용 스킬을 제공합니다.",
-  "src": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents."
+  "ko": "앱 스토어와 구글 플레이의 흔한 심사 거절을 피하세요. 128가지 거절 사례와 해결법을 정리한 플레이북과 제출 전 점검 도구, 개인정보 매니페스트 및 데이터 안전성 점검, 117개 추적 마감일(EU AI Act, DSA, COPPA, 연령 관련 법규), AI 코딩 에이전트용 스킬을 제공합니다.",
+  "src": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents."
  },
  "mksglu/context-mode": {
   "ko": "코딩 에이전트의 컨텍스트 창에 도구 출력이 들어가지 않도록 하는 무료 로컬 플러그인입니다. 샌드박스와 SQLite FTS5 검색을 제공하며, 컨텍스트에 들어가는 바이트를 99% 줄입니다. Claude Code, Codex, Pi, OpenCode, Gemini CLI, Copilot CLI 등 4개 에이전트를 더 지원합니다. 텔레메트리 없음.",
@@ -1966,6 +2006,10 @@
  "nkjDSLcvanv/antigravity-codex-theme": {
   "ko": "Google Antigravity용 Codex 스타일 밝은/어두운 테마로, 간체 중국어 인터페이스, 실시간 세션 상태, 턴별 토큰 통계를 제공합니다. 테마, 한국어화(汉化) 및 토큰 통계 모듈은 필요에 따라 설치하고 수정할 수 있습니다. Antigravity 설치 파일 자체는 수정하지 않습니다. 오른쪽 사이드 질문(Side Question)과 SSH 원격 세션을 지원합니다.",
   "src": "Google Antigravity 的 Codex 风格浅色与深色主题，提供简体中文界面、实时会话状态和每轮 Token 统计。主题、汉化和Token统计模块可按需安装与修改。全程不修改 Antigravity 安装包本体文件。支持右侧旁路提问（Side Question）与 SSH Remote 远端会话。"
+ },
+ "nocta1554/windows-video-downloader-gui": {
+  "ko": "yt-dlp 기반으로 YouTube 및 1,000개 이상의 웹사이트에서 동영상을 내려받을 수 있는 무료 오픈소스 Windows 동영상 다운로더 GUI입니다.",
+  "src": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp."
  },
  "nodejs/node": {
   "ko": "Node.js JavaScript 런타임 ✨🐢🚀✨",
@@ -2130,6 +2174,10 @@
  "qianyiai/kurocat": {
   "ko": "KuroCat — 무료 오픈소스 3D/2D 데스크톱 타이핑 고양이 & AI 코딩 동반자 (Bongo Cat 대안 · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS 지원 · Win/Mac/Linux/Android)｜오픈소스 3D 데스크톱 타이핑 검은 고양이 및 AI 동반자",
   "src": "KuroCat — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜开源3D桌面打字小黑猫与AI伴侣"
+ },
+ "quartzdev666/windows-pdf-editor": {
+  "ko": "PDF 페이지를 병합, 분할, 회전, 자르기, 순서 변경 및 정리할 수 있는 시각적 인터페이스의 무료 오픈소스 Windows PDF 편집기입니다.",
+  "src": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface."
  },
  "quer3q/kraken-mount": {
   "ko": "PKG, 폴더 덤프, zstd 및 lz4를 지원하는 미니멀한 PS5 게임 마운터",
