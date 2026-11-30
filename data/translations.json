@@ -539,6 +539,10 @@
   "ko": "IObit Uninstaller Pro입니다. Windows 10/11에서 프로그램을 완전히 제거하고, 잔여 파일을 정리하며, 브라우저 플러그인을 관리하는 제거 유틸리티입니다.",
   "src": "IObit Uninstaller Pro - software uninstallation utility for complete program removal, leftover file cleanup and browser plugin management on Windows 10/11"
  },
+ "Moh4696/inkworks-skill": {
+  "ko": "Inkworks: 공학 도면처럼 그려지는 인터랙티브 3D 작동 원리 페이지를 만드는 에이전트 스킬입니다",
+  "src": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet."
+ },
  "Motionsites-AI/claude-skill": {
   "ko": "무료 Claude 스킬: Claude가 수상작 수준의 영화적인 랜딩 페이지를 만들도록 합니다. MotionSites 제작.",
   "src": "Free Claude skill: make Claude build award-level, cinematic landing pages. By MotionSites."
@@ -655,6 +659,10 @@
   "ko": "x64 Windows에서 Xbox Series X|S 소프트웨어를 정적 재컴파일하는 연구 프로젝트입니다. 소스에서 직접 빌드한 CPU 및 GPU 테스트를 포함합니다. 전체 게임 시작은 검증되지 않았습니다.",
   "src": "Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified."
  },
+ "Red2076-arch/waifu2x-image-upscaler-windows": {
+  "ko": "Vulkan GPU 가속과 ncnn 신경망을 활용한 Windows용 무료 AI 이미지 업스케일러 및 사진 노이즈 제거 도구입니다",
+  "src": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks."
+ },
  "Renhuai123/ziwei-doushu": {
   "ko": "《天纪》 체계를 기반으로 한 오픈소스 자미두수 배반 엔진. 완전한 배반 알고리즘, 사화 시스템, 격국 지식 베이스, 고전 원문 데이터를 포함합니다.",
   "src": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据"
@@ -664,8 +672,8 @@
   "src": "岛仔 Daozai：Rust 构建的 Windows 桌面信息岛。音乐歌词、邮件验证码、日程提醒、待办与 AI 额度，让重要信息轻轻出现在屏幕顶部。"
  },
  "Reukix/Reloc": {
-  "ko": "로컬 루프백을 통해 동작하는 iOS 액세서리 수준 위치 시뮬레이터(iAP2 / MFi-v3 / NMEA)",
-  "src": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)"
+  "ko": "iOS 액세서리 수준의 위치 시뮬레이터(iAP2 / MFi-v3 / NMEA)",
+  "src": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
  },
  "RikiyaT/lm_understand-logs": {
   "ko": "블로그 글 'LLM은 신경망 가중치를 이해하고 작성할 수 있다'의 실험 전체 로그",
@@ -903,6 +911,10 @@
   "ko": "무료 혜택과 정보 자원 통합 레이더: 100여 개 소스를 정기적으로 수집하고, AI 2차 검토로 가짜 혜택을 걸러내며, 획득 방식별(추첨/체험/홍보)로 분류하고 텔레그램으로 즉시 알림을 보냅니다.",
   "src": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送"
  },
+ "ZiZc3/VI-Patch": {
+  "ko": "PS5용 VI 패치",
+  "src": "VI patches for PS5"
+ },
  "ZigZagBoi1/ScarlettPort": {
   "ko": "Xbox Series X|S 타이틀용 네이티브 PC 포팅 레이어. 게임의 x64 코드는 CPU에서 실행되고, RDNA2 GPU 코드는 사용자의 그래픽카드에 맞게 재컴파일됨. 게임 파일은 직접 준비해야 함.",
   "src": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files."
@@ -1099,6 +1111,10 @@
   "ko": "Blender용 다중 공급자 AI 코파일럿 허브: OpenAI, Anthropic Claude, Google Gemini, OpenRouter, OpenCode Zen, Ollama 및 사용자 지정 엔드포인트를 저장된 연결 하나로 묶어 사용합니다. 감독형 장면 도구 27종과 내장 MCP 서버를 제공합니다. · blender-ai-copilot-hub · blender · blender 3d · blender addon · blender plugin · blender extension",
   "src": "A multi-provider AI copilot hub for Blender—bring OpenAI, Anthropic Claude, Google Gemini, OpenRouter, OpenCode Zen, Ollama and custom endpoints into one hub of saved connections, with 27 supervised scene tools and a built-in MCP server. · blender-ai-copilot-hub · blender · blender 3d · blender addon · blender plugin · blender extension"
  },
+ "beautifulrem/tdl-next": {
+  "ko": "Rust로 작성된 빠르고 이어받기를 지원하는 텔레그램 다운로더, 업로더 및 내보내기 도구입니다. 명령줄 도구와 전체 화면 TUI를 제공합니다",
+  "src": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI."
+ },
  "beenuar/AiSOC": {
   "ko": "오픈소스 AI 보안 관제센터(SOC): 경보 통합, LLM 에이전트 기반 트리아지, MITRE ATT&CK 조사, 그리고 에이전트의 모든 단계를 재현 가능하게 기록하는 의사결정 원장을 제공합니다. 직접 호스팅할 수 있으며 API 키 없이 실행되고 MIT 라이선스입니다. Claude, Cursor, Continue용 MCP 서버를 포함합니다.",
   "src": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue."
@@ -1258,6 +1274,10 @@
  "daviddevhq98y8/monster-hunter-wilds-reframework": {
   "ko": "Monster Hunter Wilds REFramework + 몬스터 HP 바, 왕관 및 DPS 오버레이 모드 — 미리 빌드된 Windows 10/11 x64 릴리스 다운로드. 키워드: monster hunter wilds, mhwilds, 모드, 치트, 트레이너, reframework, 세이브 편집기, DPS 오버레이.",
   "src": "Monster Hunter Wilds REFramework + Monster HP Bar, Crown & DPS Overlay Mod — Download prebuilt Windows 10/11 x64 release. Keywords: monster hunter wilds, mhwilds, monster hunter wilds mods, monster hunter wilds cheat, monster hunter wilds trainer, reframework, mhwilds save editor, mhwilds dps overlay."
+ },
+ "dazacode/vilauncher": {
+  "ko": "VIPortLive 팀의 VILauncher: 커뮤니티 게임 프로젝트를 설치, 업데이트하고 실행합니다. 게임 빌드는 직접 준비해야 합니다",
+  "src": "VILauncher by the VIPortLive team: install, update and play community game projects. You bring your own game build."
  },
  "debpalash/VoiceStudio": {
   "ko": "VoiceStudio는 오픈소스이자 완전 로컬에서 동작하는 ElevenLabs 대안입니다. 음성 복제, 음성 디자인, 영상 더빙, 받아쓰기, 전사, 오디오북 제작을 646개 언어로 지원합니다.",
@@ -1758,6 +1778,10 @@
  "lightseekorg/tokenspeed": {
   "ko": "TokenSpeed는 빛의 속도에 가까운 LLM 추론 엔진입니다.",
   "src": "TokenSpeed is a speed-of-light LLM inference engine."
+ },
+ "linjiejim/ohmwork": {
+  "ko": "인터랙티브 전자회로 교실: 직접 만지며 조작할 수 있는 시뮬레이션으로 회로를 배우는 공간 (交互式电子电路学堂)",
+  "src": "交互式电子电路学堂：用可以动手拨弄的仿真学电路"
  },
  "linknimiball1974/ai-texture-forge": {
   "ko": "Blender용 AI 기반 텍스처 제작 도구로, 텍스트 프롬프트를 로컬 또는 클라우드 디퓨전 모델로 이음새 없는 PBR 재질, 컨셉 아트, 씬 전체 투영으로 바꾸며 Windows에서 3D 뷰포트 안에서 바로 동작합니다. · dream textures · dream textures blender · dream textures addon · dream textures ai · dream textures seamless · dream textures pbr",
@@ -2363,6 +2387,10 @@
   "ko": "고등학생을 위한 무료 인터랙티브 3D 과학 수업 · 통장 실험실 · https://lab.tongjiang.app",
   "src": "Free interactive 3D science lessons for high school · 铜匠实验室 · https://lab.tongjiang.app"
  },
+ "sol1560/Captae": {
+  "ko": "macOS, Windows, Linux용 로컬 미디어 다운로더 및 라이브러리로, 브라우저 확장 프로그램과 AI 어시스턴트용 MCP 서버를 제공합니다",
+  "src": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+ },
  "solana-classic/solana-classic": {
   "ko": "재미를 되찾자. 아트, NFT, 밈과 그 커뮤니티에 초점을 맞춘 오픈소스 SVM 블록체인 개발 프로젝트. 실험용 테스트넷이 공개되었습니다.",
   "src": "Bring back the fun. Open-source SVM blockchain development focused on art, NFTs, memes and their communities. Experimental testnet live."
@@ -2406,6 +2434,10 @@
  "stackedlol/ascii-sharks": {
   "ko": "TypeScript로 만든 ascii shark 컴포넌트",
   "src": "ascii shark components in typescript"
+ },
+ "stellarr-studio/kelvaroq": {
+  "ko": "Windows x64용으로 Rust로 개발한 실험적 Xbox Series 호환성 런타임입니다",
+  "src": "Experimental Xbox Series compatibility runtime for Windows x64, built in Rust."
  },
  "stormydayy/halo-overlay": {
   "ko": "실시간 대화를 위한 경량 오픈소스 AI 오버레이. 듣고, 보고, 제안합니다.",
