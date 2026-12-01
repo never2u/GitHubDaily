@@ -36,8 +36,8 @@
   "src": "EL2 hypervisor and toolchain that boots macOS on the ASUS A16 (Snapdragon X2 Elite), with an Adreno Metal/IOGPU stack"
  },
  "AgriciDaniel/claude-seo": {
-  "ko": "Claude Code용 범용 SEO 스킬. 기술 SEO, E-E-A-T, 스키마, GEO/AEO, 에이전트 준비도(Lighthouse Agentic Browsing, WebMCP, llms.txt), 백링크, 로컬 SEO, 이커머스, 국제 SEO, Google API, PDF/Excel 보고서를 다루는 26개 하위 스킬과 19개 하위 에이전트를 제공합니다. 실시간 SEO 데이터를 위한 선택형 확장 9개 포함.",
-  "src": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data."
+  "ko": "Claude Code용 범용 SEO 스킬. 기술 SEO, E-E-A-T, 스키마, GEO/AEO, 에이전트 준비도(Lighthouse Agentic Browsing, WebMCP, llms.txt), 백링크, 로컬 SEO, 이커머스, 국제 SEO, Google API, PDF/HTML/Excel 보고서 작성을 다루는 29개 하위 스킬과 20개 하위 에이전트를 포함합니다. 실시간 SEO 데이터를 위한 선택형 확장 기능 11개가 있습니다.",
+  "src": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data."
  },
  "Ahmet-Dedeler/awesome-gta6-reverse-engineering": {
   "ko": "오픈소스 GTA VI(GTA 6) 리버스 엔지니어링 도구 큐레이션 목록입니다. RAGE 9 / RPF9 아카이브 탐색기, TTPF 텍스처 및 ADAT/AWC 오디오 디코더, 포맷 문서, Xbox Series / PS5 변환 계층을 포함합니다.",
@@ -207,6 +207,10 @@
   "ko": "강산시서 · 중국 역사 인터랙티브 지도 타임라인 (기원전 403년 – 현재) | 18개 왕조, 198개 영토 스냅샷, 고대부터 현대까지의 지명 계보와 고전 시 노선을 담은 중국 역사 인터랙티브 지도",
   "src": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 198 territory snapshots, ancient-to-modern place genealogy & classical poetry routes"
  },
+ "Delta-0126/unity-game-modding-framework": {
+  "ko": "Windows에서 Mono, IL2CPP, XNA 및 .NET 게임을 위한 무료 오픈소스 Unity 게임 모드 로더 및 플러그인 프레임워크.",
+  "src": "Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows."
+ },
  "DenisSergeevitch/ex-ussr-kinship-research": {
   "ko": "구소련 지역의 교회 기록, 민사, 군사, 강제 이주 및 탄압 기록을 다루는 증거 중심 족보 스킬(Codex, Claude Code용). 사용자의 언어로 응답합니다.",
   "src": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language."
@@ -286,6 +290,10 @@
  "FlashML-org/FreeToken": {
   "ko": "FreeToken은 데이터센터급 모델 서빙을 데스크톱으로 가져옵니다. 대규모 모델을 로컬에서 빠르고 효율적으로 실행하세요.",
   "src": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently."
+ },
+ "Forge2104/subnautica-multiplayer-mod": {
+  "ko": "Windows에서 협동 수중 탐험, 공유 기지, 차량, 생존을 지원하는 무료 오픈소스 Subnautica 멀티플레이어 모드.",
+  "src": "Free open-source Subnautica multiplayer mod for cooperative underwater exploration, shared bases, vehicles and survival on Windows."
  },
  "FrigadeHQ/yogurt": {
   "ko": "내 컴퓨터에만 저장되는 개인용 AI 회의록 도구입니다. Mac, Windows, Linux용 무료 오픈소스 Granola 대안입니다.",
@@ -451,6 +459,10 @@
   "ko": "Steal My Bitcoin 챌린지의 공개 릴리스",
   "src": "A public release of the Steal My Bitcoin challenge"
  },
+ "Kite725/doom-engine-windows": {
+  "ko": "OpenGL 및 Vulkan 렌더링, 고급 모딩과 스크립팅을 지원하는 Windows용 무료 오픈소스 DOOM 엔진 포트.",
+  "src": "Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support."
+ },
  "Kruk2/jasna": {
   "ko": "영상 복원 도구",
   "src": "Video restoration tool"
@@ -598,6 +610,10 @@
  "Nutlope/hallmark": {
   "ko": "Claude Code, Cursor, Codex를 위한 AI 슬롭(저품질 AI 결과물)을 배제한 디자인 스킬",
   "src": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
+ },
+ "Nwflower/Reims-Go": {
+  "ko": "Windows용 휴대용 GPU 가속 macOS VM 런처. X86 Windows 플랫폼에서 그래픽 가속을 갖춘 macOS 가상 머신을 실행합니다.",
+  "src": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
  },
  "OpenBMB/MiniCPM-OCR": {
   "ko": "정확도 평가 기능을 갖춘 빠르고 정확한 OCR.",
@@ -850,6 +866,10 @@
  "WerewolfEmuHub/Gemini-Config-Checker-": {
   "ko": "체인 리전 스캐너: Google AI Studio와 Gemini에 접속할 수 있는 프록시 설정을 찾아줍니다(로그인된 브라우저 확인, DPI 차단 우회, Windows/macOS/Linux/Android 지원)",
   "src": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
+ },
+ "Willow-01409/windows-handheld-gaming-companion": {
+  "ko": "자이로 컨트롤, 게임패드 매핑, 컨트롤러 프로필, 성능 도구를 갖춘 Windows용 무료 오픈소스 휴대용 게임 유틸리티.",
+  "src": "Free open-source Windows handheld gaming utility with gyro controls, gamepad mapping, controller profiles and performance tools."
  },
  "WindGatorRise37/Gemini-Config-Checker-": {
   "ko": "체인 리전 스캐너: Google AI Studio와 Gemini에 접속할 수 있는 프록시 설정을 찾아줍니다(로그인된 브라우저 확인, DPI 차단 우회, Windows/macOS/Linux/Android 지원)",
@@ -1383,6 +1403,10 @@
   "ko": "오픈소스 Grok Bot 대안. 원하는 모델과 샌드박스를 직접 선택할 수 있습니다.",
   "src": "Open-source Grok Bot alternative. Choose your own model and sandbox."
  },
+ "elkar84/openxcom-windows-strategy-game": {
+  "ko": "턴제 전투, 전술 임무, 모드 지원을 갖춘 무료 오픈소스 X-COM UFO Defense 및 Terror from the Deep 리메이크.",
+  "src": "Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-based combat, tactical missions and mod support."
+ },
  "elvarofficial/teardown": {
   "ko": "어떤 기기든 분해해 볼 수 있는 3D 시뮬레이터로 바꿔주는 Claude Code 스킬",
   "src": "A Claude Code skill that turns any machine into a 3D simulator you can take apart"
@@ -1440,8 +1464,8 @@
   "src": "Blender AI MCP Suite is an AI assistant and built-in Model Context Protocol MCP server for Blender that turns plain-language briefs into inspected, approved and reversible 3D scene operations — with a visual Studio workspace, multi-agent teams, 21+ scene tools and your choice of AI models. · blender ai mcp suite · blender ai mcp · ai for blender"
  },
  "firecrawl/firecrawl": {
-  "ko": "에이전트를 더 똑똑하게 만들어 주는 지식 인프라. 하나의 API로 550개 이상의 데이터 제공처를 검색하고, 스크랩하고, 접근할 수 있습니다.",
-  "src": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
+  "ko": "Firecrawl은 에이전트를 더 똑똑하게 만드는 지식 인프라입니다. 에이전트를 웹과, 그 밖의 모든 것을 담은 라이브러리인 Alexandria에 연결해 줍니다.",
+  "src": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
  },
  "flgomes/dxo-photolab-10-desktop": {
   "ko": "전문가용 사진 처리 워크플로를 위한 DxO PhotoLab 10 데스크톱 빌드",
@@ -2008,8 +2032,8 @@
   "src": "Seven AI advisors (Bezos, Paul Graham, Hormozi, Gary Vee, Dan Martell, Gino Wickman, Buffett) debate your business decision in Claude Code, live around a table."
  },
  "nexu-io/opengame": {
-  "ko": "The Super Game Agent — AI 에이전트를 위한 Unity이자 Unreal이며, 바이럴 게임 100여 종을 리믹스할 수 있습니다. 20개 이상의 코딩 에이전트(Claude Code, Codex, DeepSeek 등)를 풀스택 AI 게임 스튜디오로 바꾸고, 3D 및 미니 게임을 만들어 위챗(微信), 더우인(抖音), TikTok, Telegram, itch.io 등에 배포하세요.",
-  "src": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more."
+  "ko": "슈퍼 게임 에이전트 — AI로 첫 10만 달러짜리 게임을 출시하세요. 20개 이상의 코딩 에이전트(Claude Code, Codex, DeepSeek)용 Unity 및 Unreal 지원, 리믹스할 수 있는 100개 이상의 바이럴 게임을 제공합니다. 3D 및 미니 게임을 TapTap, WeChat(위챗, 微信), Douyin(더우인, 抖音), Telegram, itch.io에 배포하고, 9개 네트워크(AppLovin, Meta, TikTok 등)에 플레이 가능한 광고를 게재할 수 있습니다.",
+  "src": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
  },
  "nginx/nginx": {
   "ko": "NGINX 오픈 소스 공식 저장소.",
@@ -2246,6 +2270,10 @@
  "react/react": {
   "ko": "웹과 네이티브 사용자 인터페이스를 위한 라이브러리입니다.",
   "src": "The library for web and native user interfaces."
+ },
+ "readmet3xt-lab/foxhound": {
+  "ko": "NVIDIA RTX에 맞춰 조정한 Xbox Series 호환 계층 포크: DLSS Super Resolution 및 프레임 생성 지원, Series X 프로필에서 네이티브 1440p, 끊김 현상 감소. 게임 사본은 직접 준비해야 합니다.",
+  "src": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title."
  },
  "reason-machines/reason-network": {
   "ko": "Reason Network: 팀의 코딩 에이전트들이 서로 소통하게 합니다. `reason network`의 핵심 엔진입니다.",
@@ -2650,6 +2678,10 @@
  "wisemeadowlarkspike/Gemini-Config-Checker-": {
   "ko": "체인 리전 스캐너: Google AI Studio와 Gemini에 접속할 수 있는 프록시 설정을 찾아줍니다(로그인된 브라우저 확인, DPI 차단 우회, Windows/macOS/Linux/Android 지원)",
   "src": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
+ },
+ "wispbyte-28/mesh-network-vpn-windows": {
+  "ko": "안전한 P2P 네트워킹, 가상 LAN, 프라이빗 SD-WAN 연결을 위한 Windows용 무료 오픈소스 메시 VPN.",
+  "src": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity."
  },
  "woniuniuniu/dsh-media-desk": {
   "ko": "DeepSeek Harness(DeepSeek 하네스) 자미디어 작업대 플러그인: 한 문장으로 영감을 기록하고 대본, 커버, 삽화, 분경을 한 번에 생성합니다",
