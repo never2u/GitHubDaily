@@ -665,37 +665,41 @@
    "subheadline": "계정도 인증 토큰도 기능 제한도 없는 '가볍고 폭신한' 개발·테스트용 AWS 대체재"
   },
   "google-labs-code/stitch-skills": {
-   "date": "2026-11-24",
-   "headline": "구글 스티치, 코딩 에이전트용 스킬 라이브러리 공개",
+   "date": "2026-12-03",
+   "headline": "구글 스티치 디자인을 에이전트 스킬로 연결",
    "highlights": [
-    "Agent Skills 오픈 표준을 따르는 스티치 전용 스킬·플러그인 모음",
-    "design, build, utilities 세 플러그인으로 구성",
-    "Codex, Antigravity, Gemini CLI, Claude Code, Cursor 지원, OpenCode는 수동 설치",
-    "모든 스킬에 Stitch MCP 서버 설정이 선행되어야 함",
-    "검증, 데이터 분리, 디자인 생성 등 새 스킬 기여 환영"
+    "스킬 16개를 stitch-design, stitch-build, stitch-utilities 3개 플러그인으로 구성",
+    "Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, OpenCode 등 다수 에이전트 호환",
+    "npx skills와 npx plugins로 설치하고, 에이전트에 프롬프트를 붙여 넣는 방식도 지원",
+    "스킬 간 의존성이 있어 선택 설치 시 필요한 스킬을 함께 설치해야 함",
+    "공식 지원 제품이 아니며 구글 취약점 보상 프로그램 대상도 아님"
    ],
    "image": null,
-   "image_caption": "구글 스티치 MCP 서버와 연동되는 Stitch Design Skills 저장소의 대표 이미지",
-   "lead": "google-labs-code가 공개한 'stitch-skills'는 구글 스티치(Stitch)의 MCP 서버와 함께 쓰도록 만든 에이전트 스킬 라이브러리입니다. Agent Skills 오픈 표준을 따라 여러 코딩 에이전트에서 같은 스킬을 활용할 수 있습니다.",
+   "image_caption": "구글 스티치 MCP와 코딩 에이전트를 잇는 stitch-skills 저장소",
+   "lead": "stitch-skills는 구글 스티치(Stitch)의 MCP 서버와 함께 쓰도록 만든 Agent Skills 라이브러리입니다. Agent Skills 오픈 표준을 따라 Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, OpenCode 등 여러 코딩 에이전트에서 사용할 수 있습니다.",
    "sections": [
     {
-     "heading": "무엇인가: 스티치를 위한 에이전트 스킬 모음",
-     "text": "저장소는 Stitch Design Skills라는 이름으로, 구글 스티치용 에이전트 스킬과 플러그인을 한데 묶었습니다. 주 언어는 TypeScript입니다. 각 스킬은 Agent Skills 오픈 표준의 파일 구조를 따르며, Codex, Antigravity, Gemini CLI, Claude Code, Cursor와 호환됩니다. OpenCode는 수동 설치 방식으로 지원합니다."
+     "heading": "무엇인가: 스티치를 위한 스킬 모음",
+     "text": "이 저장소는 구글 스티치용 에이전트 스킬과 플러그인을 모아 둔 프로젝트입니다. 스킬 16개를 stitch-design, stitch-build, stitch-utilities 세 개의 스킬 전용 플러그인으로 묶었습니다. stitch-design은 스티치 안에서 디자인을 만들고 관리하고 최적화하는 핵심 워크플로를, stitch-build는 스티치 디자인에서 코드 생성, 프레임워크 연동, 에셋 컴파일을 맡습니다. stitch-utilities는 프롬프트 개선, 디자인 명세 생성, 디자인 표준 적용을 돕는 보조 도구입니다. 저장소 주 언어는 TypeScript입니다."
     },
     {
-     "heading": "어떻게 구성되나: 세 갈래 플러그인",
-     "text": "플러그인은 세 가지입니다. `stitch-design`은 스티치 안에서 디자인을 만들고 관리하고 최적화하는 핵심 워크플로를 담당합니다. `stitch-build`는 스티치 디자인에서 코드 생성, 프레임워크 연동, 에셋 컴파일을 맡습니다. `stitch-utilities`는 프롬프트 개선, 디자인 명세 생성, 디자인 표준 적용을 돕는 보조 도구입니다."
+     "heading": "사용 방법: MCP 연결부터 설치까지",
+     "text": "사용하려면 먼저 스티치 MCP 서버(https://stitch.googleapis.com/mcp)가 필요합니다. stitch.withgoogle.com의 Settings → API Keys에서 API 키를 만들거나 OAuth, 구글 클라우드 인증을 쓸 수 있습니다. 이후 에이전트별 설정 파일에 stitch MCP 서버를 추가합니다. Antigravity는 ~/.gemini/config/mcp_config.json, Codex는 ~/.codex/config.toml, Cursor는 ~/.cursor/mcp.json, VS Code와 GitHub Copilot은 .vscode/mcp.json을 씁니다. Claude Code는 claude mcp add 명령을 사용합니다. README는 API 키를 git에 커밋하지 말고 전역 설정이나 환경 변수에 보관하라고 당부합니다."
     },
     {
-     "heading": "설치 방법: 전체 설치와 선택 설치",
-     "text": "README는 플러그인 일괄 설치를 권장합니다. Codex에서는 CLI 또는 UI의 Settings → Plugin Marketplaces → Add 메뉴로 마켓플레이스를 등록한 뒤 필요한 플러그인을 고를 수 있습니다. CLI에서 `--sparse` 플래그를 쓰면 지정한 경로만 내려받아 더 빠르게 복제할 수 있고, 생략하면 저장소 전체를 가져옵니다. 필요한 스킬만 골라 설치할 수도 있지만, 스킬 간 의존성이 있어 필요한 항목을 함께 포함해야 합니다."
+     "heading": "설치 방식: 프롬프트 한 줄 또는 CLI",
+     "text": "가장 쉬운 방법은 코딩 에이전트에 설치 요청 프롬프트를 붙여 넣는 것입니다. 전역 설치와 워크스페이스 단위 설치 중에서 고를 수 있고, 특정 플러그인 묶음만 요청할 수도 있습니다. CLI로는 npx skills로 스킬을 설치하거나, npx plugins로 플러그인 묶음을 설치할 수 있습니다. 후자는 claude-code, cursor, codex, github-copilot, vscode, grok, kimi를 대상으로 합니다. Antigravity는 아직 npx plugins를 지원하지 않아 npx skills 명령이나 agy 플러그인 방식을 써야 합니다. Codex는 자체 플러그인 마켓플레이스에 등록해 설치할 수도 있습니다."
     },
     {
-     "heading": "알아둘 점: MCP 서버와 OpenCode 주의사항",
-     "text": "모든 스킬은 에이전트 환경에 Stitch MCP 서버가 설정되어 실행 중이어야 동작합니다. OpenCode는 `npx plugins`나 `npx skills`, Codex·Claude 마켓플레이스 구조를 쓰지 않으므로 스킬 폴더를 직접 복사하고 `opencode.json`에 원격 MCP 항목을 추가해야 합니다. 이때 스킬의 `name`은 소문자 kebab-case이면서 디렉터리 이름과 일치해야 해서, `stitch::…` 형태의 이름은 변경이 필요합니다. 또한 이 프로젝트는 구글이 공식 지원하는 제품이 아니며 구글 오픈소스 취약점 보상 프로그램 대상도 아닙니다."
+     "heading": "주의할 점: 의존성과 OpenCode 이름 규칙",
+     "text": "스킬끼리 의존 관계가 있다는 점은 유의할 대목입니다. 예를 들어 stitch::code-to-design은 stitch::extract-static-html, stitch::extract-design-md, stitch::upload-to-stitch를 연쇄 호출하므로 일부만 설치한다면 필요한 의존 스킬을 모두 포함해야 합니다. OpenCode는 skill name이 소문자 kebab-case이고 디렉터리 이름과 일치해야 합니다. 16개 중 8개가 stitch::… 이름을 쓰기 때문에 수동으로 이름과 폴더를 맞춰야 합니다. 스킬 안의 도구 이름도 OpenCode의 webfetch, bash에 맞게 고치는 편이 좋습니다."
+    },
+    {
+     "heading": "확장: 새 스킬 기여 방향",
+     "text": "저장소는 새 스킬도 같은 파일 구조를 따라 Agent Skills 표준으로 구현하도록 안내합니다. 유력한 후보로는 스티치 HTML을 다른 UI 프레임워크로 변환하고 문법을 검증하는 스킬, 정적 디자인 콘텐츠를 외부 목 데이터 파일로 분리하는 스킬, 주어진 데이터로 스티치에서 새 디자인 화면을 생성하는 스킬을 꼽습니다. 다만 공식 지원 제품은 아니며 구글 오픈소스 취약점 보상 프로그램 대상도 아니라고 밝히고 있습니다."
     }
    ],
-   "subheadline": "Agent Skills 표준 기반 스킬·플러그인 모음, Codex부터 Claude Code·Cursor까지 지원"
+   "subheadline": "google-labs-code의 stitch-skills, 코딩 에이전트용 스킬 16종을 3개 플러그인으로 묶어 공개"
   },
   "hmjz100/LinkSwift": {
    "date": "2026-10-29",
