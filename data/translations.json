@@ -11,6 +11,10 @@
   "ko": "Bowel은 macOS, Windows, Linux, Android용 mihomo 클라이언트입니다",
   "src": "Bowel is a mihomo client for macOS, Windows, Linux and Android."
  },
+ "3kh0/portal-2": {
+  "ko": "포탈 2의 전체 소스 코드로, Half-Life 2: Episode Three 및 Source 엔진의 다른 게임 일부 잔여 코드를 포함.",
+  "src": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine."
+ },
  "4lwayz/portwatch-vi": {
   "ko": "GTA VI가 아직 PC에서 실행되나요? 커뮤니티의 재컴파일 및 에뮬레이션 작업을 매일 업데이트하는 실시간 추적 페이지입니다.",
   "src": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
@@ -199,6 +203,10 @@
   "ko": "🕷️ 단일 요청부터 대규모 크롤링까지 모든 것을 처리하는 최고의 웹 스크레이핑 프레임워크! 주저하지 말고 여기 디스코드(https://discord.gg/EMgGbDceNQ)에 참여하고, 매일 팁과 노하우를 보려면 여기(https://x.com/Scrapling_dev)를 팔로우하세요!",
   "src": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev"
  },
+ "DEEIX-AI/cpui": {
+  "ko": "CPU로 렌더링되는 Rust 기반 네이티브 데스크톱 앱.",
+  "src": "Native desktop apps in Rust, rendered on the CPU."
+ },
  "DIYgod/pinky": {
   "ko": "사용자가 개입한 상태에서 AI 에이전트가 내 휴대폰을 사용하도록 합니다.",
   "src": "Let AI agents use your phone, with you in the loop."
@@ -303,6 +311,10 @@
   "ko": "내 컴퓨터에만 저장되는 개인용 AI 회의록 도구입니다. Mac, Windows, Linux용 무료 오픈소스 Granola 대안입니다.",
   "src": "Private AI meeting notes that stay on your computer. A free, open-source alternative to Granola for Mac, Windows and Linux."
  },
+ "Futureppo/fuck_baidunetdisk": {
+  "ko": "속도 제한 없이 바이두 넷디스크(百度网盘)를 다운로드하세요!",
+  "src": "去你妈的限速，百度网盘不限速下载！"
+ },
  "Gathin23/cleanyourtv": {
   "ko": "Wi-Fi로 모든 Android 또는 Google TV의 불필요한 기능을 정리하고, Apple TV 스타일의 홈 화면을 만들어 줍니다.",
   "src": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home."
@@ -354,6 +366,10 @@
  "HayatoG/iss_pc": {
   "ko": "inFAMOUS Second Son(PS4, CUSA00223)의 네이티브 PC 포트(Linux/Windows)입니다. 개발 중이며 플레이 가능하고, 사용자가 보유한 게임 덤프로 실행합니다. 게임이나 펌웨어 파일은 포함되어 있지 않습니다. 모션 센서 에뮬레이션을 지원합니다. | inFAMOUS Second Son의 네이티브 PC 포트(개발 중)이며, 사용자 본인의 덤프를 사용합니다.",
   "src": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump."
+ },
+ "Henglie/Evihcra": {
+  "ko": "압축하지 않는 Evihcra: 무효 데이터를 채우지 않고 더 큰 표준 압축 파일을 생성. C++ / Win32 + GDI+ / CLI.",
+  "src": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。"
  },
  "HerdBuilderEstimate/roblox-studio-mcp": {
   "ko": "Roblox Studio용 Model Context Protocol 서버입니다. AI 어시스턴트(Claude, Cursor)를 연결해 오브젝트 트리를 읽고, 스크립트를 편집하며, 안전하게 플레이테스트를 실행합니다. 오픈소스이며 가볍습니다.",
@@ -422,6 +438,14 @@
  "Jakeschincariol/instagram-agent-skill": {
   "ko": "Instagram 계정을 운영하는 Claude 스킬 13종: 26가지 점수화된 후킹 공식을 활용한 릴스, 바이럴 리서치 스킬, 캡션 린터, 휴머나이저. 무료, MIT 라이선스.",
   "src": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
+ },
+ "Jakeschincariol/replica-skill": {
+  "ko": "어떤 앱이든 복제할 수 있는 무료 Claude 스킬 11종. 앱을 역공학하고 재구축한 뒤 버그를 테스트하고 사용자들이 싫어하는 부분을 수정한다. 무료, MIT 라이선스.",
+  "src": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT."
+ },
+ "JamesDimachkie/make-the-film": {
+  "ko": "열린 브리프로부터 화면과 소리가 동기화된 짧은 영화와 모션 작품을 만드는 코딩 에이전트용 에이전트 스킬",
+  "src": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief"
  },
  "JasonCharb/directory-opus": {
   "ko": "directory-opus: 모든 기능이 미리 활성화되어 바로 실행 가능한 완전 독립형 데스크톱 설치본",
@@ -515,6 +539,10 @@
   "ko": "DLSS 5로 PS5 GTA6를 120FPS로 구현합니다. 동영상, 이미지, 캡처 카드 소스를 실시간 미리보기로 지원하는 고급 Windows 비디오 플레이어 및 캡처 향상 도구입니다. AI 기반 초해상도, DLSS 5 이미지 향상, 프레임 생성을 결합해 차세대 시각 경험을 제공합니다.",
   "src": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience."
  },
+ "Lilpez/LPZ-Framegen": {
+  "ko": "탈옥된 PS5에서 PPSA38500용 프레임 생성: MihawkGen + Guard 및 Lossless Scaling으로 30 FPS를 60 FPS로!",
+  "src": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!"
+ },
  "Loris-593/notebook-fan-control-windows": {
   "ko": "사용자 지정 냉각 프로필과 노트북 온도 관리를 지원하는 무료 오픈소스 Windows 노트북 팬 제어 소프트웨어입니다.",
   "src": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management."
@@ -594,6 +622,10 @@
  "NationalSecurityAgency/ghidra": {
   "ko": "Ghidra는 소프트웨어 리버스 엔지니어링(SRE) 프레임워크입니다.",
   "src": "Ghidra is a software reverse engineering (SRE) framework"
+ },
+ "NebuSec/ArtexPot": {
+  "ko": "해킹 에이전트를 역으로 해킹하는 허니팟",
+  "src": "Honeypots that hack the hacking agent back"
  },
  "Nebula4207/av1-video-encoder-gui": {
   "ko": "aomenc, rav1e, SVT-AV1, NVENC, Quick Sync, VP9를 지원하고 병렬 인코딩을 제공하는 Windows용 무료 AV1 비디오 인코더 GUI입니다.",
@@ -683,6 +715,10 @@
   "ko": "x64 Windows에서 Xbox Series X|S 소프트웨어를 정적 재컴파일하는 연구 프로젝트입니다. 소스에서 직접 빌드한 CPU 및 GPU 테스트를 포함합니다. 전체 게임 시작은 검증되지 않았습니다.",
   "src": "Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified."
  },
+ "RParagon/Launcher-do-rafa": {
+  "ko": "Victory NVIDIA를 최신 상태로 유지하는 오픈소스 런처 (릴리스 백업 포함). 게임 파일은 포함하지 않음.",
+  "src": "Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo."
+ },
  "Red2076-arch/waifu2x-image-upscaler-windows": {
   "ko": "Vulkan GPU 가속과 ncnn 신경망을 활용한 Windows용 무료 AI 이미지 업스케일러 및 사진 노이즈 제거 도구입니다",
   "src": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks."
@@ -758,6 +794,10 @@
  "Supermedo/uncharted_pc": {
   "ko": "SuperMedo가 만든, Windows에서 네이티브로 실행되는 언차티드: 네이선 드레이크 컬렉션입니다.",
   "src": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo"
+ },
+ "Swordpdf/ps5-mvfg": {
+  "ko": "탈옥된 PS5 Pro의 PS5 게임에 프레임 생성을 주입 (개인 연구용)",
+  "src": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)"
  },
  "TG-Twilight/c001apk": {
   "ko": "가볍고 비공식적인 쿠안(酷安) 클라이언트",
@@ -1383,6 +1423,10 @@
   "ko": "Uniswap V4 Mev Bot, Windows용 Uniswap V4 Mev Bot, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot",
   "src": "Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot"
  },
+ "dqev/rustorizer": {
+  "ko": "Rust 기반 PNG-SVG 벡터화 도구",
+  "src": "Rust based PNG to SVG Vectorizer"
+ },
  "dragonwolfshovel/youtube-uploader": {
   "ko": "일괄 처리, 썸네일 지원, 예약 게시를 지원하는 자동 YouTube 영상 업로더입니다. 공식 YouTube Data API v3를 사용하며, 오픈소스이고 개인정보 보호를 우선합니다.",
   "src": "Automated YouTube video uploader with batch processing, thumbnail support, and scheduled publishing. Uses official YouTube Data API v3. Open-source and privacy-first"
@@ -1723,6 +1767,10 @@
   "ko": "Zero Breach: AdFection / Candiru 광고 배포 스파이웨어 캠페인의 흔적을 컴퓨터에서 찾아내는 로컬 읽기 전용 스캐너입니다. 네트워크, 관리자 권한, 의존성이 필요하지 않습니다.",
   "src": "Zero Breach — local, read-only scanner that checks a computer for indicators of the AdFection / Candiru ad-delivered spyware campaign. No network, no admin, no dependencies."
  },
+ "itsthecsguy/ratchet": {
+  "ko": "스킬을 타입 체크하세요. CLAUDE.md, AGENTS.md, SKILL.md의 가이드라인을 코딩 에이전트 하네스 전반에서 결정적 규칙으로 바꿔 줍니다.",
+  "src": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses."
+ },
  "ivall/xcl": {
   "ko": "Windows용 Xbox Series 호환 계층입니다. 콘솔 게임 코드를 네이티브로 실행하며, 콘솔 시스템 라이브러리를 재구현하고 RDNA2 셰이더를 DXIL로 재컴파일합니다.",
   "src": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL"
@@ -1762,6 +1810,10 @@
  "jingyaogong/minimind": {
   "ko": "🧠 두 시간 만에 나만의 64M 대형 모델을 처음부터 학습시키기. Train your own 64M LLM from scratch in 2 hours.",
   "src": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+ },
+ "jiwoochris/artex-global": {
+  "ko": "LLM 기반 멀티 에이전트 자율 침투 테스트 프레임워크 ARTEX의 글로벌 에디션. 기본 언어는 영어이며 한국어, 중국어, 스페인어, 일본어로 전환할 수 있다. 승인된 방어 및 탐지 목적으로만 사용할 것. (원본: Autumn-27/ARTEX, AGPL-3.0)",
+  "src": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)"
  },
  "joshpuckett/allo": {
   "ko": "Allo는 가까운 이웃 같은 친근한 서체입니다. 무료이며 오픈 소스입니다.",
@@ -2056,12 +2108,16 @@
   "src": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls."
  },
  "mvanhorn/last30days-skill": {
-  "ko": "Reddit, X, YouTube, HN, Polymarket 및 웹 전반에서 주제를 조사한 뒤 근거에 기반한 요약을 만들어 주는 AI 에이전트 스킬",
-  "src": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+  "ko": "Reddit, X, YouTube, TikTok, HN, Polymarket 등 15개 이상의 소스에서 주제를 조사하는 AI 에이전트 스킬. 1위 에이전틱 소셜 검색 엔진.",
+  "src": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
  },
  "mvschwarz/openrig": {
   "ko": "Claude Code, Codex, Pi로 나만의 에이전트 네트워크를 구축하세요. 역할과 공유 컨텍스트, 소유한 작업을 가진 지속형 팀을 만들 수 있습니다.",
   "src": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work."
+ },
+ "mxhm11cr/WSM": {
+  "ko": "백그라운드 런타임과 통합 앱 창을 통해 Windows 데스크톱에서 macOS 애플리케이션을 실행한다.",
+  "src": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
  },
  "n1tr00-10/tiktok-web-signature": {
   "ko": "TikTok 웹 서명을 리버스 엔지니어링하여 API 요청에 사용할 유효한 TikTok 서명을 생성하는 도구",
@@ -2535,6 +2591,10 @@
   "ko": "TypeScript로 만든 ascii shark 컴포넌트",
   "src": "ascii shark components in typescript"
  },
+ "starx237/readable-ai-writing": {
+  "ko": "GPT가 사람 말을 하지 않는 문제를 해결하는 강력한 프롬프트",
+  "src": "解决 GPT 不说人话问题的强效 prompt"
+ },
  "statorwander4815/reaper-daw": {
   "ko": "Reaper Daw, Windows용 Reaper Daw, Reaper Daw, Reaper",
   "src": "Reaper Daw, Reaper Daw Windows, Reaper Daw, Reaper"
@@ -2594,6 +2654,10 @@
  "symfony/symfony": {
   "ko": "Symfony PHP 프레임워크",
   "src": "The Symfony PHP framework"
+ },
+ "syncproxybyte/crystaldiskinfo-pro": {
+  "ko": "Windows 10/11용 Crystaldiskinfo Pro. HDD, SSD, NVMe 드라이브의 S.M.A.R.T. 데이터를 읽어 온도, 상태, 전원 켠 시간을 보여주므로 파일이 손상되기 전에 고장 나는 디스크를 미리 발견할 수 있습니다.",
+  "src": "Crystaldiskinfo Pro for Windows 10/11. Reads S.M.A.R.T. data from HDDs, SSDs and NVMe drives, showing temperature, health status and power-on hours so you can spot a failing disk before it takes your files."
  },
  "t3dotgg/tstack": {
   "ko": "제가 매일 사용하는 에이전트 스킬. Claude Code 및 Codex와 함께 작동합니다.",
@@ -2666,6 +2730,10 @@
  "trycua/cua": {
   "ko": "오픈소스 드라이버, 크로스 OS 샌드박스, 학습·평가·데이터 생성용 벤치마크로 computer-use 2.0을 확장합니다.",
   "src": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation."
+ },
+ "tshadofr/Leila": {
+  "ko": "PC에서 원클릭으로 GTA 6 실행. 공개된 포트 작업을 모두 병합하고 내 작업까지 더해 하나의 런처에 담았다.",
+  "src": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher."
  },
  "tss878/delta-executor-toolkit": {
   "ko": "Delta Executor PC용: 모든 도구가 사전 구성된 완전 작동 설치 프로그램",
@@ -2787,6 +2855,10 @@
  "wquguru/cicada": {
   "ko": "지루(Cicada, 知了) - 모든 회의와 라이브 방송의 실시간 자막, 동시통역, AI 회의록을 제공합니다. Mac, Windows, Linux, Android에서 무료로 사용할 수 있는 오픈소스입니다.",
   "src": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android."
+ },
+ "wrong-nebula/forma": {
+  "ko": "AI 에이전트를 위해 만든 1.2MB 순수 Rust 기반 헤드리스 Blender 재작성 버전. 3D B-rep 모델링 엔진, CLI, MCP 서버 포함.",
+  "src": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
  },
  "wshobson/agents": {
   "ko": "Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Google Antigravity, Pi를 지원하는 멀티 하네스 에이전틱 플러그인 마켓플레이스",
