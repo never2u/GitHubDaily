@@ -127,6 +127,10 @@
   "ko": "Claude 계정 없이 사용하세요! API 키를 로그인 방식으로 전환해 Claude 데스크톱 앱의 모든 기능(한국어화, 음성, 컴퓨터 제어)을 잠금 해제합니다.",
   "src": "不用 Claude 账号！把 API Key 变成登录模式，Claude 桌面版全功能解锁（汉化 / 语音 / 电脑控制）"
  },
+ "BitterSecurity/Decepticon": {
+  "ko": "레드팀을 위한 자율 해킹 에이전트",
+  "src": "Autonomous Hacking Agent for Red Team"
+ },
  "Bodila51/gtavi-claudecode": {
   "ko": "GTA 6 스트림을 유료 세로형 클립으로 바꿔 주는 Claude Code 플러그인: 실시간 캠페인, 인기 영상, 베스트 장면, 후킹 문구·자막·크레딧이 포함된 9:16 편집본.",
   "src": "Claude Code plugin that turns GTA 6 streams into paid vertical clips: live campaigns, trending videos, best moments, 9:16 cuts with hooks, captions and credits."
@@ -415,6 +419,10 @@
   "ko": "Unity와 Unreal Engine 모드를 찾고, 설치하고, 업데이트하고 관리할 수 있는 무료 Windows 게임 모드 관리자입니다.",
   "src": "Free Windows game mod manager to discover, install, update and manage universal Unity and Unreal Engine mods."
  },
+ "Infisical/infisical": {
+  "ko": "Infisical은 시크릿, 인증서, 접근 권한, AI 에이전트를 보호하기 위한 오픈소스 플랫폼입니다.",
+  "src": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+ },
  "IsaiaR09/daemon-pro-desktop": {
   "ko": "daemon-pro: 모든 기능이 포함된 완전 독립형 데스크톱 설치본",
   "src": "daemon-pro: Complete Standalone Desktop Setup with Full Feature setup"
@@ -506,6 +514,10 @@
  "LNPANDY/NX2Apple": {
   "ko": "Switch 게임을 iPhone/iPad에서 플레이하세요. 원클릭 macOS 앱, 터미널 불필요. | 그래픽 인터페이스로 원클릭 빌드하여 Switch 게임을 iPhone에 설치하며, 명령줄이 필요 없습니다. 본인의 게임을 가져오세요.",
   "src": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game."
+ },
+ "LadybirdBrowser/ladybird": {
+  "ko": "완전히 독립적인 웹 브라우저",
+  "src": "Truly independent web browser"
  },
  "Leaf82770/windows-mica-backdrop-customizer": {
   "ko": "Win32 애플리케이션의 Mica, Acrylic 및 시스템 배경 효과를 사용자 지정할 수 있는 무료 Windows 11 데스크톱 앱입니다.",
@@ -719,6 +731,10 @@
   "ko": "Victory NVIDIA를 최신 상태로 유지하는 오픈소스 런처 (릴리스 백업 포함). 게임 파일은 포함하지 않음.",
   "src": "Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo."
  },
+ "RX-003/g1-multiline-research": {
+  "ko": "Google One 다중 상품 구독 링크 재현 노트(今天 시작): 작업 매뉴얼 + 함정 체크리스트(踩坑清单)",
+  "src": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单"
+ },
  "Red2076-arch/waifu2x-image-upscaler-windows": {
   "ko": "Vulkan GPU 가속과 ncnn 신경망을 활용한 Windows용 무료 AI 이미지 업스케일러 및 사진 노이즈 제거 도구입니다",
   "src": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks."
@@ -796,8 +812,8 @@
   "src": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo"
  },
  "Swordpdf/ps5-mvfg": {
-  "ko": "탈옥된 PS5 Pro의 PS5 게임에 프레임 생성을 주입 (개인 연구용)",
-  "src": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)"
+  "ko": "탈옥된 PS5 또는 PS5 Pro에서 PS5 게임용 프레임 생성을 지원합니다. 30→60, 40→120fps를 지원하며 게임 내 메뉴를 제공합니다.",
+  "src": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu"
  },
  "TG-Twilight/c001apk": {
   "ko": "가볍고 비공식적인 쿠안(酷安) 클라이언트",
@@ -812,8 +828,8 @@
   "src": "Automated TikTok video uploader with batch processing, scheduling, and hashtag management. Local session-based auth. Open-source and cross-platform"
  },
  "TauricResearch/TradingAgents": {
-  "ko": "TradingAgents: 다중 에이전트 LLM 금융 트레이딩 프레임워크",
-  "src": "TradingAgents: Multi-Agents LLM Financial Trading Framework"
+  "ko": "TradingAgents: 에이전트 기반 금융 리서치를 향하여",
+  "src": "TradingAgents: Towards Agentic Finance Research"
  },
  "Tencent/LoopForge": {
   "ko": "코딩 에이전트 기반 개발 배포를 위한 자체 호스팅 워크플로입니다. 스크립트와 사람의 승인 단계를 거쳐 CodeBuddy, Codex, Claude Code를 조율합니다. 코딩 어시스턴트용 로컬 워크플로도 포함합니다.",
@@ -879,6 +895,10 @@
   "ko": "UEFI를 통해 비 Apple ARM64 하드웨어에서 iOS 및 macOS를 실행합니다.",
   "src": "Run iOS and macOS on non-Apple ARM64 hardware through UEFI."
  },
+ "Universidade-Livre/ciencia-da-computacao": {
+  "ko": "🎓 독학으로 컴퓨터 과학을 배우는 길잡이!",
+  "src": "🎓 Um caminho para a educação autodidata em Ciência da Computação!"
+ },
  "Usagi-org/ai-goofish-monitor": {
   "ko": "Playwright와 AI를 기반으로 한 센위(闲鱼, Xianyu) 다중 작업 실시간/예약 모니터링 및 지능형 분석 시스템으로, 기능이 잘 갖춰진 백엔드 관리 UI를 제공합니다. 방대한 센위 상품 중에서 마음에 드는 제품을 찾을 수 있도록 도와줍니다.",
   "src": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。"
@@ -886,6 +906,10 @@
  "VITASID57/bluntcore-intimacy-lab": {
   "ko": "🧬 钝核｜인간-기계 친밀 실험실 · Bluntcore Intimacy Lab: 인간-AI 연애, 성인용 AI, 프롬프트, 메모리, 에이전트, 모델 테스트 및 실험 기록.",
   "src": "🧬 钝核｜人机亲密实验室 · Bluntcore Intimacy Lab｜人机恋、成人 AI、Prompt、Memory、Agent、模型床测与实验记录。"
+ },
+ "VRonGitHub/RustCord": {
+  "ko": "Rust로 작성된 Windows, Linux, macOS용 경량 네이티브 Discord 클라이언트입니다. Electron이나 브라우저 엔진을 사용하지 않습니다.",
+  "src": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine."
  },
  "VectifyAI/PageIndex": {
   "ko": "📑 PageIndex: 벡터 없이 추론 기반으로 동작하는 RAG를 위한 문서 인덱스",
@@ -906,6 +930,10 @@
  "Violetnyudress/Gemini-Config-Checker-": {
   "ko": "체인 리전 스캐너: Google AI Studio와 Gemini에 접속할 수 있는 프록시 설정을 찾아줍니다(로그인된 브라우저 확인, DPI 차단 우회, Windows/macOS/Linux/Android 지원)",
   "src": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
+ },
+ "VoltAgent/awesome-design-md": {
+  "ko": "유명 브랜드 디자인 시스템을 분석한 DESIGN.md 파일 모음입니다. 프로젝트에 넣으면 코딩 에이전트가 맞는 UI를 생성할 수 있습니다.",
+  "src": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
  },
  "VortexHostFeel/Gemini-Config-Checker-": {
   "ko": "체인 지역 스캐너: Google AI Studio와 Gemini에 접속할 수 있는 프록시 설정을 찾아줍니다(로그인된 브라우저 확인, DPI 우회 방지, Windows/macOS/Linux/Android 지원).",
@@ -1218,6 +1246,10 @@
  "birddebug/cinema-4d-win": {
   "ko": "Maxon Cinema 4D입니다. 모션 그래픽, 절차적 모델링, 렌더 파이프라인 연동을 지원하는 Windows 10/11용 3D 모델링 및 애니메이션 프로그램입니다.",
   "src": "Maxon Cinema 4D - 3D modeling and animation suite for motion graphics, procedural modeling and render pipeline integration on Windows 10/11"
+ },
+ "bitcoin/bitcoin": {
+  "ko": "비트코인 코어 통합/스테이징 트리",
+  "src": "Bitcoin Core integration/staging tree"
  },
  "blader/humanizer": {
   "ko": "텍스트에서 AI가 생성한 글의 흔적을 제거하는 에이전트 스킬",
@@ -1871,6 +1903,10 @@
   "ko": "무선 마우스, 헤드셋, 키보드, 컨트롤러의 배터리 잔량을 Windows 10/11 작업 표시줄에 표시합니다. 가벼운 트레이 앱이며 제조사 소프트웨어가 필요 없습니다. Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox 및 블루투스 장치를 지원합니다.",
   "src": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices."
  },
+ "l0K1ngg/how-to-train-your-gpt-zh": {
+  "ko": "How to Train Your GPT 중국어판: GPT를 처음부터 직접 작성해 봅니다(토큰화, 어텐션, 학습, 추론, LoRA/QLoRA/DPO 미세 조정). 모든 코드 줄에 중국어 주석이 달려 있습니다.",
+  "src": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
+ },
  "leaf7684/windows-modern-media-player": {
   "ko": "VLC 재생, 동영상 스트리밍, 자막, PIP(화면 속 화면)를 지원하는 무료 오픈소스 Windows 미디어 플레이어입니다.",
   "src": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture."
@@ -1935,6 +1971,10 @@
   "ko": "일반化 리만 가설(Generalized Riemann Hypothesis)에 대한 짧은 Lean 4 증명",
   "src": "A short Lean 4 proof of the Generalized Riemann Hypothesis"
  },
+ "luka0x12/Lyra": {
+  "ko": "단일 RTX 3060 Ti로 6.4B 토큰을 처음부터 학습한 326M 파라미터 디코더 전용 Transformer입니다. 전체 사전학습, SFT, 추론 파이프라인을 포함합니다.",
+  "src": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
+ },
  "lukendeasy/open-diagram": {
   "ko": "구조를 스스로 검사하는 밀도 높은 아키텍처 다이어그램용 Python 빌딩 블록입니다.",
   "src": "Python building blocks for dense architecture diagrams that check their own layout"
@@ -1994,6 +2034,10 @@
  "martinkeith700/ruyiJS": {
   "ko": "Python에서 실제 미니 AI 헤드리스 브라우저로 어떤 사이트든 실행하고, 안티 크롤러 보안을 우회하여 원하는 데이터와 토큰을 얻으세요.",
   "src": "Run any site  from Python with the real mini AI headless browser , bypass any security anti-crawler , get the data and token you want"
+ },
+ "matheusmongarde/zapflow": {
+  "ko": "🤖 당신의 WhatsApp이 CRM이 됩니다. 무료 오픈소스로 고객 응대, 칸반 퍼널, Pix 결제, 일정 관리, 그리고 AI 에이전트(Claude, GPT, Gemini)를 PC나 VPS에서 실행할 수 있습니다.",
+  "src": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS."
  },
  "mattpocock/skills": {
   "ko": "실무 엔지니어를 위한 스킬. 제 .agents 디렉터리에서 그대로 가져왔습니다.",
@@ -2375,6 +2419,10 @@
   "ko": "한 달 이상 이어지는 단일 세션(수십억 토큰), 작은 컨텍스트 윈도우(100K 컨텍스트면 충분), 토큰 절약(토큰 5배 절감)을 위한 컨텍스트 압축 플러그인. 컨텍스트 압축 플러그인(上下文压缩插件)으로, 월 단위 장기 세션을 지원하면서 작은 윈도우 환경에서도 토큰을 5배 덜 쓰도록 돕습니다. billion-context is all you need",
   "src": "A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need"
  },
+ "ravindu644/Droidspaces-OSS": {
+  "ko": "안드로이드와 리눅스를 위한 가볍고 LXC와 유사한 컨테이너 런타임입니다. 성능 저하 없이 완전한 리눅스 배포판을 네이티브로 실행할 수 있습니다.",
+  "src": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
+ },
  "raymondchins/Bridgeplay": {
   "ko": "NotProton의 무료 포크: CodeWeavers의 Wine과 Apple의 Game Porting Toolkit으로 Mac Steam에서 Windows Steam 게임을 실행합니다.",
   "src": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit"
@@ -2475,6 +2523,10 @@
   "ko": "코드로 만드는 영화. 단편 영화, 긴 YouTube 영상, 광고, 설명 영상, 뮤직비디오를 AI 코딩 에이전트가 대본을 쓰고, 모든 프레임을 코드로 만들고, 사운드를 디자인해 MP4 파일로 제공합니다.",
   "src": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4."
  },
+ "sarvarbekabdupattoyev/dictator-win": {
+  "ko": "Windows용 Dictator: 말한 내용을 입력해 주는 PC용 AI 에이전트입니다. 모든 앱에서 받아쓰기가 가능하며 모델 제한이 없고, 원하는 규칙대로 동작하는 텔레그램 기능을 제공합니다.",
+  "src": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
+ },
  "sassiestrhihno/boxshelf-beta": {
   "ko": "Windows, Android(AYN Thor), Linux / Steam Deck용 Boxshelf 공개 베타: 에뮬레이터, Steam 게임, 미디어 앱을 위한 TV 스타일 3D 박스아트 선반입니다.",
   "src": "Boxshelf public beta for Windows, Android (AYN Thor) and Linux / Steam Deck: a TV-style 3D box-art shelf for your emulators, Steam games and media apps."
@@ -2483,6 +2535,10 @@
   "ko": "어떤 AI 에이전트에서든 프로덕션 수준의 이미지, 영상, 오디오, 3D를 얻으세요. 적합한 모델을 고르고, 지출 전에 가격을 확인하며, Scenario MCP를 통해 캐릭터와 브랜드의 일관성을 유지하는 스킬과, Blender, Maya, ZBrush, Unreal, Unity를 다루는 전문가 팀을 제공합니다.",
   "src": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity."
  },
+ "seeARMS/keystone": {
+  "ko": "UniFi Protect를 위한 무료 오픈소스 가상 AI Key 및 AI Port입니다. 자연어 검색, 이벤트 설명, 로컬 모델을 이용한 서드파티 카메라 감지를 지원합니다.",
+  "src": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
+ },
  "sergey-kingx89f1/spt-aki-profile-editor-tarkov-2026": {
   "ko": "Escape from Tarkov SPT-AKI 3.10 프로필 편집기, 플리마켓 잠금 해제 및 BattlEye 스푸퍼(2026 에디션). 핫 리로드 가능한 JSON 설정, 낮은 오버헤드의 런타임을 갖춘 네이티브 64비트 Windows 10/11 포터블 x64 빌드와 미리 빌드된 포터블 릴리스 제공.",
   "src": "Escape from Tarkov SPT-AKI 3.10 Profile Editor, Flea Unlocker & BattlEye Spoofer (2026 Edition): native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release."
@@ -2490,6 +2546,10 @@
  "serveroshq/panel": {
   "ko": "오픈소스 ServerOS 패널: 이미 소유한 리눅스 서버를 한곳에서 운영하세요",
   "src": "The open source ServerOS panel: one place to run the Linux servers you already own."
+ },
+ "sfumato-ai/tela": {
+  "ko": "MiniMax-H3용 베어메탈 C++20/CUDA 추론 엔진입니다. ComfyUI보다 81% 빠르고, 6GB VRAM 스트리밍, 4–16MP 정지 이미지 네이티브 지원, FL2VA 및 디코더 없는 pi-H3 1.5를 지원합니다(v0.4.1).",
+  "src": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5 (v0.4.1)"
  },
  "shadcn/improve": {
   "ko": "가장 뛰어난 모델로 코드베이스를 감사하고, 저렴한 모델이 실행할 계획을 작성하세요.",
@@ -2584,8 +2644,8 @@
   "src": "Run a Minecraft Java server entirely on Cloudflare. Sleeps when nobody's playing."
  },
  "stablyai/orca": {
-  "ko": "Orca는 여러 에이전트(예: Grok Bot, Claude Code)를 함께 운영하는 공간입니다. 자신의 구독으로 어떤 코딩 에이전트든 실행할 수 있으며, 데스크톱, 모바일, 원격 런타임에서 사용할 수 있습니다.",
-  "src": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime."
+  "ko": "Orca로 본인의 구독(예: Claude Code, Grok, Agy, Codex)을 이용해 봇 무리를 실행할 수 있습니다. 데스크톱, 모바일, 원격 런타임에서 사용 가능합니다.",
+  "src": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
  },
  "stackedlol/ascii-sharks": {
   "ko": "TypeScript로 만든 ascii shark 컴포넌트",
@@ -2690,6 +2750,10 @@
  "thedotmack/claude-mem": {
   "ko": "모든 에이전트를 위한 세션 간 지속 컨텍스트입니다. 세션 중 에이전트가 하는 모든 일을 기록하고 AI로 압축한 뒤, 관련 컨텍스트를 이후 세션에 다시 주입합니다. Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode 등과 함께 작동합니다.",
   "src": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More"
+ },
+ "thesysdev/openui": {
+  "ko": "생성형 UI를 위한 오픈 표준",
+  "src": "The Open Standard for Generative UI"
  },
  "thiagoaureliomartins-programador/chief-architect-premier": {
   "ko": "Chief Architect Premier 2026: 모든 기능이 활성화된 사전 구성 데스크톱 에디션",
@@ -2892,6 +2956,10 @@
   "ko": "공식 XScreenSaver GitHub 저장소는 없습니다.",
   "src": "There is no official XScreenSaver GitHub repository."
  },
+ "xuliang2024/wechat-notify-agent": {
+  "ko": "기업 위챗(企业微信) 푸시 및 위챗 알림 게이트웨이(Server酱 / PushPlus 오픈소스 대체재) — Claude Code / AI 에이전트가 HTTP 한 번으로 개인 위챗에 메시지를 바로 보낼 수 있습니다 | 셀프 호스팅 WeCom / WeChat 알림 및 푸시 게이트웨이",
+  "src": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway"
+ },
  "yaojingang/GEOInflow": {
   "ko": "생성형 엔진 최적화(GEO)를 위한 자체 호스팅 웹 및 AI 크롤러 분석 도구입니다. 방문자, AI 검색 유입, 크롤링 로그, 콘텐츠 범위, 전환을 추적합니다. 리카이 테크놀로지와 베이징일보사 즈위안 GEO가 공동 발행했습니다. MIT 라이선스.",
   "src": "Self-hosted web and AI crawler analytics for Generative Engine Optimization (GEO). Track visitors, AI search referrals, crawl logs, content coverage, and conversions. Jointly published by 猎看科技 · 北京日报社智源GEO. MIT licensed."
@@ -2899,6 +2967,10 @@
  "yappologistic/CUI": {
   "ko": "C용 네이티브 UI 컴포넌트 약 150개를 제공하며, 스프링 모션과 완전한 키보드 지원을 갖췄습니다. Windows, macOS, Linux에서 의존성 없이 동작합니다.",
   "src": "Native UI components for C: about 150 of them, with spring motion and full keyboard support. Windows, macOS and Linux, no dependencies."
+ },
+ "yc-software/qm": {
+  "ko": "팀을 위한 멀티플레이어 에이전트 하네스",
+  "src": "Multiplayer agent harness for teams"
  },
  "yetanotherbrowser/yab": {
   "ko": "Yab, 또 다른 브라우저: iPhone 및 Android 동반 앱을 갖춘 빠른 네이티브 macOS 브라우저",
