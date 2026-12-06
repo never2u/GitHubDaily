@@ -79,6 +79,10 @@
   "ko": "USB 없이 Windows 옆에 Linux 설치하기",
   "src": "Install Linux next to Windows without a USB stick"
  },
+ "ArnasDon/wacrm": {
+  "ko": "WhatsApp용 자체 호스팅 CRM 템플릿으로, 공유 받은편지함, 연락처, 영업 파이프라인, 대량 메시지 발송, 노코드 자동화를 제공합니다. 포크해서 브랜드를 입히고 직접 호스팅하세요.",
+  "src": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+ },
  "Ash793318/windows-hardware-monitor": {
   "ko": "CPU, GPU, RAM, SSD 온도, 팬 속도 및 시스템 성능을 모니터링하는 무료 오픈소스 Windows 하드웨어 모니터링 앱입니다.",
   "src": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance."
@@ -239,6 +243,10 @@
   "ko": "AI 에이전트가 방 안에서 가장 게으른 시니어 개발자처럼 생각하게 만듭니다. 최고의 코드는 작성하지 않은 코드입니다.",
   "src": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
  },
+ "DimitriFourny/vibeOS": {
+  "ko": "Rust로 처음부터 만든 arm64 OS로 데스크톱 환경을 갖추고 있으며, 전부 LLM이 작성했습니다. 의존성이 없고 커널 크기는 739 KiB입니다.",
+  "src": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
+ },
  "Djihads80/Eglantine": {
   "ko": "매우 실험적인 닌텐도 스위치 2 에뮬레이터",
   "src": "VERY experimental Nintendo Switch 2 emulator"
@@ -318,6 +326,10 @@
  "Futureppo/fuck_baidunetdisk": {
   "ko": "속도 제한 없이 바이두 넷디스크(百度网盘)를 다운로드하세요!",
   "src": "去你妈的限速，百度网盘不限速下载！"
+ },
+ "GTA-Vl-Port-PC/.github": {
+  "ko": "그랜드 테프트 오토 VI는 가상의 주 레오니다를 배경으로, 상징적인 바이스 시티와 다양한 환경, 세밀한 거리, 광범위한 범죄 세계를 담고 있습니다.",
+  "src": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld."
  },
  "Gathin23/cleanyourtv": {
   "ko": "Wi-Fi로 모든 Android 또는 Google TV의 불필요한 기능을 정리하고, Apple TV 스타일의 홈 화면을 만들어 줍니다.",
@@ -646,6 +658,10 @@
  "NiazMorshed2007/reanimate": {
   "ko": "어떤 애니메이션이든 프레임 단위로 역공학하고, 복제본이 동일하게 움직이는지 검증하는 Claude Code 스킬.",
   "src": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same."
+ },
+ "Niko1221/Strata": {
+  "ko": "일반 소비자용 하드웨어에서도 대형 AI 모델을 실행할 수 있습니다. Windows, Linux, Mac에서 클릭 한 번으로 설치할 수 있으며, Strata 추론 엔진은 모든 Intel, AMD, Nvidia, Apple 하드웨어를 지원합니다.",
+  "src": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
  },
  "Noniv/abyssal-garden": {
   "ko": "브라우저에서 헤엄쳐 다닐 수 있는 몽환적인 해저 세계: 흔들리는 다시마 숲, 햇빛, 가라앉은 배, 쥐가오리. 모든 요소가 WebGPU 코드로 생성되며(이미지, 모델, 사운드 파일 없음), 전체가 97KB짜리 단일 HTML 파일입니다.",
@@ -1567,6 +1583,10 @@
   "ko": "코딩 에이전트를 위해 만든 버전 관리 시스템 Scion의 오픈소스 버전입니다.",
   "src": "Open-source version of Scion: version control built for coding agents."
  },
+ "figma/mcp-server-guide": {
+  "ko": "Figma MCP 서버 사용법 안내서입니다.",
+  "src": "A guide on how to use the Figma MCP server"
+ },
  "findavoulot1973/Blender-AI-MCP-Suite": {
   "ko": "Blender AI MCP Suite는 Blender용 AI 어시스턴트이자 내장 Model Context Protocol(MCP) 서버로, 일상 언어로 된 지시를 검사·승인 가능하고 되돌릴 수 있는 3D 장면 작업으로 바꿔줍니다. 시각적 Studio 작업 공간, 다중 에이전트 팀, 21개 이상의 장면 도구, 그리고 원하는 AI 모델 선택 기능을 제공합니다. · blender ai mcp suite · blender ai mcp · ai for blender",
   "src": "Blender AI MCP Suite is an AI assistant and built-in Model Context Protocol MCP server for Blender that turns plain-language briefs into inspected, approved and reversible 3D scene operations — with a visual Studio workspace, multi-agent teams, 21+ scene tools and your choice of AI models. · blender ai mcp suite · blender ai mcp · ai for blender"
@@ -1614,6 +1634,10 @@
  "fxceless/victory-fork": {
   "ko": "VIctory 포크를 개발 중인 프로젝트로, Windows PC에서 Xbox Series 타이틀이 렌더링되고 실행되도록 하는 작업입니다. 게임 파일은 포함되어 있지 않습니다.",
   "src": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
+ },
+ "gamingwithhomie/larp": {
+  "ko": "larp(CNF Build) - GPL-3.0-or-later 라이선스의 Xbox Series용 Windows D3D12 호환성 레이어 소스 코드(커밋 1c2a608)입니다. 게임 파일, 코드, 에셋은 포함되어 있지 않습니다.",
+  "src": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
  },
  "garrytan/gbrain": {
   "ko": "Garry의 독자적인 OpenClaw/Hermes 에이전트 브레인",
@@ -1763,6 +1787,10 @@
   "ko": "AI가 문서나 주제를 실제 네이티브 PowerPoint 프레젠테이션으로 만들어 줍니다. 네이티브 도형, 전환 효과, 애니메이션, 요청 시 데이터 기반 차트와 표, 발표자 노트를 활용한 음성 내레이션을 지원하며, 자신만의 .pptx 템플릿도 사용할 수 있습니다. · 제작자: Hugo He",
   "src": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He"
  },
+ "huladabang/luci-theme-maofan": {
+  "ko": "마오판(猫点饭) OpenWrt / ImmortalWrt 24.10+용 현대적인 미니멀 테마 및 홈 네트워크 대시보드",
+  "src": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘"
+ },
  "humblemuzzu/dumbtv": {
   "ko": "루트 권한 없이 ADB를 통해 Fire TV에서 광고, 추적, 불필요한 요소를 제거합니다. 모든 단계는 되돌릴 수 있으며, 오픈소스 홈 화면이 함께 제공됩니다.",
   "src": "Take the ads, tracking and clutter out of your Fire TV over ADB, no root. Every step can be undone. Comes with its own open-source home screen."
@@ -1782,6 +1810,10 @@
  "iamajmeena/neonclipping": {
   "ko": "링크를 붙여넣으면 약 2분 만에 자막이 입혀진 9:16 클립을 만들어 줍니다. 무료이며 로컬에서 실행되는 오픈소스 클리핑 엔진으로, 오디오 중심 처리, YouTube 자막, 로컬 LLM을 지원합니다.",
   "src": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM)."
+ },
+ "ibelick/skills": {
+  "ko": "에이전트로 무언가를 만들어 갑니다.",
+  "src": "Making things with agents."
  },
  "ikow/php2shell-poc": {
   "ko": "CVE-2026-109618/109619 — RCE 체인 5개와 탐지 규칙(Suricata, Sigma, ModSecurity). PHP session.upload_progress 인증 전 익스플로잇 연구.",
@@ -1854,6 +1886,10 @@
  "jquery/jquery": {
   "ko": "jQuery JavaScript 라이브러리",
   "src": "jQuery JavaScript Library"
+ },
+ "jundot/omlx": {
+  "ko": "애플 실리콘용 LLM 추론 서버로, 연속 배칭과 SSD 캐싱을 지원하며 macOS 메뉴 막대에서 관리할 수 있습니다.",
+  "src": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
  },
  "jxy333967/jianxunyun": {
   "ko": "짠뎬윈(简讯云) - 최고의 VPN 서비스",
@@ -2251,6 +2287,10 @@
   "ko": "에이전트가 Obsidian과 Markdown, Bases, JSON Canvas 등 개방형 포맷을 사용하도록 가르쳐 보세요.",
   "src": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
  },
+ "okimesem1983/blender-ai-mcp-addon": {
+  "ko": "Blender용 AI 어시스턴트이자 MCP 서버로, 시각적 채팅, 씬 도구, 다중 에이전트 워크플로를 제공합니다. ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode와 함께 작동합니다. Blender AI 애드온, 3D용 코파일럿, bpy Python 스크립팅, MCP 통합 기능을 포함합니다.",
+  "src": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
+ },
  "olive527/steam-library-manager-windows": {
   "ko": "Steam, Origin, Ubisoft Connect의 다중 라이브러리를 지원하는 Windows용 무료 게임 라이브러리 관리 및 백업 도구입니다.",
   "src": "Free Windows game library manager and backup tool for Steam, Origin and Ubisoft Connect with multi-library support."
@@ -2266,6 +2306,10 @@
  "openai/codex-security": {
   "ko": "OpenAI의 보안 취약점 탐지, 검증 및 수정을 위한 Codex Security CLI 및 TypeScript SDK입니다. npm: https://www.npmjs.com/package/@openai/codex-security",
   "src": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security"
+ },
+ "openai/mcpfs": {
+  "ko": "MCP 파일시스템 도구",
+  "src": "MCP Filesystem Tools"
  },
  "opencoredev/islandcn": {
   "ko": "shadcn으로 설치하는 React용 오픈소스 다이내믹 아일랜드입니다.",
@@ -2462,6 +2506,10 @@
  "rickhayashi296/codex-executor-luau": {
   "ko": "Codex Executor Luau, Windows용 Codex Executor Luau, Codex Executor Luau, Codex Executor",
   "src": "Codex Executor Luau, Codex Executor Luau Windows, Codex Executor Luau, Codex Executor"
+ },
+ "rinbayconra1977/mit-institute-free-ai-api": {
+  "ko": "매사추세츠 공과대학교 AI 연구소입니다. 하나의 OpenAI 호환 엔드포인트로 Claude, GPT, GLM 등 모든 주요 모델을 무료로 사용할 수 있는 AI API이며, 영구 무료입니다.",
+  "src": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever."
  },
  "riveran0226/windows-explorer-blur-mica": {
   "ko": "Acrylic, Mica, 투명도 및 배경 블러 효과를 적용할 수 있는 Windows 10/11 탐색기 꾸미기 도구(무료)",
@@ -2827,6 +2875,10 @@
   "ko": "동영상과 오디오를 변환하고, 미디어를 일괄 처리하며, 품질을 분석할 수 있는 Windows용 무료 오픈소스 FFmpeg GUI",
   "src": "Free open-source FFmpeg GUI for Windows to convert video and audio, batch process media, and analyze quality."
  },
+ "unslothai/unsloth": {
+  "ko": "LLM과 디퓨전 모델을 실행하고 학습할 수 있는 로컬 UI입니다. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다.",
+  "src": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+ },
  "uplandmiller/claude-code-cli-studio-x64": {
   "ko": "Claude Code CLI, Windows x64용 Claude Code CLI 무료 다운로드, Claude Code CLI 휴대용 설치 스튜디오 에디션, Claude Code Cli",
   "src": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli"
@@ -2850,6 +2902,10 @@
  "vercel-labs/skills": {
   "ko": "오픈 에이전트 스킬 도구 - npx skills",
   "src": "The open agent skills tool - npx skills"
+ },
+ "viante-ai/free-face-recognition": {
+  "ko": "얼굴 인식, 얼굴 인식 SDK, 얼굴 검출, 얼굴 매칭, 얼굴 속성 분석, 오픈소스 얼굴 인식",
+  "src": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition"
  },
  "victor-miller-code2097u8/cs2-cheat-esp-aimbot": {
   "ko": "CS2 치트 및 외부 해킹 — 뼈 ESP, 에임봇, 트리거봇, 레이더 및 인벤토리 스킨 변경기",
@@ -2951,6 +3007,10 @@
  "xikhar/papercraft": {
   "ko": "수작업으로 만든 팝업 페이퍼크래프트 스타일로 게임, 인터랙티브 장면, 웹 페이지, 애니메이션을 만드는 에이전트 스킬입니다.",
   "src": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style"
+ },
+ "xikhar/pixelcore": {
+  "ko": "픽셀 아트 게임과 애니메이션을 만들기 위한 에이전트 스킬입니다.",
+  "src": "An Agent Skill for making pixel art games and animations"
  },
  "xscreensaver-official/xscreensaver": {
   "ko": "공식 XScreenSaver GitHub 저장소는 없습니다.",
