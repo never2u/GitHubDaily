@@ -231,6 +231,39 @@
    ],
    "subheadline": "Commander가 목표를 할 일로 쪼개고 16개 전문 에이전트와 외부 CLI 에이전트를 함께 지휘한다"
   },
+  "RinDig/icm-architect": {
+   "date": "2026-12-07",
+   "headline": "폴더 구조로 에이전트를 설계하는 ICM 스킬",
+   "highlights": [
+    "폴더 구조와 마크다운만으로 에이전트 워크플로를 설계하는 ICM 방법론 구현",
+    "빌드 모드와 기존 폴더를 분류·이전하는 재구성 모드 지원",
+    "모든 단계에 check를 두고 walk test로 결과 검증",
+    "SKILL.md를 읽는 다양한 에이전트에서 사용 가능, AGENTS.md 기반으로 벤더 중립",
+    "표준 라이브러리 Python 3 스크립트로 링크 검사, 그래프 시각화, 인용 검증 제공(선택), MIT 라이선스"
+   ],
+   "image": null,
+   "image_caption": "ICM 워크스페이스를 설계하는 icm-architect 에이전트 스킬의 개념도",
+   "lead": "RinDig/icm-architect는 프로세스나 아이디어, 문제를 폴더 구조 기반의 ICM 워크스페이스로 설계하거나 기존 폴더를 그 형태로 재구성해 주는 에이전트 스킬입니다. 오케스트레이션 코드 대신 폴더와 마크다운 파일로 에이전트의 작동 방식을 정의하는 접근이 특징입니다.",
+   "sections": [
+    {
+     "heading": "무엇인가: 구조가 곧 아키텍처",
+     "text": "ICM(Interpretable Context Methodology)은 오케스트레이션 코드를 구조로 대체하는 방법론입니다. 번호가 붙은 폴더가 작업 순서를 나타내고, 폴더의 계층이 맥락의 범위를 정하며, 일반 마크다운 파일이 상태를 담습니다. README에 따르면 적절한 시점에 적절한 파일을 읽는 에이전트 하나가 멀티 에이전트 프레임워크의 역할을 해내며, 사람도 폴더를 열어 시스템의 현재 상태를 확인할 수 있습니다. 이 방법론은 반 클리프(Van Clief)와 맥더모트(McDermott)의 논문 'Interpretable Context Methodology: Folder Structure as Agent Architecture'에 기반합니다."
+    },
+    {
+     "heading": "어떻게 작동하나: 빌드와 재구성",
+     "text": "icm-architect는 두 가지 모드로 동작합니다. 빌드 모드는 사용자가 작업을 설명하는 방식에서 단계, 검증, 고정 요소와 실행별 요소를 추출한 뒤 형태를 고르고 가장 작은 워크스페이스를 만듭니다. 재구성 모드는 기존 폴더를 감사해 모든 파일을 catalog, contract, factory, product, dead로 분류하고, 각 파일을 가리키는 대상을 찾은 다음 이전 지도를 제안해 승인을 받은 후 이전과 검증을 진행합니다."
+    },
+    {
+     "heading": "세 가지 기본 요소와 다섯 가지 형태",
+     "text": "모든 ICM은 sequence(번호가 매겨진 단계), shelf(같은 형태의 파일을 모은 폴더), catalog(아래를 가리키는 작은 파일)라는 세 가지 기본 요소로 구성됩니다. 이를 조합한 형태로 Pipeline, Record library, Knowledge bundle, Context map, System map이 있으며 서로 중첩할 수 있습니다. Knowledge bundle에는 전사본과 조사 자료로 만들면서 모든 인용을 출처와 대조하는 방식도 포함됩니다. 각 단계는 사람, 스크립트, 작은 모델 중 하나가 맡는 check로 끝나 잘못된 방향이 다음 단계에서 증폭되기 전에 잡아냅니다. 결과물은 기억이 없는 에이전트가 파일만으로 상황을 파악하고 행동하며 상태를 보고할 수 있는지 보는 walk test로 검증합니다."
+    },
+    {
+     "heading": "누가 쓸 수 있나: 특정 벤더에 묶이지 않는다",
+     "text": "이 스킬은 개방형 Agent Skills 형식을 따라 SKILL.md를 읽는 Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot 등에서 쓸 수 있습니다. 만들어지는 워크스페이스는 AGENTS.md를 진입 파일로 쓰는 일반 폴더와 마크다운이어서 특정 벤더에 의존하지 않으며, 다른 이름을 찾는 도구에는 한 줄짜리 포인터가 제공됩니다. 설치할 때는 폴더 이름을 icm-architect로 유지해야 하고, ~/.agents/skills/에 두면 Codex와 Gemini CLI가 함께 쓸 수 있습니다. 이후 'ICM this', 'structure this for agents', 'build me a workspace for X' 같은 요청으로 호출합니다."
+    }
+   ],
+   "subheadline": "icm-architect, 어떤 작업이든 'ICM 워크스페이스'로 바꿔주는 에이전트 스킬 공개"
+  },
   "VoltAgent/awesome-design-md": {
    "date": "2026-12-06",
    "headline": "AI 에이전트에 '디자인 문서' 한 장 쥐여준다",
@@ -1747,6 +1780,11 @@
    "date": "2026-11-02",
    "long": false,
    "text": "Hyprland는 외부 컴포지터 라이브러리에 의존하지 않는 독립형 Wayland 컴포지터로, 창을 자동으로 배치하는 동적 타일링 방식을 사용합니다. 그림자, 블러, 애니메이션 같은 시각 효과를 풍부하게 갖추면서도 설정과 플러그인, 소켓 기반 IPC로 세부 동작을 폭넓게 바꿀 수 있습니다. 게임 성능을 위한 티어링 지원과 빠르게 이어지는 개발 속도도 눈에 띄는 장점입니다."
+  },
+  "jesdga95/basalt": {
+   "date": "2026-12-07",
+   "long": true,
+   "text": "Basalt는 NVIDIA Blackwell GPU에 맞춰 최적화된 로컬 대규모 언어 모델 추론 엔진으로, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Gemma 4 등 여러 모델을 지원합니다. VRAM에 들어가지 않는 부분, 예를 들어 mixture-of-experts 모델의 experts는 시스템 RAM에 두고 실행할 수 있으며, OpenAI와 Anthropic API 형식을 모두 지원하는 서버를 제공합니다. Linux와 Windows x64, DGX Spark(GB10, Arm64)에서 동작한다는 점이 특징이며, 테스트를 도와줄 유휴 Blackwell 컴퓨팅 자원을 찾고 있다고 밝히고 있습니다."
   },
   "jingyaogong/minimind": {
    "date": "2026-11-26",

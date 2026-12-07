@@ -131,6 +131,10 @@
   "ko": "Claude 계정 없이 사용하세요! API 키를 로그인 방식으로 전환해 Claude 데스크톱 앱의 모든 기능(한국어화, 음성, 컴퓨터 제어)을 잠금 해제합니다.",
   "src": "不用 Claude 账号！把 API Key 变成登录模式，Claude 桌面版全功能解锁（汉化 / 语音 / 电脑控制）"
  },
+ "BilibiliSponsorBlock/plugin": {
+  "ko": "샤오덴스 공강 도우미(小电视空降助手, 리메이크판?)",
+  "src": "小电视空降助手（Re 复活版？）"
+ },
  "BitterSecurity/Decepticon": {
   "ko": "레드팀을 위한 자율 해킹 에이전트",
   "src": "Autonomous Hacking Agent for Red Team"
@@ -374,6 +378,10 @@
  "HKUDS/DeepTutor": {
   "ko": "DeepTutor: 평생 개인 맞춤형 튜터링. https://deeptutor.info/",
   "src": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ ."
+ },
+ "HKUDS/Game-Anything": {
+  "ko": "Game-Anything: 게임을 하며 무엇이든 배우세요",
+  "src": "Game-Anything: Play Games. Learn Anything"
  },
  "HRuiCcc/RuiC-PoseAtlas": {
   "ko": "RuiC-PoseAtlas｜포즈와 의상 이중 도감: 288개 인체 포즈 × 5개 시점 × 1,439장의 인체 마네킹 선화, 그리고 1,407벌의 무인물 의상 × 8개 분류 × 86개 삼개국어 태그. 중국어·영어·일본어 전환, 검색 및 필터, 키보드 탐색, 원본 이미지 다운로드를 지원하며, 순수 정적 페이지로 외부 의존성이 없습니다.",
@@ -707,6 +715,10 @@
   "ko": "Autodesk Inventor 2026 전문가용 데스크톱 설치 프로그램, 전체 기능 사전 구성",
   "src": "Autodesk Inventor 2026 Professional Desktop Installer with Pre-Configured Full Feature Set"
  },
+ "PIE-xu/WCDuoGlass": {
+  "ko": "iPhone Duo가 아닌 바 형태(직판형) 휴대폰에서 데이터 레이어 방식으로 WeChat(微信) 8.0.81의 액체 유리(Liquid Glass) 인터페이스를 엽니다.",
+  "src": "在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。"
+ },
  "PS5Dev/Byepervisor-Reborn": {
   "ko": "어쩌다 보니 Byepervisor가 반환되었다...",
   "src": "Somehow, Byepervisor returned..."
@@ -771,6 +783,10 @@
   "ko": "블로그 글 'LLM은 신경망 가중치를 이해하고 작성할 수 있다'의 실험 전체 로그",
   "src": "Complete logs of the experiments in the blog post 'LLMs can understand and write neural network weights'"
  },
+ "RinDig/icm-architect": {
+  "ko": "에이전트 스킬: 모든 프로세스, 아이디어, 문제를 ICM 워크스페이스(에이전트 아키텍처로서의 폴더 구조)로 설계하거나, 기존 폴더를 이런 구조로 재구성합니다",
+  "src": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+ },
  "Riven-639/windows-dwm-blur-glass-customizer": {
   "ko": "Aero, Acrylic, Mica, 블러 및 투명 제목 표시줄 효과를 지원하는 무료 Windows 10·11 DWM 사용자 지정 도구입니다.",
   "src": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects."
@@ -794,6 +810,10 @@
  "SK-Dev666/rust-external-trainer-tool": {
   "ko": "Rust External 2026: 바로 실행 가능한 독립 실행형 트레이너 설치본(도구 및 종속 요소 포함)",
   "src": "Rust External 2026: Full Standalone Trainer Setup, Tools and Dependencies Ready to Run"
+ },
+ "SandBar-developer/VIctory-SandBar": {
+  "ko": "VIctory 후속: PC(D3D12)에서 Xbox Series 타이틀을 실행하기 위한 통합 메모리 / 크기 조절 가능 BAR(resizable-BAR) 메모리 모델",
+  "src": "VIctory continued: a unified-memory / resizable-BAR memory model for running an Xbox Series title on PC (D3D12)"
  },
  "Sandflow-ai/sand3d": {
   "ko": "LLM을 위해 만들어진 Python 기반 3D 모델링 도구입니다.",
@@ -1219,6 +1239,10 @@
   "ko": "Rust로 작성된 매우 빠른 Python 패키지 및 프로젝트 관리자.",
   "src": "An extremely fast Python package and project manager, written in Rust."
  },
+ "atomsprout/vphone-windows": {
+  "ko": "x86-64 Windows에서 iOS 전체를 창 모드 앱으로 실행합니다. QEMU 기반의 가상 iPhone을 에뮬레이션하며, Vulkan으로 GPU 렌더링합니다.",
+  "src": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
+ },
  "avatarmanz/VIctory-7900XTX": {
   "ko": "목표: 본인이 덤프한 Xbox Series 타이틀을 PC에서 4K 레이트레이싱을 적용한 Series X 버전으로 구현하기. 먼저 Xbox 화면과 질감, 조명을 맞춘 뒤 30fps 이상을 달성합니다. 에뮬레이션이 아닌 포팅이며, RX 7900 XTX를 우선 지원합니다. 게임 파일은 포함되지 않습니다.",
   "src": "Goal: an Xbox Series title (your own dump) on PC as the Series X version at 4K with ray tracing, picture matching the Xbox first (textures, lighting), then 30+ fps. Porting, not emulating. RX 7900 XTX first. No game files."
@@ -1366,6 +1390,10 @@
  "coollabsio/coolify": {
   "ko": "Vercel, Heroku, Netlify를 대체할 수 있는 오픈소스 셀프 호스팅 PaaS. 정적 사이트, 데이터베이스, 풀스택 애플리케이션과 360개 이상의 원클릭 서비스를 자신의 서버에 쉽게 배포할 수 있습니다.",
   "src": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers."
+ },
+ "coytx/gora": {
+  "ko": "서버에서 실행하는 완전한 AI 팀, 앱 하나로. 아르메니아와 러시아에서 만들었습니다.",
+  "src": "A whole AI team. In one app, on your server. Made in Armenia and Russia."
  },
  "cranebeaker/coop-anything": {
   "ko": "Co-op Anything: AI 에이전트가 어떤 싱글플레이어 게임이든 조종해 친구들과 함께 플레이하게 해줍니다(온라인 및/또는 분할 화면 지원). 배운 내용을 역공학, 수정, 테스트, 배포, 공유할 수 있게 해주는 MCP 서버와 플레이북입니다.",
@@ -1559,6 +1587,10 @@
   "ko": "분산 시스템의 가장 중요한 데이터를 위한 분산형 신뢰성 키-값 저장소",
   "src": "Distributed reliable key-value store for the most critical data of a distributed system"
  },
+ "eunomia-bpf/ebpfos": {
+  "ko": "Linux를 eBPF로 컴파일해 동적으로 조합 가능한 운영체제로 만듭니다",
+  "src": "Compile Linux into eBPF and make it a dynamically composable operating system"
+ },
  "expo/skills": {
   "ko": "Expo 프로젝트와 Expo Application Services를 다루기 위한 AI 에이전트 스킬 모음입니다.",
   "src": "A collection of AI agent skills for working with Expo projects and Expo Application Services"
@@ -1678,6 +1710,10 @@
  "gokayfem/glsl-studies": {
   "ko": "WebGL2용 GLSL ES 3.00으로 작성된 454개의 절차적 그래픽 연구. 직조 천과 동물 털부터 빙하 지형, 대기 광학까지 다룹니다. 각 연구에는 셰이더 소스와 렌더링된 미리보기가 포함됩니다.",
   "src": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview."
+ },
+ "google-deepmind/formal-papers": {
+  "ko": "Lean 4로 작성된, 기계 검증된 수학 및 컴퓨터 과학 형식화 자료의 공개 컬렉션",
+  "src": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4"
  },
  "google-deepmind/mujoco": {
   "ko": "접촉을 포함한 다관절 동역학 시뮬레이터. 범용 물리 시뮬레이터.",
@@ -1863,6 +1899,10 @@
   "ko": "각종 전자책 다운로드 링크를 모아 둔 전자책 다운로드 보고. 고전문학, 경제경영, 자기계발, 평생학습, 직장·창업, 기술 서적 등 다양한 분야의 책을 찾을 수 있습니다. 판샤오(帆书, 구 판덩독서), 위챗 읽기, 징둥 읽기, 시마라야 등 주요 독서 앱의 대부분의 전자책을 포함합니다.",
   "src": "欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术手册还是其他类型的书籍，这里都能满足你的需求。 该库涵盖了帆书app(原樊登读书)、微信读书、京东读书、喜马拉雅等读书app的大部分电子书。"
  },
+ "jesdga95/basalt": {
+  "ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
+  "src": "Local inference engine optimized for NVIDIA Blackwell"
+ },
  "jhaizhou-ops/S2Arm": {
   "ko": "Switch 게임을 iPhone, iPad, Mac에서 네이티브로 실행합니다. 게임 코드를 ARM64로 재작성하고 그래픽은 Metal로 직접 출력하며, 하나의 앱으로 전체 라이브러리를 이용할 수 있습니다. 게임과 키는 직접 준비해야 합니다. (把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac。)",
   "src": "Run your own Switch games natively on iPhone, iPad and Mac: game code rewritten to ARM64, graphics direct to Metal, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac。"
@@ -1939,9 +1979,17 @@
   "ko": "무선 마우스, 헤드셋, 키보드, 컨트롤러의 배터리 잔량을 Windows 10/11 작업 표시줄에 표시합니다. 가벼운 트레이 앱이며 제조사 소프트웨어가 필요 없습니다. Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox 및 블루투스 장치를 지원합니다.",
   "src": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices."
  },
+ "kunkundi/crossdesk": {
+  "ko": "웹 클라이언트 접근을 지원하는 경량 크로스 플랫폼 원격 데스크톱 소프트웨어",
+  "src": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
+ },
  "l0K1ngg/how-to-train-your-gpt-zh": {
   "ko": "How to Train Your GPT 중국어판: GPT를 처음부터 직접 작성해 봅니다(토큰화, 어텐션, 학습, 추론, LoRA/QLoRA/DPO 미세 조정). 모든 코드 줄에 중국어 주석이 달려 있습니다.",
   "src": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
+ },
+ "larpcity/larp": {
+  "ko": "larp (CNF Build) - Xbox Series에서 Windows D3D12로 실행하는 호환성 레이어의 소스 코드(커밋 1c2a608), GPL-3.0-or-later 라이선스. 게임 파일, 코드, 에셋은 포함하지 않음.",
+  "src": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
  },
  "leaf7684/windows-modern-media-player": {
   "ko": "VLC 재생, 동영상 스트리밍, 자막, PIP(화면 속 화면)를 지원하는 무료 오픈소스 Windows 미디어 플레이어입니다.",
@@ -2270,6 +2318,10 @@
  "nushell/nushell": {
   "ko": "새로운 유형의 셸",
   "src": "A new type of shell"
+ },
+ "nvdriver/nvdriver-windows": {
+  "ko": "공식 비공식 NVIDIA Windows 드라이버: nvdriver를 기반으로 한, 100% Rust로 작성된 클린룸 방식의 오픈소스 드라이버로 CUDA, 데스크톱, 게이밍을 지원합니다",
+  "src": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver"
  },
  "nvm-sh/nvm": {
   "ko": "Node Version Manager - 여러 활성 Node.js 버전을 관리하는 POSIX 호환 bash 스크립트",
@@ -2902,6 +2954,10 @@
  "vercel-labs/skills": {
   "ko": "오픈 에이전트 스킬 도구 - npx skills",
   "src": "The open agent skills tool - npx skills"
+ },
+ "vercel-labs/tui": {
+  "ko": "TypeScript로 작성해 네이티브로 컴파일되는 빠른 터미널 앱",
+  "src": "Fast terminal apps in TypeScript, compiled to native"
  },
  "viante-ai/free-face-recognition": {
   "ko": "얼굴 인식, 얼굴 인식 SDK, 얼굴 검출, 얼굴 매칭, 얼굴 속성 분석, 오픈소스 얼굴 인식",
