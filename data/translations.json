@@ -287,6 +287,10 @@
   "ko": "Rust로 다시 쓰지 마세요. Python, Node, Ruby 앱에서 느린 5%만 다시 작성하세요. 프로파일링으로 병목을 찾고, 코딩 에이전트로 핫 함수를 옮긴 뒤 동작이 같은지 검증합니다.",
   "src": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same."
  },
+ "EL4CTEO/rust-blender-mcp": {
+  "ko": "Rust로 만든 Blender MCP. 도구 호출이 20배 빠릅니다.",
+  "src": "Blender MCP, in Rust. 20x faster tool calls."
+ },
  "ELY-Open-Source/ElyOffice": {
   "ko": "Ely Office: Rust와 GPUI로 만든 오프라인 우선 데스크톱 앱",
   "src": "Ely Office: offline-first desktop apps in Rust and GPUI"
@@ -1203,6 +1207,10 @@
   "ko": "Apex Compute의 Apex Neural Rendering(ANR)",
   "src": "Apex Neural Rendering (ANR) by Apex Compute"
  },
+ "aporiafox/AI-Xue": {
+  "ko": "《AI学》 일반 고등학교 인공지능 교양 과정 실험 교과서 (상·하 두 권, Typst 소스 및 고화질 PDF, CC BY-NC-SA 4.0)",
+  "src": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）"
+ },
  "appwrite/appwrite": {
   "ko": "에이전트와 개발자를 위한 오픈소스 클라우드. 인증, 데이터베이스, 스토리지, 함수, 메시징, 호스팅, 실시간 기능, WAF 등을 포함합니다.",
   "src": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more"
@@ -1246,6 +1254,10 @@
  "avatarmanz/VIctory-7900XTX": {
   "ko": "목표: 본인이 덤프한 Xbox Series 타이틀을 PC에서 4K 레이트레이싱을 적용한 Series X 버전으로 구현하기. 먼저 Xbox 화면과 질감, 조명을 맞춘 뒤 30fps 이상을 달성합니다. 에뮬레이션이 아닌 포팅이며, RX 7900 XTX를 우선 지원합니다. 게임 파일은 포함되지 않습니다.",
   "src": "Goal: an Xbox Series title (your own dump) on PC as the Series X version at 4K with ray tracing, picture matching the Xbox first (textures, lighting), then 30+ fps. Porting, not emulating. RX 7900 XTX first. No game files."
+ },
+ "avelino/awesome-go": {
+  "ko": "엄선된 Go 프레임워크, 라이브러리, 소프트웨어 목록",
+  "src": "A curated list of awesome Go frameworks, libraries and software"
  },
  "aws/agent-toolkit-for-aws": {
   "ko": "AI 에이전트가 AWS에서 개발할 수 있도록 돕는, AWS가 공식 지원하는 MCP 서버, 스킬, 플러그인",
@@ -1422,6 +1434,10 @@
  "datalab-to/indra": {
   "ko": "빠른 CPU OCR: 줄 검출, CTC 인식, 읽기 순서 처리, 마크다운 출력",
   "src": "Fast CPU OCR: line detection, CTC recognition, reading order, markdown"
+ },
+ "datawhalechina/how-agentic": {
+  "ko": "📚 《처음부터 설계하는 AI 에이전트》",
+  "src": "📚 《从零开始设计智能体》"
  },
  "daveebbelaar/bama": {
   "ko": "BAMA: Build Any Mac App. Swift와 SwiftUI로 네이티브 macOS 앱을 조사, 복제, 설계, 빌드, 최적화, 테스트하는 에이전트 스킬입니다.",
@@ -1634,6 +1650,10 @@
  "firecrawl/yoji": {
   "ko": "yoji는 필요한 모든 것을 한곳에 정리해 중요한 일에 집중할 수 있게 해주는 미니멀한 에이전트 작업 공간입니다.",
   "src": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters."
+ },
+ "flectar/mail": {
+  "ko": "속도를 위해 처음부터 새로 만들었습니다. Flectar Mail은 네이티브 성능과 즉각적인 실행 속도를 제공하며, 유휴 상태에서 약 20MB의 개인 메모리만 사용합니다.",
+  "src": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle."
  },
  "flgomes/dxo-photolab-10-desktop": {
   "ko": "전문가용 사진 처리 워크플로를 위한 DxO PhotoLab 10 데스크톱 빌드",
@@ -1883,6 +1903,10 @@
   "ko": "루트 권한과 Termux 없이, APK 하나로 안드로이드 폰에서 DeepSeek Harness를 실행합니다. 엔진은 앱 프로세스에 내장되며, 화면 읽기 및 앱 조작, 시스템 설정 변경, 시간/조건 기반 자동화를 지원하고 Shizuku는 선택 사항입니다. (免 ROOT 免 Termux)",
   "src": "免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku"
  },
+ "jackwener/OpenCLI": {
+  "ko": "모든 웹사이트를 CLI로 만들고, AI 에이전트가 로그인된 브라우저를 사용하도록 합니다.",
+  "src": "Make Any Website into CLI & Use your logged-in browser by AI agent."
+ },
  "jakubkrehel/skills": {
   "ko": "훌륭한 인터페이스를 만드는 데 도움을 주는 에이전트 스킬 모음입니다.",
   "src": "A collection of agent skills that help you build great interfaces."
@@ -2015,6 +2039,10 @@
   "ko": "macOS, Windows, Linux를 위한 작고 빠른 컨테이너 런타임입니다.",
   "src": "A small, fast container runtime for macOS, Windows and Linux"
  },
+ "liebridunin1973/meshmuse": {
+  "ko": "Blender용 AI 어시스턴트이자 MCP 브리지. 로컬 또는 클라우드 모델과 대화하며 장면에 오브젝트, 머티리얼, 조명을 만들고, 외부 AI 클라이언트를 연결할 수 있습니다.",
+  "src": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
+ },
  "lightpanda-io/browser": {
   "ko": "Lightpanda: AI와 자동화를 위해 설계된 헤드리스 브라우저",
   "src": "Lightpanda: the headless browser designed for AI and automation"
@@ -2059,6 +2087,10 @@
   "ko": "단일 RTX 3060 Ti로 6.4B 토큰을 처음부터 학습한 326M 파라미터 디코더 전용 Transformer입니다. 전체 사전학습, SFT, 추론 파이프라인을 포함합니다.",
   "src": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
  },
+ "lukasz-madon/awesome-remote-job": {
+  "ko": "엄선된 원격 근무 채용 공고와 자료 목록. https://github.com/vinta/awesome-python 에서 영감을 받았습니다.",
+  "src": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python"
+ },
  "lukendeasy/open-diagram": {
   "ko": "구조를 스스로 검사하는 밀도 높은 아키텍처 다이어그램용 Python 빌딩 블록입니다.",
   "src": "Python building blocks for dense architecture diagrams that check their own layout"
@@ -2086,6 +2118,10 @@
  "macro-inc/macro": {
   "ko": "Macro는 팀을 위한 통합 워크스페이스로, 이메일, 채팅, 문서, 작업, 에이전트, 통화, CRM을 @ 링크로 연결하고 공유 AI 메모리를 제공합니다.",
   "src": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory."
+ },
+ "magnitudedev/magnitude": {
+  "ko": "GPU, RAM, SSD에 모델을 분산해 일반 Mac과 PC에서도 실행할 수 있게 해주는 오픈소스 추론 엔진. Apple Silicon, NVIDIA, AMD, Intel은 물론 CPU만으로도 동작합니다.",
+  "src": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
  },
  "mahmoudtawfik1998/secure-pdf-document-processor": {
   "ko": "Adobe Acrobat Pro 2026: 데스크톱용 보안 독립 실행형 PDF 문서 처리기",
@@ -2271,6 +2307,10 @@
   "ko": "Claude Code에서 일곱 명의 AI 자문가(베이조스, 폴 그레이엄, 호르모지, 게리 베이너척, 댄 마텔, 지노 위크먼, 버핏)가 테이블에 둘러앉아 여러분의 사업 결정을 실시간으로 토론합니다.",
   "src": "Seven AI advisors (Bezos, Paul Graham, Hormozi, Gary Vee, Dan Martell, Gino Wickman, Buffett) debate your business decision in Claude Code, live around a table."
  },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "ko": "여러 플랫폼에서 전문적인 UI/UX를 설계할 수 있도록 돕는 디자인 인텔리전스 AI 스킬입니다.",
+  "src": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+ },
  "nexu-io/opengame": {
   "ko": "슈퍼 게임 에이전트 — AI로 첫 10만 달러짜리 게임을 출시하세요. 20개 이상의 코딩 에이전트(Claude Code, Codex, DeepSeek)용 Unity 및 Unreal 지원, 리믹스할 수 있는 100개 이상의 바이럴 게임을 제공합니다. 3D 및 미니 게임을 TapTap, WeChat(위챗, 微信), Douyin(더우인, 抖音), Telegram, itch.io에 배포하고, 9개 네트워크(AppLovin, Meta, TikTok 등)에 플레이 가능한 광고를 게재할 수 있습니다.",
   "src": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
@@ -2443,6 +2483,10 @@
   "ko": "국산 TV를 위한 깔끔한 바탕화면: tvOS 디자인을 참고한 오픈 소스 Android TV 런처로, 광고가 없고 켜면 자동으로 실행됩니다. Xiaomi, TCL 등 중국 시장 TV를 위한 tvOS 스타일 런처입니다.",
   "src": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs."
  },
+ "peroroti1973/biomewright": {
+  "ko": "Biomewright 배너가 포함된 HTML 마크업 조각입니다. 설명 텍스트가 없어 원문 그대로 둡니다: <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
+  "src": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p"
+ },
  "php/php-src": {
   "ko": "PHP 인터프리터",
   "src": "The PHP Interpreter"
@@ -2611,6 +2655,10 @@
   "ko": "macOS와 Windows를 위한 매우 빠른 네이티브 노트 앱입니다. Rust와 GPUI로 만들었고, 로컬 우선으로 동작하며 Feishu/Lark DocxXML과 호환됩니다.",
   "src": "Blazing-fast native notes app for macOS & Windows. Rust + GPUI, local-first, compatible with Feishu/Lark DocxXML."
  },
+ "sai2fast/zword": {
+  "ko": "AI 에이전트를 위해 만든 리버스 엔지니어링 엔진. 전체 바이너리를 몇 초 만에 디컴파일하며, 모든 답변은 원본 바이트에 근거합니다.",
+  "src": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+ },
  "sajawal-12/cubase-studio-desktop": {
   "ko": "Cubase Studio 2026 데스크톱 설치본, 전체 플러그인 모음과 모든 기능 포함",
   "src": "Cubase Studio 2026 desktop setup with full plugin suite and complete feature set"
@@ -2624,8 +2672,8 @@
   "src": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4."
  },
  "sarvarbekabdupattoyev/dictator-win": {
-  "ko": "Windows용 Dictator: 말한 내용을 입력해 주는 PC용 AI 에이전트입니다. 모든 앱에서 받아쓰기가 가능하며 모델 제한이 없고, 원하는 규칙대로 동작하는 텔레그램 기능을 제공합니다.",
-  "src": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
+  "ko": "Windows용 오픈소스 Hermes AI 에이전트. 앱, 파일, Chrome을 제어하고, 격리된 Docker에서 실행하며, Telegram으로 작업을 보내고, 인터랙티브 그래프로 Deep Memory를 탐색할 수 있습니다.",
+  "src": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph."
  },
  "sassiestrhihno/boxshelf-beta": {
   "ko": "Windows, Android(AYN Thor), Linux / Steam Deck용 Boxshelf 공개 베타: 에뮬레이터, Steam 게임, 미디어 앱을 위한 TV 스타일 3D 박스아트 선반입니다.",
@@ -2670,6 +2718,10 @@
  "shayannazar84-hero/honkai-star-rail-companion-suite": {
   "ko": "Honkai Star Rail 2026 트레이너 도구: 바로 실행 가능한 완전 독립 설치본",
   "src": "Honkai Star Rail 2026 Trainer Tool: Complete Standalone Setup, Ready to Run"
+ },
+ "shengshu-ai/Vidu-S3": {
+  "ko": "Vidu S3의 오픈소스 저장소: 실시간 상호작용, 편집, 코드 기반 게임 제작.",
+  "src": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
  },
  "sherlock-project/sherlock": {
   "ko": "여러 소셜 네트워크에서 사용자명으로 소셜 미디어 계정을 찾아내는 도구",
@@ -2903,6 +2955,10 @@
   "ko": "Delta Executor PC용: 모든 도구가 사전 구성된 완전 작동 설치 프로그램",
   "src": "Delta Executor for PC: Full Working Installer with All Tools Pre-Configured"
  },
+ "tt-a1i/archify": {
+  "ko": "아이디어, 계획, 코드베이스를 인터랙티브 다이어그램이나 한 페이지 답변으로 바꿔줍니다. 다이어그램 10종, 아키텍처 진단, 스토리 영상, PR 워크스루를 지원하며 Claude Code, Codex, Cursor 등에서 쓸 수 있는 에이전트 스킬입니다.",
+  "src": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
+ },
  "tweak-for-me/impulse": {
   "ko": "게임 트레이너용 경량 대체 Windows 클라이언트입니다. 단축키, 오버레이, 휴대폰 제어 기능을 제공합니다.",
   "src": "Lightweight alternative Windows client for game trainers: hotkeys, overlay and phone control."
@@ -3034,6 +3090,10 @@
  },
  "wrong-nebula/forma": {
   "ko": "AI 에이전트를 위해 만든 1.2MB 순수 Rust 기반 헤드리스 Blender 재작성 버전. 3D B-rep 모델링 엔진, CLI, MCP 서버 포함.",
+  "src": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+ },
+ "wrong-nebula/sculta": {
+  "ko": "AI 에이전트를 위해 만든 1.2MB 크기의 순수 Rust 기반 헤드리스 Blender 재작성 프로젝트. 3D B-rep 모델링 엔진, CLI, MCP 서버를 포함합니다.",
   "src": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
  },
  "wshobson/agents": {

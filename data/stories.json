@@ -800,6 +800,39 @@
    ],
    "subheadline": "사용자 스크립트로 9개 클라우드 드라이브의 다운로드 주소를 가져오는 오픈소스 도구"
   },
+  "lukasz-madon/awesome-remote-job": {
+   "date": "2026-12-08",
+   "headline": "원격 근무 자료를 한곳에 모은 큐레이션 목록",
+   "highlights": [
+    "원격 근무 관련 자료를 분야별로 정리한 큐레이션 목록",
+    "기사, 영상, 도서부터 구인 게시판, 이주 지원, 도구까지 폭넓게 수록",
+    "암호화폐, Clojure, Golang 등 직군·기술·지역별 구인 사이트 소개",
+    "영어, 스페인어, 프랑스어, 중국어 간체, 일본어 버전 제공",
+    "풀 리퀘스트로 누구나 항목을 제안할 수 있는 커뮤니티 운영 방식"
+   ],
+   "image": null,
+   "image_caption": "원격 근무 자료와 일자리 정보를 모은 awesome-remote-job 저장소",
+   "lead": "GitHub 저장소 lukasz-madon/awesome-remote-job은 원격 근무에 관한 자료와 일자리 정보를 분야별로 정리한 큐레이션 목록입니다. 파이썬 자료 모음 awesome-python에서 영감을 받아 만들어졌으며, 커뮤니티가 직접 항목을 제안하며 확장하는 방식으로 운영됩니다.",
+   "sections": [
+    {
+     "heading": "무엇을 담고 있나",
+     "text": "README의 목차는 기사와 게시글, 영상, 도서, 유머, 구인 게시판, 구인 게시판 애그리게이터, 주거, 이주 지원, 면접, 이벤트, 뉴스레터, 팟캐스트 등으로 구성됩니다. 여기에 '원격 DNA'를 가진 기업, Q&A, 커뮤니티, 콘퍼런스, 도구, HR, 법률·재무 항목까지 포함해 원격 근무와 관련한 폭넓은 주제를 다룹니다."
+    },
+    {
+     "heading": "읽을거리와 학습 자료",
+     "text": "기사 항목에는 'GitLab's Remote Manifesto', 'How GitHub Works', '10 Lessons from 4 Years Working Remotely at Automattic' 등 원격 근무 경험과 분산 조직 운영 노하우를 다룬 글이 다수 올라 있습니다. 도서로는 Jason Fried와 David Heinemeier Hansson의 'Remote: Office Not Required', John O'Duinn의 'Distributed Teams', Wade Foster의 'The Ultimate Guide to Remote Work' 등이 소개됩니다. 영상 항목에는 Jason Fried의 'Why work doesn't happen at work' 등이 있습니다."
+    },
+    {
+     "heading": "구인 게시판과 도구",
+     "text": "구인 게시판 항목은 특정 분야와 지역에 맞춘 사이트를 폭넓게 모았습니다. 완전한 위치 독립 일자리를 내세운 Real Work From Anywhere, 주 4일 근무 일자리를 다루는 4 Day Week와 4DayJob, 암호화폐 분야의 Crypto Jobs, 라틴아메리카 인력을 위한 Findjobit 등이 대표적입니다. Clojure, Golang, Drupal처럼 특정 기술에 특화된 곳과 HN hiring 같은 커뮤니티 기반 채널도 포함됩니다. 도구 항목은 커뮤니케이션과 프로젝트 관리 등으로 나뉘며, 커뮤니케이션 분류에는 Nubo Email 같은 서비스가 등재돼 있습니다."
+    },
+    {
+     "heading": "다국어 제공과 기여 방식",
+     "text": "README는 영어를 기본으로 스페인어, 프랑스어, 중국어 간체, 일본어 버전을 함께 안내합니다. 기여를 원하는 사람은 README.md에서 연필 아이콘을 눌러 내용을 수정한 뒤 'Propose file change' 버튼으로 풀 리퀘스트를 제출하면 되며, 기여 가이드라인을 따라야 합니다."
+    }
+   ],
+   "subheadline": "기사·도서·구인 게시판·도구까지 망라한 'awesome-remote-job'"
+  },
   "mattpocock/skills": {
    "date": "2026-12-05",
    "headline": "바이브 코딩 대신 '진짜 엔지니어링' 스킬 모음",
@@ -1626,6 +1659,11 @@
    "long": true,
    "text": "uv는 Rust로 작성된 Python 패키지 및 프로젝트 관리 도구로, pip, pipx, poetry, virtualenv 등 여러 도구를 하나로 대체하는 것을 목표로 한다. README는 pip보다 10~100배 빠르다고 밝히며, 잠금 파일과 워크스페이스, 인라인 의존성 메타데이터를 갖춘 단일 파일 스크립트 실행을 지원한다고 설명한다. 또한 Python 버전 설치와 전환, uvx를 통한 도구 실행까지 제공한다. 기존 pip 워크플로를 크게 바꾸지 않고 uv pip 인터페이스로 옮겨갈 수 있다는 점이 특히 실용적이다."
   },
+  "avelino/awesome-go": {
+   "date": "2026-12-08",
+   "long": false,
+   "text": "awesome-go는 Go 언어의 유용한 프레임워크, 라이브러리, 소프트웨어를 분야별로 정리한 큐레이션 목록입니다. awesome-python에서 영감을 받아 만들어졌으며, 액터 모델, 인공지능, 데이터베이스 등 다양한 카테고리로 나뉘어 있습니다. 유지보수가 중단되었거나 적합하지 않은 프로젝트는 풀 리퀘스트로 개선을 제안하도록 안내하고 있습니다."
+  },
   "aws/agent-toolkit-for-aws": {
    "date": "2026-10-25",
    "long": false,
@@ -1711,6 +1749,11 @@
    "long": false,
    "text": "figma/mcp-server-guide는 Figma MCP 서버를 사용하는 방법을 정리한 가이드입니다. 이 서버를 통해 디자인 파일의 정보와 맥락을 AI 에이전트에 전달해 디자인에서 코드를 생성하도록 돕습니다. 원격 서버에서만 제공되는 캔버스 쓰기 기능으로 프레임, 컴포넌트, 변수, 자동 레이아웃을 만들고 수정할 수 있다고 설명합니다. 다만 읽기 도구에는 요금제와 좌석에 따른 사용 제한이 있고, 현재는 베타 기능이라는 점을 README에서 밝히고 있습니다."
   },
+  "flectar/mail": {
+   "date": "2026-12-08",
+   "long": true,
+   "text": "Flectar Mail은 속도에 초점을 맞춘 가볍고 네이티브한 이메일, 캘린더, 연락처 앱이며 Rust로 작성되었습니다. README에 따르면 Linux에서 측정한 유휴 상태의 개인 메모리 사용량은 약 20MB 수준이라고 합니다. 아직 안정 버전이 아닌 개발 단계이며, HTML 이메일 렌더링은 Dioxus 팀의 Rust 렌더러 Blitz를 사용하는 실험적 기능입니다. Gmail OAuth 기본 탑재는 연간 CASA 보안 평가 비용 문제로 보류 중이라 IMAP, POP3, JMAP 계정 연결을 우선 지원합니다."
+  },
   "garrytan/gbrain": {
    "date": "2026-11-10",
    "long": true,
@@ -1781,6 +1824,11 @@
    "long": false,
    "text": "Hyprland는 외부 컴포지터 라이브러리에 의존하지 않는 독립형 Wayland 컴포지터로, 창을 자동으로 배치하는 동적 타일링 방식을 사용합니다. 그림자, 블러, 애니메이션 같은 시각 효과를 풍부하게 갖추면서도 설정과 플러그인, 소켓 기반 IPC로 세부 동작을 폭넓게 바꿀 수 있습니다. 게임 성능을 위한 티어링 지원과 빠르게 이어지는 개발 속도도 눈에 띄는 장점입니다."
   },
+  "jackwener/OpenCLI": {
+   "date": "2026-12-08",
+   "long": false,
+   "text": "OpenCLI는 웹사이트를 CLI로 바꾸고, 로그인된 브라우저에서 AI 에이전트가 브라우저 작업을 수행하도록 해주는 도구입니다. 빌리빌리(Bilibili), 즈후(知乎), Reddit 등 내장 어댑터로 사이트별 명령을 재사용 가능한 형태로 쓸 수 있습니다. 어댑터가 없는 사이트도 페이지 이동, 클릭, 폼 입력, 데이터 추출이 가능하다고 소개합니다."
+  },
   "jesdga95/basalt": {
    "date": "2026-12-07",
    "long": true,
@@ -1845,6 +1893,11 @@
    "date": "2026-10-29",
    "long": false,
    "text": "Macro는 이메일, 메시지, 문서, 작업, 에이전트, 통화, CRM을 하나의 인터페이스로 통합한 팀용 올인원 워크스페이스입니다. 모든 항목이 @ 링크로 연결되고 검색 가능하며, 팀 단위의 공유 AI 메모리를 활용하는 것이 핵심 아이디어입니다. SolidJS와 Rust로 만들어졌고, 여러 SaaS 도구를 따로 쓰면서 생기는 단절을 줄이려는 시도로 소개됩니다. 업무 도구를 한 시스템으로 통합하려는 소규모 팀에게 관심을 끌 만한 프로젝트입니다."
+  },
+  "magnitudedev/magnitude": {
+   "date": "2026-12-08",
+   "long": true,
+   "text": "Magnitude는 GPU, RAM, SSD에 모델을 나누어 올려서 일반적인 Mac과 PC에서도 강력한 오픈 모델을 실행할 수 있게 해주는 Rust 기반 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel GPU는 물론 CPU만으로도 동작한다고 소개합니다. 희소 MoE 모델의 전문가(experts)를 미리 가져오는 방식으로 메모리보다 큰 모델도 다룰 수 있다는 점이 특징입니다. 또한 Pi, OpenCode, Codex 같은 에이전트 도구와 한 번의 클릭으로 연결할 수 있으며, Apache 2.0 라이선스로 공개되어 있습니다."
   },
   "makecindy/cindy": {
    "date": "2026-10-25",
@@ -2110,6 +2163,11 @@
    "date": "2026-11-14",
    "long": false,
    "text": "Claude Trading Skills는 Claude Skills 기반으로 만든 주식 투자 워크플로 도구 모음으로, 장기 투자와 ETF, 배당주를 중심에 두고 조건이 좋을 때만 스윙 트레이딩을 보조 전략으로 쓰는 개인 투자자를 대상으로 합니다. 시장 분석, 기술적 차트, 경제 캘린더, 스크리너, 매매 전략 개발을 돕는 스킬을 제공하며, 매매 결정을 AI에 맡기기보다 시장 점검, 위험 관리, 거래 계획과 기록을 체계화하는 데 초점이 있습니다. 저장소는 교육과 연구 목적으로 명시되어 있으며 투자 자문이나 수익 보장이 아님을 분명히 하고 있습니다. Python으로 작성되었고 일본어 README도 함께 제공됩니다."
+  },
+  "tt-a1i/archify": {
+   "date": "2026-12-08",
+   "long": true,
+   "text": "Archify는 아이디어, 계획, 코드베이스를 인터랙티브 HTML 다이어그램이나 한 페이지짜리 답변으로 바꿔주는 오픈소스 도구입니다. Claude Code, Codex, Cursor 같은 AI 에이전트의 스킬로 설치해 자연어로 설명하면 10가지 다이어그램 유형을 만들 수 있다고 합니다. 아키텍처 진단, 1080p 영상 형태의 스토리 워크스루, PR 워크스루 기능도 함께 제공됩니다. 개발 문서뿐 아니라 여행 일정이나 학습 지도처럼 일상적인 내용을 시각화하는 데에도 쓸 수 있다고 소개합니다."
   },
   "twentyhq/twenty": {
    "date": "2026-10-22",
