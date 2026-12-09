@@ -39,6 +39,10 @@
   "ko": "ASUS A16(Snapdragon X2 Elite)에서 macOS를 부팅하는 EL2 하이퍼바이저 및 툴체인, Adreno Metal/IOGPU 스택 포함",
   "src": "EL2 hypervisor and toolchain that boots macOS on the ASUS A16 (Snapdragon X2 Elite), with an Adreno Metal/IOGPU stack"
  },
+ "Aditya1404Sal/wasmdroid": {
+  "ko": "📱 실제 Linux 커널을 WebAssembly로 컴파일해 브라우저 탭에서 그대로 실행되는 Android 17(LineageOS 24). 설치도 클라우드 폰도 필요 없습니다. 페이지를 열고 APK를 끌어다 놓으면 바로 실행됩니다.",
+  "src": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs."
+ },
  "AgriciDaniel/claude-seo": {
   "ko": "Claude Code용 범용 SEO 스킬. 기술 SEO, E-E-A-T, 스키마, GEO/AEO, 에이전트 준비도(Lighthouse Agentic Browsing, WebMCP, llms.txt), 백링크, 로컬 SEO, 이커머스, 국제 SEO, Google API, PDF/HTML/Excel 보고서 작성을 다루는 29개 하위 스킬과 20개 하위 에이전트를 포함합니다. 실시간 SEO 데이터를 위한 선택형 확장 기능 11개가 있습니다.",
   "src": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data."
@@ -655,6 +659,10 @@
   "ko": "Auto Ontology는 데이터 위에 의미론적이고 그래프 기반의 추론 계층을 구축하기 위한 Python 프레임워크입니다. 결정론적 쿼리 생성, 더 나은 컨텍스트 검색, LLM 및 에이전트 워크플로를 위한 더 설명 가능한 AI를 지원합니다.",
   "src": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows."
  },
+ "NVlabs/nanolize": {
+  "ko": "어떤 저장소든 나노 버전으로 줄입니다. 코드는 절반으로 줄이고 (선택된) 동작은 모두 유지합니다. Discord: https://discord.com/invite/dfVuTAB4GD",
+  "src": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD"
+ },
  "NationalSecurityAgency/ghidra": {
   "ko": "Ghidra는 소프트웨어 리버스 엔지니어링(SRE) 프레임워크입니다.",
   "src": "Ghidra is a software reverse engineering (SRE) framework"
@@ -755,6 +763,10 @@
   "ko": "터미널에서 동작하는 오픈소스 AI 코딩 에이전트",
   "src": "An open-source AI coding agent that lives in your terminal."
  },
+ "QwinkleTee/fastsh": {
+  "ko": "독립 실행형 Rust .exe로 제공되는 빠른 네이티브 Windows 10/11 명령 실행기, 스마트 웹 디스틸러, MCP 서버",
+  "src": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+ },
  "R0Y00/Xbox2Windows": {
   "ko": "x64 Windows에서 Xbox Series X|S 소프트웨어를 정적 재컴파일하는 연구 프로젝트입니다. 소스에서 직접 빌드한 CPU 및 GPU 테스트를 포함합니다. 전체 게임 시작은 검증되지 않았습니다.",
   "src": "Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified."
@@ -790,6 +802,10 @@
  "RinDig/icm-architect": {
   "ko": "에이전트 스킬: 모든 프로세스, 아이디어, 문제를 ICM 워크스페이스(에이전트 아키텍처로서의 폴더 구조)로 설계하거나, 기존 폴더를 이런 구조로 재구성합니다",
   "src": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+ },
+ "RitOnchain/awesome-claude-trading": {
+  "ko": "Claude 트레이딩 관련 자료를 엄선한 awesome 목록입니다.",
+  "src": "Curated list of awesome Claude trading resources."
  },
  "Riven-639/windows-dwm-blur-glass-customizer": {
   "ko": "Aero, Acrylic, Mica, 블러 및 투명 제목 표시줄 효과를 지원하는 무료 Windows 10·11 DWM 사용자 지정 도구입니다.",
@@ -1291,6 +1307,10 @@
   "ko": "무한 캔버스에 수천 개의 실시간 DOM 노드를 올릴 수 있습니다. GPU가 이를 그리고, 편집기로 선택·이동·크기 조절할 수 있으며, 셰이더와 전환 효과를 적용할 수 있고, AI 에이전트가 이를 읽고 가리킬 수 있습니다.",
   "src": "Put thousands of live DOM nodes on an infinite canvas: the GPU draws them, an editor selects, moves and resizes them, shaders and transitions run on them, and an AI agent can read them and point at them."
  },
+ "bigedpauprof1983/commonvault": {
+  "ko": "Commonvault 배너 (HTML 마크업)",
+  "src": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p"
+ },
  "bipro45/actual-multi-display-configurator": {
   "ko": "향상된 디스플레이 옵션을 갖춘 멀티 모니터 데스크톱 구성 설치 프로그램",
   "src": "Multi-Monitor Desktop Configuration Installer with Enhanced Display Options"
@@ -1338,6 +1358,10 @@
  "brightsongwrath/personal-data-deletor-osint": {
   "ko": "970개 데이터 브로커에게 당신의 데이터를 삭제하도록 요청하세요. 무료, 로컬 실행, 계정 불필요, 서버 없음.",
   "src": "Ask 970 data brokers to delete your data. Free, local, no account, no server."
+ },
+ "bunnymarcus/nano-banana-3-api": {
+  "ko": "🍌👉 Nano Banana 3 API — Gemini Nano Banana 3, Nano Banana Pro, Nano Banana 2.1용 Python, Node.js, cURL 클라이언트. 투명 PNG, 레이어, SVG, 8K 지원.",
+  "src": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K."
  },
  "c22dev/muguet": {
   "ko": "멀티플레이를 지원하는 GTA V의 iOS/macOS용 네이티브 Mach-O 포트",
@@ -1563,6 +1587,10 @@
   "ko": "jaxe: 안정적인 프레임 페이싱에 맞춰 조정된 Xbox Series 호환 레이어. GPL-3.0.",
   "src": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0."
  },
+ "elastic/elasticsearch": {
+  "ko": "무료 오픈소스 분산형 RESTful 검색 엔진",
+  "src": "Free and Open Source, Distributed, RESTful Search Engine"
+ },
  "elementalsouls/Claude-BugHunter": {
   "ko": "버그 헌팅과 외부 레드팀 작업을 위한 Claude Code 스킬 묶음으로, 스킬 85개, 슬래시 명령어 16개, 24개 핵심 취약점 유형에 걸쳐 큐레이션된 공개 보고서 패턴 681개, 그리고 엔터프라이즈 ID 및 인프라 공격 매트릭스를 포함합니다.",
   "src": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
@@ -1671,6 +1699,10 @@
   "ko": "Flutter로 모바일과 그 밖의 플랫폼에서 아름다운 앱을 쉽고 빠르게 만들 수 있습니다",
   "src": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond"
  },
+ "fluxcd/flux2": {
+  "ko": "개방형이고 확장 가능한 쿠버네티스용 지속적 배포 솔루션. GitOps Toolkit 기반.",
+  "src": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit."
+ },
  "forcequitOS/worse_query": {
   "ko": "iOS 26 및 27용 샌드박스 탈출, 또 한 번",
   "src": "A sandbox escape for iOS 26 and 27, again"
@@ -1727,6 +1759,10 @@
   "ko": "📨 최고의 에이전틱 소셜 미디어 예약 도구 🤖",
   "src": "📨 The ultimate agentic social media scheduling tool 🤖"
  },
+ "goharbor/harbor": {
+  "ko": "Harbor는 CNCF 졸업 프로젝트인 오픈소스 컨테이너 레지스트리로, 정책, 역할 기반 접근 제어, 취약점 스캔, 서명 기능으로 컨테이너 이미지와 기타 OCI 아티팩트를 안전하게 관리합니다.",
+  "src": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing."
+ },
  "gokayfem/glsl-studies": {
   "ko": "WebGL2용 GLSL ES 3.00으로 작성된 454개의 절차적 그래픽 연구. 직조 천과 동물 털부터 빙하 지형, 대기 광학까지 다룹니다. 각 연구에는 셰이더 소스와 렌더링된 미리보기가 포함됩니다.",
   "src": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview."
@@ -1763,6 +1799,10 @@
   "ko": "터미널에서 macOS 전체를 실행합니다.",
   "src": "Entire MacOS running in your terminal."
  },
+ "grafana/loki": {
+  "ko": "Prometheus와 비슷하지만 로그용입니다.",
+  "src": "Like Prometheus, but for logs."
+ },
  "groschen81-web/secure-desktop-installer": {
   "ko": "강화된 보안 기능을 갖춘 전문가용 데스크톱 설치 프로그램",
   "src": "Professional Desktop Installer with Enhanced Security Features"
@@ -1782,6 +1822,10 @@
  "headroomlabs-ai/headroom": {
   "ko": "LLM에 전달하기 전에 도구 출력, 로그, 파일, RAG 청크를 압축합니다. 코딩 에이전트에서는 토큰을 20% 줄이고, JSON에서는 60~95% 줄이며, 답변은 동일하게 유지합니다. 라이브러리, 프록시, MCP 서버로 제공됩니다.",
   "src": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server."
+ },
+ "helm/helm": {
+  "ko": "쿠버네티스 패키지 매니저",
+  "src": "The Kubernetes Package Manager"
  },
  "hembramneeraj3-create/aida-64-extreme": {
   "ko": "Aida 64 Extreme 2026: 모든 기능이 설정된 완전 독립형 데스크톱 설치본",
@@ -1904,8 +1948,8 @@
   "src": "免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku"
  },
  "jackwener/OpenCLI": {
-  "ko": "모든 웹사이트를 CLI로 만들고, AI 에이전트가 로그인된 브라우저를 사용하도록 합니다.",
-  "src": "Make Any Website into CLI & Use your logged-in browser by AI agent."
+  "ko": "아무 웹사이트나 CLI로 만들고, 로그인된 Chrome을 AI 에이전트(Claude Code, Cursor, MCP)용으로 자동화하세요. 170개 이상의 내장 사이트 어댑터와 범용 브라우저 기능을 제공합니다.",
+  "src": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives."
  },
  "jakubkrehel/skills": {
   "ko": "훌륭한 인터페이스를 만드는 데 도움을 주는 에이전트 스킬 모음입니다.",
@@ -2395,6 +2439,10 @@
   "ko": "7달러짜리 ESP32로 AI 모델이 실제 iPhone을 사용하게 하세요. AirPlay를 눈으로, USB HID를 손으로 쓰며, OpenAI 호환 비전 모델이면 무엇이든 가능합니다. Mac도, 개발자 계정도, 탈옥도 필요 없습니다.",
   "src": "Let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak."
  },
+ "onuncapca1973/patchmind-free-api-for-blender": {
+  "ko": "선택한 부분만 편집하는 무료 Blender용 AI. 영역을 그리거나 면을 고르거나 객체를 클릭해 리텍스처, 스타일 변경, 스컬프트, 교체를 할 수 있습니다. API 키가 필요 없습니다.",
+  "src": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed."
+ },
  "openai/codex-security": {
   "ko": "OpenAI의 보안 취약점 탐지, 검증 및 수정을 위한 Codex Security CLI 및 TypeScript SDK입니다. npm: https://www.npmjs.com/package/@openai/codex-security",
   "src": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security"
@@ -2511,6 +2559,10 @@
   "ko": "Blender용 AI 실험실: 관리자·작업자·검토자 에이전트 팀이 여러 단계의 장면 지시를 감독된 실험으로 수행합니다. 실시간 작업 보드, 검토 결과, 막힌 작업마다 한 번의 수정 시도, 이름 있는 실행 취소, 내장 MCP 서버를 제공합니다. · blender-ai-copilot-lab · blender · blender 3d · blender addon · blender plugin · blender extension",
   "src": "An AI lab for Blender where manager–worker–reviewer agent teams run multi-step scene briefs as supervised experiments—a live task board, review findings, one correction attempt per blocked task, named undo, and a built-in MCP server. · blender-ai-copilot-lab · blender · blender 3d · blender addon · blender plugin · blender extension"
  },
+ "prettier/prettier": {
+  "ko": "Prettier는 독자적인 스타일을 강제하는 코드 포매터입니다.",
+  "src": "Prettier is an opinionated code formatter."
+ },
  "prometheus/prometheus": {
   "ko": "Prometheus 모니터링 시스템이자 시계열 데이터베이스입니다.",
   "src": "The Prometheus monitoring system and time series database."
@@ -2554,6 +2606,10 @@
  "ramenvr/autopilot": {
   "ko": "어떤 게임이든 플레이",
   "src": "Play any game"
+ },
+ "rancher/rancher": {
+  "ko": "완전한 컨테이너 관리 플랫폼",
+  "src": "Complete container management platform"
  },
  "ranxianglei/billion-context": {
   "ko": "한 달 이상 이어지는 단일 세션(수십억 토큰), 작은 컨텍스트 윈도우(100K 컨텍스트면 충분), 토큰 절약(토큰 5배 절감)을 위한 컨텍스트 압축 플러그인. 컨텍스트 압축 플러그인(上下文压缩插件)으로, 월 단위 장기 세션을 지원하면서 작은 윈도우 환경에서도 토큰을 5배 덜 쓰도록 돕습니다. billion-context is all you need",
@@ -2602,6 +2658,10 @@
  "rickhayashi296/codex-executor-luau": {
   "ko": "Codex Executor Luau, Windows용 Codex Executor Luau, Codex Executor Luau, Codex Executor",
   "src": "Codex Executor Luau, Codex Executor Luau Windows, Codex Executor Luau, Codex Executor"
+ },
+ "righrasliastif1987/quadsmith": {
+  "ko": "Quadsmith 배너 (HTML 마크업)",
+  "src": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p"
  },
  "rinbayconra1977/mit-institute-free-ai-api": {
   "ko": "매사추세츠 공과대학교 AI 연구소입니다. 하나의 OpenAI 호환 엔드포인트로 Claude, GPT, GLM 등 모든 주요 모델을 무료로 사용할 수 있는 AI API이며, 영구 무료입니다.",
@@ -3191,6 +3251,10 @@
  "zeusinsight/FinderSearch": {
   "ko": "fsearch 기반의 빠른 퍼지 파일명 검색을 제공하는 네이티브 macOS 파일 브라우저",
   "src": "A native macOS file browser with fast fuzzy filename search, powered by fsearch."
+ },
+ "zeux/meshoptimizer": {
+  "ko": "메시를 더 작고 빠르게 렌더링할 수 있도록 만드는 메시 최적화 라이브러리",
+  "src": "Mesh optimization library that makes meshes smaller and faster to render"
  },
  "zhanghao123vip/ai-manju-skills": {
   "ko": "21개 주제를 다루는 AI 만화 드라마 전 과정 스킬: 한 문장 아이디어로 기획안, 자산 이미지 프롬프트, 회차별 대본, 콘티, 영상 프롬프트를 생성합니다. Claude Code, WorkBuddy, DeepSeek에서 사용할 수 있습니다.",
