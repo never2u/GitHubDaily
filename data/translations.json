@@ -31,6 +31,10 @@
   "ko": "공식 버전을 수정할 필요가 없고 display_errors나 limit_memory가 필요 없는 php2shell 익스플로잇.",
   "src": "A php2shell exploit that requires no modifications to the official version, and does not require display_errors or limit_memory."
  },
+ "ACE-Music/ACE-Music-V1-Flash": {
+  "ko": "ACE Music V1 Flash: 자신의 컴퓨터에서 텍스트로 전체 곡을 생성하며, 재생 속도보다 빠르게 스트리밍됩니다. MLX, PyTorch/vLLM, C++용 루프형 2B 언어 모델, DiT, 오디오 디코더를 포함합니다.",
+  "src": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
+ },
  "AFK-surf/xnulinux": {
   "ko": "Linux 안에서 로드 가능한 커널 모듈로 동작하는 XNU입니다(arm64 Linux용 macOS 퍼스널리티).",
   "src": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)"
@@ -543,6 +547,10 @@
   "ko": "명령줄 에이전트가 백그라운드에서 스스로 작업을 받아 끝까지 진행하도록 합니다. 평소에는 방해하지 않고, 판단이 어려운 일이 생기면 카드를 보내 결정을 요청합니다.",
   "src": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。"
  },
+ "KKKKhazix/khazix-skills": {
+  "ko": "데지털 생명 카즈크(数字生命卡兹克)가 공개한 AI 스킬 모음 | agent-cast(다중 모델 협업), leader, storage-analyzer, aihot, neat-freak, hv-analysis, khazix-writer — Claude Code, Codex 및 40개 이상의 에이전트 지원",
+  "src": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
+ },
  "Kianuni/Erosion-CN": {
   "ko": "iOS / iPadOS 시스템 설정 및 MobileGestalt 연구 도구 모음(중영 이중 언어 · 흰 사과 방지 보안 강화판) | 부트루프 방지 기능을 갖춘 iOS / iPadOS 시스템 설정 및 MobileGestalt 도구 모음(영어/중국어 이중 언어 지원)",
   "src": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-safe iOS / iPadOS System Configuration & MobileGestalt Toolbox (Bilingual EN/ZH)"
@@ -634,6 +642,14 @@
  "Meloong-Git/PCL": {
   "ko": "Minecraft 런처 Plain Craft Launcher(PCL).",
   "src": "Minecraft 启动器 Plain Craft Launcher（PCL）。"
+ },
+ "MervinPraison/PraisonAI": {
+  "ko": "규제가 엄격한 팀과 자신의 컴퓨터에서 AI를 쓰고 싶은 모든 사람을 위한 비공개 AI 에이전트. 완전히 오프라인으로 실행되는 오픈소스 Python 에이전트 프레임워크.",
+  "src": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+ },
+ "MeshInfiltratorGuide/Lossless-Scaling-Desktop": {
+  "ko": "Lossless Scaling은 이미지와 비디오를 화질 손실 없이 크기 조절하는 다용도 애플리케이션입니다. 여러 형식과 알고리즘을 지원하며, 플랫폼 전반에서 어떤 해상도에서도 선명함을 유지합니다.",
+  "src": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
  },
  "MichaelCade/90DaysOfDevOps": {
   "ko": "이 저장소는 개인이 공개적으로 배워 가는 프로젝트로 시작했으며, 이제는 커뮤니티의 많은 사람들을 위한 체계적인 학습 지도가 되었습니다. 원칙, 프로세스, 도구, 활용 사례 등 방대한 DevOps 전반을 3년간 다뤄 왔습니다.",
@@ -846,6 +862,10 @@
  "RitOnchain/awesome-claude-trading": {
   "ko": "Claude 트레이딩 관련 자료를 엄선한 awesome 목록입니다.",
   "src": "Curated list of awesome Claude trading resources."
+ },
+ "RitOnchain/awesome-free-ai-apis": {
+  "ko": "모든 무료 AI API를 모아 둔 큐레이션 목록: 검증된 제공자 89곳, 무료 모델 458개, 월 최대 200,000회 무료 요청.",
+  "src": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
  },
  "Riven-639/windows-dwm-blur-glass-customizer": {
   "ko": "Aero, Acrylic, Mica, 블러 및 투명 제목 표시줄 효과를 지원하는 무료 Windows 10·11 DWM 사용자 지정 도구입니다.",
@@ -1587,6 +1607,10 @@
   "ko": "Schedule I 모드 메뉴(MelonLoader) — 아이템 스포너, 무제한 현금, 경찰 무효화 및 속도 배율 [직접 다운로드] — 미리 빌드된 Windows 10/11 x64 릴리스 다운로드. 키워드: schedule 1, schedule i, 치트, 모드 메뉴, 트레이너, 모드, 세이브 편집기, melonloader.",
   "src": "Schedule I Mod Menu (MelonLoader) — Item Spawner, Unlimited Cash, No Police & Speed Multiplier [Direct Download] — Download prebuilt Windows 10/11 x64 release. Keywords: schedule 1, schedule i, schedule 1 cheat, schedule 1 mod menu, schedule 1 trainer, schedule 1 mods, schedule 1 save editor, melonloader."
  },
+ "dmtrKovalenko/fframes": {
+  "ko": "정말 빠른 프로그래매틱 비디오 렌더링 프레임워크",
+  "src": "programmatic video rendering framework that is actually fast"
+ },
  "dominikmartn/harp": {
   "ko": "하나의 사이드바에서 여러 Claude Code 및 Codex 에이전트를 나란히 실행하고, 어떤 에이전트가 사용자의 확인을 필요로 하는지 알려줍니다. Warp의 비공식 포크입니다.",
   "src": "Run many Claude Code and Codex agents side by side, in one sidebar that tells you which one needs you. An unofficial fork of Warp."
@@ -2140,8 +2164,8 @@
   "src": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
  },
  "langbot-app/LangBot": {
-  "ko": "채팅 안에서 작업하는 AI 에이전트 - 대화 속에서 AI가 일하게 하기(让 AI 在对话里干活) / 워크플로, 에이전트, 지식베이스 오케스트레이션, 플러그인 시스템 / Discord, Slack, LINE, Telegram, WeChat(企业微信, 企微智能机器人, 公众号), 飞书(페이슈), 钉钉(딩톡), QQ, Matrix용 봇 / ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica 등과 연동",
-  "src": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+  "ko": "채팅 안에서 일하는 AI 에이전트 - AI가 대화 속에서 작업하도록 합니다 / 워크플로, 에이전트, 지식 베이스 오케스트레이션, 플러그인 시스템 / Discord, Slack, LINE, Telegram, WeChat(企业微信, 企微智能机器人, 公众号), 飞书(페이슈), 钉钉(딩톡), QQ, WhatsApp, Matrix용 봇 / ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica 등과 연동",
+  "src": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
  },
  "laravel/rust": {
   "ko": "Laravel Rust는 야심 찬 애플리케이션을 위한 풀스택 웹 프레임워크입니다.",
@@ -2294,6 +2318,10 @@
  "mankidev/antialgorithm": {
   "ko": "창작 작업에서 모델이 처음 떠올리는 가장 평범한 선택에서 벗어나도록 유도하는 Claude Code 스킬: 이름, 아이디어, 포스터, UI 등.",
   "src": "Claude Code skill that steers the model away from its first, most average pick in creative work: names, ideas, posters, UI."
+ },
+ "maobao-ai/banana3-25d-parallax": {
+  "ko": "Nano Banana 3의 네이티브 RGBA 레이어 분해로 평면 이미지 한 장을 60fps 2.5D 패럴랙스 릴로 변환합니다. 실제 3D 깊이, 자동 인페인팅된 가림 영역, AI 모핑 없음. (Antigravity Agent Skill)",
+  "src": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
  },
  "marclou/mailcheap": {
   "ko": "보내는 이메일에 대해서만 요금을 내는 뉴스레터 서비스. 휴면 구독자에게는 요금이 없으며, beehiiv 등과 비교해 훨씬 저렴합니다. 오픈 소스이므로 직접 호스팅하거나 mailcheap.ai를 이용할 수 있습니다.",
@@ -3235,13 +3263,25 @@
   "ko": "앱과 웹을 조작해 작업을 대신 처리하는 Android용 온디바이스 AI 에이전트.",
   "src": "An on-device AI agent for Android that operates apps and the web to get things done for you."
  },
+ "warpdotdev/open-factory-spec": {
+  "ko": "Open Factory Spec은 소프트웨어 팩토리를 구축하기 위한 개방형 선언적 명세입니다.",
+  "src": "Open Factory Spec is an open, declarative specification for building software factories."
+ },
  "we-promise/sure": {
   "ko": "모두를 위한 (모두가 만든) 개인 금융 앱",
   "src": "The personal finance app for everyone (by everyone)"
  },
+ "weave-os/router": {
+  "ko": "에이전트 시스템을 위한 모델 라우터. 모든 프롬프트를 50ms 이내에 적합한 모델로 라우팅합니다. 엔드포인트만 바꾸면 비용을 40~70% 절감할 수 있습니다.",
+  "src": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+ },
  "weightcashiercupola/Gemini-Config-Checker-": {
   "ko": "Chain region scanner: Google AI Studio 및 Gemini에 접속할 수 있는 프록시 설정을 찾는 도구(로그인된 브라우저 확인, DPI 우회 방지 대응, Windows/macOS/Linux/Android 지원)",
   "src": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
+ },
+ "weightspacelabs/theta": {
+  "ko": "Theta - 신경망 기반 파운데이션 모델",
+  "src": "Theta - a foundation model of neural networks"
  },
  "weldbladesmithwharf/Gemini-Config-Checker-": {
   "ko": "체인 리전 스캐너: Google AI Studio와 Gemini에 접속할 수 있는 프록시 설정을 찾아줍니다(로그인된 브라우저 확인, DPI 차단 우회, Windows/macOS/Linux/Android 지원)",
@@ -3319,6 +3359,10 @@
  "xscreensaver-official/xscreensaver": {
   "ko": "공식 XScreenSaver GitHub 저장소는 없습니다.",
   "src": "There is no official XScreenSaver GitHub repository."
+ },
+ "xtool-org/xtool": {
+  "ko": "크로스 플랫폼 Xcode 대체 도구. SwiftPM으로 Linux, Windows, macOS에서 iOS 앱을 빌드하고 배포합니다.",
+  "src": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
  },
  "xuliang2024/wechat-notify-agent": {
   "ko": "기업 위챗(企业微信) 푸시 및 위챗 알림 게이트웨이(Server酱 / PushPlus 오픈소스 대체재) — Claude Code / AI 에이전트가 HTTP 한 번으로 개인 위챗에 메시지를 바로 보낼 수 있습니다 | 셀프 호스팅 WeCom / WeChat 알림 및 푸시 게이트웨이",
