@@ -23,6 +23,10 @@
   "ko": "컴퓨터나 휴대폰에서 쓰는 나만의 검열 없는 AI. 명령어 하나로 기기를 확인하고 순위가 가장 높은 모델을 골라 Ollama에 설치하고 최적화합니다. 무료, 오프라인, 비공개.",
   "src": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
  },
+ "51bodila/awesome-chatgpt-trading": {
+  "ko": "하나의 저장소에 두 가지 경로가 있습니다. 제로부터 퀀트 트레이딩을 배우거나, AI 트레이딩 에이전트 팀(Vibe-Trading, TradingAgents, OpenAI Agents SDK)과 함께 지금 바로 거래를 시작할 수 있습니다. 두뇌 역할은 GPT-6.3 Astra가 맡습니다. 백테스트, 강세 대 약세 위원회, Alpaca 기반 모의 및 실거래를 지원하며 ChatGPT, Codex와 함께 작동합니다.",
+  "src": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
+ },
  "51bodila/quant-trading-math": {
   "ko": "퀀트 트레이딩 봇의 수학 원리를 다룹니다. 10개 단계, 50개 공식, 148개의 검증된 파이썬 함수로 어떤 트레이딩 시스템에도 적용할 수 있습니다. 면접 질문도 포함되어 있습니다.",
   "src": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
@@ -220,8 +224,8 @@
   "src": "Self-hosted GPTibo storefront, admin and Go backend — sanitized MIT source"
  },
  "CopilotKit/OpenBot": {
-  "ko": "각자 전용 컴퓨터(브라우저, 파일, 도구)를 할당받는 오픈소스 AI 동료. 모든 동작은 실행 전에 결정되고 실행 후 기록됩니다. 어떤 AG-UI 에이전트든 가져와 사용할 수 있습니다.",
-  "src": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent."
+  "ko": "폐쇄형 AI 봇에 대한 오픈소스 대안으로, 직접 호스팅할 수 있습니다. 프로덕션에 바로 쓸 수 있고 완전히 커스터마이즈 가능하며, 모든 스택에 연결됩니다: 어떤 에이전트, 어떤 모델, 어떤 도구와도 함께 사용할 수 있습니다.",
+  "src": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
  },
  "Covex-Code/covex-neuron": {
   "ko": "AWS Trainium용 성능 최적화 프로덕션 LLM 추론 엔진 및 NKI 커널 스택, vLLM 기반.",
@@ -507,6 +511,10 @@
   "ko": "어떤 앱이든 복제할 수 있는 무료 Claude 스킬 11종. 앱을 역공학하고 재구축한 뒤 버그를 테스트하고 사용자들이 싫어하는 부분을 수정한다. 무료, MIT 라이선스.",
   "src": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT."
  },
+ "Jaksenc/icon-design": {
+  "ko": "Claude Code, Codex, Cursor를 위한 하나의 아이콘 스킬입니다. 앱의 아이콘에 맞추거나, 선명한 커스텀 아이콘 세트를 처음부터 그릴 수 있습니다.",
+  "src": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
+ },
  "JamesDimachkie/make-the-film": {
   "ko": "열린 브리프로부터 화면과 소리가 동기화된 짧은 영화와 모션 작품을 만드는 코딩 에이전트용 에이전트 스킬",
   "src": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief"
@@ -646,6 +654,10 @@
  "MervinPraison/PraisonAI": {
   "ko": "규제가 엄격한 팀과 자신의 컴퓨터에서 AI를 쓰고 싶은 모든 사람을 위한 비공개 AI 에이전트. 완전히 오프라인으로 실행되는 오픈소스 Python 에이전트 프레임워크.",
   "src": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+ },
+ "MeshInfiltratorGuide/Lossless-Scaling-2026": {
+  "ko": "Lossless Scaling은 이미지와 동영상을 화질 손실 없이 리사이즈하는 다용도 애플리케이션입니다. 여러 포맷과 알고리즘을 지원하며, 플랫폼에 관계없이 어떤 해상도에서도 선명함을 유지합니다.",
+  "src": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
  },
  "MeshInfiltratorGuide/Lossless-Scaling-Desktop": {
   "ko": "Lossless Scaling은 이미지와 비디오를 화질 손실 없이 크기 조절하는 다용도 애플리케이션입니다. 여러 형식과 알고리즘을 지원하며, 플랫폼 전반에서 어떤 해상도에서도 선명함을 유지합니다.",
@@ -882,6 +894,10 @@
  "Root0ne/gguf-radar": {
   "ko": "LLM 모델 파일을 실행하지 않고 숨겨진 악성코드와 변조된 채팅 템플릿이 있는지 검사하며, GGUF 파일의 깨끗한 사본을 만듭니다.",
   "src": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files."
+ },
+ "Rover1218/PixelPerch": {
+  "ko": "Windows 11용 다이내믹 아일랜드 스타일 UI와 유리 질감의 독(작업 표시줄 대체)입니다. 음악, 캘린더, 파일 선반, 클립보드 등을 제공합니다. Rust로 작성된 작은 파일 하나로 이루어져 있습니다.",
+  "src": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust."
  },
  "RyoTheOne/dxo-photolab-10-config": {
   "ko": "dxo-photolab-10: 완전 독립형 설정, 바로 실행 가능, 모든 기능 포함",
@@ -1234,6 +1250,10 @@
  "anhao/ai-pose-gallery-zh": {
   "ko": "중국어 AI 포즈 참고 이미지 갤러리 · 1439세트 / 2878장 이미지 · 완전 번역 · 의존성 없는 정적 갤러리",
   "src": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊"
+ },
+ "anomalyco/blood": {
+  "ko": "unsafe가 전혀 없고, 타입 기반 효과와 값 시맨틱을 갖추었으며, 자체 호스팅 컴파일러를 포함한 안전한 시스템 프로그래밍 언어입니다.",
+  "src": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
  },
  "anomalyco/hex": {
   "ko": "mac, Windows, Linux용 로컬 음성 받아쓰기",
@@ -2635,6 +2655,10 @@
   "ko": "검열 없는 NSFW AI 이미지 및 비디오 도구 내비게이션 (중국어 간체 번역판, 도구 54종과 엄선된 모델 튜토리얼 8종 포함, 18세 이상)",
   "src": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
  },
+ "papapitufo/atlas": {
+  "ko": "코드베이스를 중첩된 박스로 보여주고 변경 사항을 확인할 수 있는 Claude Code 플러그인입니다.",
+  "src": "Claude Code plugin: see a codebase as nested boxes, and what changed"
+ },
  "paperclipai/paperclip": {
   "ko": "업무에서 에이전트를 관리할 때 모두가 쓰는 오픈소스 앱입니다.",
   "src": "The open-source app everyone uses to manage agents at work"
@@ -2670,6 +2694,10 @@
  "peroroti1973/biomewright": {
   "ko": "Biomewright 배너가 포함된 HTML 마크업 조각입니다. 설명 텍스트가 없어 원문 그대로 둡니다: <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
   "src": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p"
+ },
+ "petergpt/cpp-3d-styles": {
+  "ko": "630가지 애니메이션 스타일과 15편의 장편 영화를 살펴보세요. 원하는 분위기를 찾고, 장면을 분석하고, C++ 코드를 새로운 장면에 맞게 수정할 수 있습니다.",
+  "src": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
  },
  "php/php-src": {
   "ko": "PHP 인터프리터",
@@ -3182,6 +3210,10 @@
  "twentyhq/twenty": {
   "ko": "AI를 위해 설계된, Salesforce의 오픈 대안.",
   "src": "The open alternative to Salesforce, designed for AI."
+ },
+ "twobirdsfly/Hentai-Park": {
+  "ko": "크로스 플랫폼 성인 콘텐츠 통합 클라이언트(成人内容聚合客户端)로, 이미지, 동영상, ASMR, 소설, 게임 리소스를 제공합니다. 통합 검색, 랭킹, 읽기 및 재생, 구독, 오프라인 다운로드, 개인정보 보호 기능을 지원합니다.",
+  "src": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
  },
  "twostraws/SwiftUI-Agent-Skill": {
   "ko": "Claude Code, Codex 및 기타 AI 도구를 위한 SwiftUI 에이전트 스킬입니다.",
