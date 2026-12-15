@@ -837,6 +837,43 @@
    ],
    "subheadline": "google-labs-code의 stitch-skills, 코딩 에이전트용 스킬 16종을 3개 플러그인으로 묶어 공개"
   },
+  "heygen-com/hyperframes": {
+   "date": "2026-12-15",
+   "headline": "HTML로 영상 만든다, 헤이젠 하이퍼프레임",
+   "highlights": [
+    "HTML, CSS, JavaScript로 영상을 정의하고 MP4로 렌더링, React 불필요",
+    "같은 입력이 같은 출력을 내는 결정론적 렌더링으로 CI와 회귀 테스트에 적합",
+    "Claude Code, Codex, Cursor 등 코딩 에이전트용 스킬 10종 제공",
+    "Apache 2.0 오픈소스, 렌더당 비용 없음, 무료 Studio 플랜 운영",
+    "GSAP, Lottie, Three.js 등 다양한 애니메이션 런타임을 어댑터로 지원"
+   ],
+   "image": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
+   "image_caption": "HTML로 작성한 영상이 MP4로 렌더링되는 HyperFrames의 대표 이미지",
+   "lead": "헤이젠(HeyGen)이 공개한 HyperFrames는 HTML, CSS, JavaScript와 미디어를 결정론적 MP4 영상으로 바꿔 주는 Apache 2.0 오픈소스 프레임워크입니다. Claude Code, Codex, Cursor 같은 코딩 에이전트와 함께 쓰도록 설계됐고, 무료 Studio 앱도 제공합니다.",
+   "sections": [
+    {
+     "heading": "무엇인가: 사람과 에이전트를 위한 영상 편집기",
+     "text": "HyperFrames는 영상을 설명하거나, 직접 촬영한 영상을 가져오거나, 마음에 드는 영상을 다시 만들면 프레임 단위까지 수정할 수 있는 실제 프로젝트를 만들어 주는 AI 영상 편집기입니다. 제목을 더 크게 하거나 컷을 빠르게 하거나 자막을 새로 달라고 요청하면 해당 부분만 바뀐다고 README는 설명합니다. 그 아래에는 HTML 기반 영상 렌더링 프레임워크가 있으며, CLI로 로컬에서 쓰거나 에이전트 스킬, 혹은 호스팅 제작 워크플로의 렌더링 코어로 활용할 수 있습니다. React는 필요하지 않습니다."
+    },
+    {
+     "heading": "작동 방식: 헤드리스 Chrome이 프레임을 찍는다",
+     "text": "영상은 HTML 파일로 정의하며, 데이터 속성으로 타이밍과 트랙을 지정합니다. 애니메이션은 GSAP, CSS, Lottie, Three.js, Anime.js, WAAPI 또는 직접 만든 프레임 어댑터로 구현할 수 있습니다. 브라우저에서 즉시 미리보기를 하고, 로컬이나 Docker에서 렌더링합니다. 렌더러는 헤드리스 Chrome에서 프레임마다 시점을 이동해 캡처하고 FFmpeg로 인코딩하므로 같은 입력은 같은 영상을 만듭니다. 빌드 단계 없이 index.html이 그대로 재생되는 점도 특징입니다."
+    },
+    {
+     "heading": "에이전트 스킬과 시작 방법",
+     "text": "HyperFrames는 10개의 스킬을 제공하며, 핵심은 /hyperframes 스킬입니다. 스킬은 영상 기획, 유효한 HTML 작성, 탐색 가능한 애니메이션 연결, 미디어 추가, 린트, 미리보기, 렌더링으로 이어지는 제작 루프를 에이전트에게 가르칩니다. Claude Code, Codex, Cursor, Gemini CLI, IBM Bob 등에서 쓸 수 있습니다. 직접 쓰려면 Node.js 22.19 이상과 FFmpeg가 필요하며, hyperframes cloud render로 클라우드 렌더링이나 자체 AWS Lambda 렌더링도 가능합니다. npx hyperframes share로 렌더링 결과를 리뷰용으로 공유하는 기능도 있습니다."
+    },
+    {
+     "heading": "디자인 시스템과 커뮤니티",
+     "text": "frame.md는 웹용 design.md를 카메라 앞에 맞게 바꿔 주는 변환 계층으로, 에이전트가 규모감을 추측하지 않고 홍보 영상을 구성하도록 돕습니다. 커뮤니티 스킬로는 3D 자막을 만드는 camera-3d-captions, 콜라주 설명 영상용 vox-explainer 등이 소개됩니다. 다만 커뮤니티가 관리하는 만큼 사용 전 검토가 필요하다는 안내가 붙어 있습니다."
+    },
+    {
+     "heading": "요금과 라이선스",
+     "text": "프레임워크는 렌더당 비용이나 상업 이용 제한이 없는 Apache 2.0입니다. HyperFrames Studio에는 에이전트가 포함된 무료 플랜이 있고, 새 웹 계정은 최대 2만 크레딧을 한 번 받습니다. 월 25달러 Pro는 HeyGen Video 1, Seedance 2.5, Lyria 3 Pro 등 상위 모델과 월 2만 5천 크레딧을 제공합니다."
+    }
+   ],
+   "subheadline": "에이전트를 위한 오픈소스 AI 영상 편집기, HTML을 쓰면 MP4가 나온다"
+  },
   "hindsightai/hindsight": {
    "date": "2026-12-10",
    "headline": "기억을 넘어 학습하는 에이전트 메모리 Hindsight",
@@ -1582,9 +1619,9 @@
    "text": "ARTEX는 자체 호스팅이 가능한 AI 기반 자율 침투 테스트 시스템으로, Go로 작성되었고 모델에 구애받지 않는 구조를 갖추고 있습니다. 계획자 에이전트가 목표를 세부 의도로 나누고 워커가 실제 도구를 실행하며, 발견한 취약점은 이를 증명하는 HTTP 요청과 응답 기록에 연결되어 근거를 남깁니다. 범위 규칙, 승인 게이트, 예산 제한 같은 안전장치를 함께 갖춰 자율 실행을 통제하려는 점이 눈에 띕니다. 이 저장소는 Autumn-27/ARTEX를 이어받은 커뮤니티 프로젝트이며 AGPL-3.0 라이선스를 따릅니다."
   },
   "BitterSecurity/Decepticon": {
-   "date": "2026-12-05",
-   "long": false,
-   "text": "디셉티콘(Decepticon)은 레드팀 작업을 자율적으로 수행하는 해킹 에이전트 도구로, Docker 기반으로 직접 설치해 터미널 CLI에서 운영할 수 있습니다. 기본 실행 시 LiteLLM, PostgreSQL, Neo4j 등 핵심 관리 구성요소가 올라가고, BloodHound CE나 Sliver C2 같은 전문 도구는 필요할 때 에이전트가 직접 띄우는 구조가 특징입니다. 보안 점검을 자동화하려는 레드팀 실무자에게 관심을 끌 만한 프로젝트입니다."
+   "date": "2026-12-15",
+   "long": true,
+   "text": "Decepticon은 레드팀 작업을 위한 자율 해킹 에이전트로, 파이썬으로 작성되었고 먼저 오픈소스 CLI 데모로 공개되었습니다. 설치 전제 조건은 Docker와 Docker Compose v2이며, 기본 실행 시 LiteLLM, PostgreSQL, Neo4j 같은 핵심 서비스가 로컬에서 올라가고 터미널 CLI가 열립니다. 또한 Claude Code나 Codex에 MCP 서버로 등록해 사용할 수 있고, pip으로 설치하는 클라이언트 SDK도 제공합니다. 프로젝트는 Rust 포팅, 데스크톱 앱, 그리고 자체 호스팅 웹 워크스페이스를 준비 중이라고 밝히고 있습니다."
   },
   "ChromeDevTools/chrome-devtools-mcp": {
    "date": "2026-12-05",
@@ -1976,6 +2013,11 @@
    "long": true,
    "text": "Cursor 플러그인 저장소는 주요 개발 도구, 프레임워크, SaaS 제품용 공식 플러그인을 모아 둔 다중 플러그인 마켓플레이스다. 각 플러그인은 저장소 루트 아래 독립된 디렉터리로 존재하며 .cursor-plugin/plugin.json 매니페스트로 정의된다. 루트의 marketplace.json이 전체 플러그인 목록을 관리하는 구조이며, 라이선스는 MIT다."
   },
+  "danieldaeschle/rusty-teams": {
+   "date": "2026-12-15",
+   "long": false,
+   "text": "Rusty Teams는 Rust로 작성된 Microsoft Teams 네이티브 채팅 클라이언트로, Windows, Linux, macOS에서 실행되며 업무 계정으로 로그인해 사용합니다. 로컬 캐시에서 빠르게 시작한 뒤 Teams 실시간 소켓으로 동기화하며, 비밀번호는 클라이언트가 직접 보지 않는다고 설명합니다. 채널과 채팅, 메시지 편집과 반응, 오프라인 전문 검색 등의 기능을 갖추고 있습니다. 다만 비공식 프로젝트이고 Teams 웹 API를 사용하므로 API 변경의 영향을 받을 수 있습니다."
+  },
   "debpalash/VoiceStudio": {
    "date": "2026-10-16",
    "long": true,
@@ -2111,6 +2153,11 @@
    "long": true,
    "text": "ha-mcp는 Claude, ChatGPT 등 AI 어시스턴트가 Home Assistant를 설정하고 자동화할 수 있도록 연결해 주는 MCP 서버 프로젝트입니다. HACS나 Home Assistant 마켓플레이스에서 HA-MCP 통합 구성요소로 설치하며, 관리자 액세스 토큰과 클라이언트 접속 방식을 설정 화면에서 고르는 방식으로 동작합니다. 모든 설치 유형에서 동일한 기능을 제공한다고 소개되어 스마트홈을 자연어로 다루고 싶은 사용자에게 유용해 보입니다. 다만 관리자 권한을 가진 계정을 다루는 만큼 전용 계정을 만드는 것이 권장된다는 점을 함께 살펴볼 필요가 있습니다."
   },
+  "horizon-rust/horizon": {
+   "date": "2026-12-15",
+   "long": true,
+   "text": "Horizon은 Minecraft 26.3을 Rust로 처음부터 다시 작성한 프로젝트로, 기존 월드와 서버에서 플레이하는 것을 목표로 합니다. 바닐라 생존, 크리에이티브, 하드코어 모드를 지원하며 기존 세이브 파일도 그대로 열린다고 설명합니다. 멀티플레이, 자체 모드 시스템, 고성능을 내세우는 전용 서버 소프트웨어도 함께 제공합니다. 게임 파일은 사용자가 구매한 Minecraft: Java Edition에서 빌드되며, 공식 제품이 아니고 Mojang이나 Microsoft와 관련이 없다는 점도 README에 명시되어 있습니다."
+  },
   "hyprwm/Hyprland": {
    "date": "2026-11-02",
    "long": false,
@@ -2207,9 +2254,9 @@
    "text": "Cindy는 여러 하네스, 모델, 도구를 하나의 에이전트로 묶어 프로젝트와 앱에서 실제 작업을 끝내도록 만든 오픈소스 AI 에이전트입니다. 이 저장소는 데스크톱과 모바일 앱, 공유 패키지를 담은 pnpm 모노레포 클라이언트이며 Apache-2.0 라이선스로 공개되어 있습니다. 현재는 Claude Code와 Codex를 지원하고, 메모리와 스킬, 자동화 등을 사용자가 직접 바꿔 쓸 수 있다는 점이 특징입니다."
   },
   "mattpocock/skills": {
-   "date": "2026-10-31",
+   "date": "2026-12-15",
    "long": true,
-   "text": "매트 포콕(Matt Pocock)이 실제 개발에 쓰는 에이전트 스킬을 모은 저장소로, 바이브 코딩이 아닌 실전 엔지니어링을 위한 도구 모음이다. 스킬은 작고 수정하기 쉬우며 조합 가능하도록 설계되었고, 어떤 모델과도 함께 쓸 수 있다고 소개한다. 특히 /grill-me와 /grill-with-docs로 에이전트에게 작업 내용을 꼼꼼히 질문받아 요구사항을 맞추는 방식이 핵심 기능으로 꼽힌다. 다른 프로세스 도구와 달리 작업 통제권을 개발자에게 남겨 둔다는 점이 특징이다."
+   "text": "mattpocock/skills는 저자가 실제 개발에 매일 쓰는 에이전트 스킬 모음으로, 작고 수정하기 쉬우며 조합 가능하도록 설계되었습니다. Claude Code, Codex, GitHub Copilot, Gemini CLI 등 여러 에이전트에 설치할 수 있으며, 플러그인 방식은 자동 업데이트되고 skills.sh로 복사한 파일은 직접 갱신해야 합니다. 핵심은 /grill-me 같은 스킬로 에이전트가 먼저 질문을 던지게 해 요구사항의 오해를 줄이는 접근입니다."
   },
   "max-sixty/worktrunk": {
    "date": "2026-11-03",
@@ -2292,14 +2339,19 @@
    "text": "nvm은 여러 Node.js 버전을 동시에 설치하고 전환해 쓸 수 있게 해주는 POSIX 호환 bash 스크립트입니다. 설치 스크립트로 간단히 설치하고 업데이트할 수 있으며, nvm use 명령으로 버전을 바꾸고 .nvmrc 파일을 활용한 자동 전환도 지원합니다. Docker, Alpine Linux, WSL 등 다양한 환경에서의 설치와 문제 해결 가이드도 함께 제공합니다."
   },
   "obra/superpowers": {
-   "date": "2026-10-17",
-   "long": true,
-   "text": "Superpowers는 코딩 에이전트가 따를 수 있는 조합형 스킬과 초기 지침으로 구성된 소프트웨어 개발 방법론 프레임워크입니다. 에이전트가 바로 코드를 쓰지 않고 먼저 요구사항을 묻고, 설계를 작은 단위로 나눠 확인받은 뒤 구현 계획을 세우는 흐름을 따릅니다. TDD, YAGNI, DRY 원칙을 강조하며 Claude Code, Cursor, Gemini CLI 등 여러 하네스에 설치할 수 있습니다. 스킬이 자동으로 트리거되어 사용자가 별도 조작을 하지 않아도 된다는 점이 특징입니다."
+   "date": "2026-12-15",
+   "long": false,
+   "text": "Superpowers는 코딩 에이전트를 위한 소프트웨어 개발 방법론으로, 조합 가능한 스킬 세트와 이를 에이전트가 제대로 쓰도록 하는 지침으로 구성되어 있습니다. 에이전트가 바로 코딩하지 않고 질문으로 설계를 정리한 뒤 짧은 단위로 사양을 확인받고 구현 계획을 세우는 흐름을 따릅니다. Claude Code, Codex CLI, Cursor, Gemini CLI 등 많은 에이전트를 지원하며 TDD, YAGNI, DRY 원칙을 강조합니다."
   },
   "openai/codex-security": {
    "date": "2026-11-12",
    "long": true,
    "text": "Codex Security는 코드베이스에서 취약점을 찾고, 검증하고, 수정하는 것을 돕는 도구로, OpenAI가 제공하는 CLI와 TypeScript SDK 형태로 배포됩니다. Codex 세션 안에서 보안 워크플로를 실행하거나 터미널과 CI 환경에서 저장소를 스캔하는 방식으로 사용할 수 있습니다. 스캔 결과로 보고서와 발견 항목을 저장하고, 패치 생성이나 기존 수정 사항 검증도 이어서 할 수 있습니다. Linear, Jira, GitHub 같은 이슈 트래커 연동과 SARIF, JSON, CSV 내보내기도 지원해 보안 점검을 개발 워크플로에 자연스럽게 녹이려는 프로젝트입니다."
+  },
+  "openai/plugins": {
+   "date": "2026-12-15",
+   "long": false,
+   "text": "openai/plugins는 Codex 플러그인 예제를 모아 둔 저장소로, 각 플러그인은 .codex-plugin/plugin.json 매니페스트와 선택적인 skills, MCP 설정, hooks 같은 파일로 구성됩니다. figma, notion, expo, netlify 등 여러 서비스용 플러그인 예시가 포함되어 있으며, 기본 마켓플레이스와 API 키 로그인 사용자용 마켓플레이스가 따로 있다고 설명합니다. 직접 플러그인을 만들려는 개발자가 구조를 참고하기에 적합한 자료입니다."
   },
   "openvinotoolkit/openvino": {
    "date": "2026-11-27",
