@@ -66,6 +66,39 @@
    ],
    "subheadline": "12개 하네스·61개 제공자를 하나의 로컬 프록시로 묶는 오픈소스 프로젝트"
   },
+  "BitterSecurity/Decepticon": {
+   "date": "2026-12-16",
+   "headline": "자율 레드팀 AI 에이전트 데카이콘 공개",
+   "highlights": [
+    "정찰·익스플로잇·권한 상승·횡적 이동·C2까지 실제 공격 체인 수행",
+    "Kali Linux 샌드박스와 이중 네트워크로 격리 실행",
+    "킬체인 단계별 16개 전문 에이전트, 목표마다 새 컨텍스트 사용",
+    "주요 LLM 제공자와 구독 OAuth를 지원하는 폴백 체인",
+    "명시적 서면 승인 없는 시스템에 사용 금지, Apache-2.0 라이선스"
+   ],
+   "image": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/HEAD/assets/web-preview/01-workspace.png",
+   "image_caption": "Decepticon 오픈소스 CLI 데모 화면",
+   "lead": "BitterSecurity가 공개한 Decepticon은 정찰부터 권한 상승, 횡적 이동, C2까지 실제 공격자의 방식으로 수행하는 자율 레드팀 에이전트입니다. Docker Compose 기반으로 로컬에서 실행되며 터미널 CLI와 Python SDK를 함께 제공합니다.",
+   "sections": [
+    {
+     "heading": "스캐너가 아닌 레드팀 에이전트",
+     "text": "README는 AI와 해킹을 결합한 많은 데모가 nmap을 돌려 보고서를 내는 수준에 그친다고 지적하며, Decepticon은 전문적인 자율 레드팀 에이전트라고 소개합니다. OPPLAN을 읽고 열리는 경로에 따라 피벗과 기법 연계를 통해 목표를 추구합니다. 모든 레드 작전은 운영자가 승인한 대상과 RoE에서 시작합니다. 선택형 Plan 모드를 쓰면 Soundwave의 논의와 7개의 계획 문서가 읽기 전용 RoE와 함께 추가됩니다."
+    },
+    {
+     "heading": "구조와 샌드박스 격리",
+     "text": "네트워크는 둘로 나뉩니다. 관리 영역(decepticon-net)에는 LiteLLM, PostgreSQL, Skillogy, LangGraph가 상시 가동되고, 샌드박스와 C2 서버, 대상은 sandbox-net에 놓입니다. 모든 명령은 Kali Linux 샌드박스 안에서 실행되며, msfconsole, sliver-client, evil-winrm 같은 대화형 도구도 tmux 세션과 자동 프롬프트 감지로 다룹니다. BloodHound CE, Sliver C2, REA/Ghidra 등 전문 워크로드는 오케스트레이터가 ops_start(...)를 호출할 때만 기동합니다. Neo4j는 두 네트워크에 걸쳐 있어 샌드박스에서 얻은 결과를 지식 그래프에 저장할 수 있습니다."
+    },
+    {
+     "heading": "16개 전문 에이전트와 모델 지원",
+     "text": "에이전트는 킬체인 단계별로 16개가 구성되며 목표마다 새 컨텍스트 윈도우를 사용해 불필요한 누적 정보를 줄입니다. 오케스트레이션, 정찰, 공격, 사후 공격, 취약점 연구와 함께 AD, 클라우드, 스마트 컨트랙트, 리버싱, 분석 전문 에이전트가 있습니다. 모델은 Anthropic, OpenAI, Google Gemini, DeepSeek, xAI, Mistral, OpenRouter, Ollama(로컬) 등을 지원하며 보유한 자격 증명 우선순위에 따라 폴백 체인을 구성합니다. Claude나 ChatGPT 등의 구독 OAuth도 쓸 수 있고 설정은 decepticon onboard로 합니다."
+    },
+    {
+     "heading": "사용 방법과 향후 계획",
+     "text": "macOS, Linux, Windows(PowerShell 또는 WSL2)에서 Docker와 Docker Compose v2로 설치합니다. 인터랙티브 CLI는 슬래시 명령, 입력 기록 검색, /resume, /queue 등을 제공합니다. MCP 서버를 등록해 Claude Code나 Codex에서 쓸 수 있고, PyPI의 decepticon 클라이언트 SDK로 에이전트 팩토리, 미들웨어, 도구, 스킬을 가져다 쓸 수도 있습니다. 프로젝트는 Rust 이식과 데스크톱 앱을 준비 중이며, 터미널·브라우저·Ghidra·BloodHound를 한 화면에 모은 웹 워크스페이스를 자체 호스팅 Docker 이미지로 무료 공개할 예정입니다."
+    }
+   ],
+   "subheadline": "nmap 실행과 보고서 작성을 넘어 실제 공격 체인을 수행하는 오픈소스 해킹 에이전트"
+  },
   "Comfy-Org/ComfyUI": {
    "date": "2026-10-19",
    "headline": "ComfyUI, 노드 기반 AI 창작 엔진의 표준을 노린다",

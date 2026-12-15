@@ -55,6 +55,10 @@
   "ko": "ASUS A16(Snapdragon X2 Elite)에서 macOS를 부팅하는 EL2 하이퍼바이저 및 툴체인, Adreno Metal/IOGPU 스택 포함",
   "src": "EL2 hypervisor and toolchain that boots macOS on the ASUS A16 (Snapdragon X2 Elite), with an Adreno Metal/IOGPU stack"
  },
+ "ActivistHide/BorderlessGaming-Enhanced": {
+  "ko": "Borderless Gaming 9.5.9(GPL-2.0)의 비공식 고급 포크. 규칙 엔진, 프로필, HDR10, DPI 배율, 안티치트 안전 모드. Windows 10/11 x64, 설치 프로그램 및 포터블 ZIP 제공.",
+  "src": "Unofficial enhanced fork of Borderless Gaming 9.5.9 (GPL-2.0). Rule engine, profiles, HDR10, DPI scaling, anti-cheat safe mode. Windows 10/11 x64, installer and portable ZIP."
+ },
  "Aditya1404Sal/wasmdroid": {
   "ko": "📱 실제 Linux 커널을 WebAssembly로 컴파일해 브라우저 탭에서 그대로 실행되는 Android 17(LineageOS 24). 설치도 클라우드 폰도 필요 없습니다. 페이지를 열고 APK를 끌어다 놓으면 바로 실행됩니다.",
   "src": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs."
@@ -87,9 +91,17 @@
   "ko": "터미널, 앱, IDE, 휴대폰에서 Claude Code, Codex, Antigravity, VSCode, Pi, OpenCode(그 밖의 하네스 6종 포함)를 무료로(무료 토큰 13억 개 이상) 사용하세요. 이제 브라우저에서도 OpenClaw처럼 네이티브 브라우저 세션(다중 하네스 및 다중 모델)으로 사용할 수 있습니다(음성 지원, ToS 친화적)",
   "src": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
  },
+ "AmberVendorRuminate/btcrecover-Enhanced": {
+  "ko": "btcrecover 0.17.13(GPL-2.0)의 비공식 고급 포크. CLI 대신 마법사 방식 UI, 지갑/KDF 자동 감지, 체크포인트 방식 GPU 실행, 시드 오타 모델, 보고서 기능. Windows x64, 오프라인 동작.",
+  "src": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline."
+ },
  "Ansub/tv-detox": {
   "ko": "Claude Code나 Codex로 오래된 Android TV를 다시 빠르게 만듭니다. 광고 없는 간단한 홈 화면과 이를 정리하는 프롬프트를 제공합니다.",
   "src": "Make an old Android TV fast again with Claude Code or Codex: a tiny ad-free home screen plus the prompt to clean it up"
+ },
+ "Archmorattle/ExplorerPatcher-Enhanced": {
+  "ko": "ExplorerPatcher 26100.6(GPL-2.0)의 비공식 고급 포크. INI 기반 설정 GUI, 프리셋, 충돌 방지 기능, 명령 한 번으로 롤백, 업데이트 채널. Windows 11 22H2 이상 x64.",
+  "src": "Unofficial enhanced fork of ExplorerPatcher 26100.6 (GPL-2.0). Settings GUI over the INI, presets, crash guard, one-command rollback, update channels. Windows 11 22H2+ x64."
  },
  "Arda313131882/aion-2-trainer-tool": {
   "ko": "Aion 2 AI 프롬프트 엔지니어링 툴킷 - 독립형 데스크톱 트레이너 설치본",
@@ -278,6 +290,10 @@
  "DevedevT/FFmpeg-GUI-Editor-Windows": {
   "ko": "Windows용 경량 휴대용 FFmpeg GUI 및 무손실 비디오 트리머(바로 사용 가능한 .exe). 영어, 러시아어, 중국어, 독일어, 프랑스어, 이탈리아어를 지원합니다.",
   "src": "Lightweight portable FFmpeg GUI & lossless video trimmer for Windows (ready-to-use .exe). Supports English, Russian, Chinese, German, French & Italian."
+ },
+ "Dgkncn/antigravity-breakarmor": {
+  "ko": "Google Antigravity(AGY) v4.5 원클릭 풀파워 직결 배포 키트(간결한 잘림 방지 규약 / 3단계 강화 Hook / 자동 업데이트 동결 / 비동기 실시간 상태 플로팅 창 / 원클릭 무손실 롤백) | nnnnbbbplus 원작",
+  "src": "Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创"
  },
  "DietrichGebert/ponytail": {
   "ko": "AI 에이전트가 방 안에서 가장 게으른 시니어 개발자처럼 생각하게 만듭니다. 최고의 코드는 작성하지 않은 코드입니다.",
@@ -494,6 +510,10 @@
  "Infisical/infisical": {
   "ko": "Infisical은 시크릿, 인증서, 접근 권한, AI 에이전트를 보호하기 위한 오픈소스 플랫폼입니다.",
   "src": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+ },
+ "Intelfy-Co/virality-skills": {
+  "ko": "Intelfy의 무료 게임 데이터 API를 기반으로 사람들이 클릭하고 싶어 하는 게임을 만들기 위한 에이전트 스킬. 첫 번째 기능은 내 분야 상위 게임들이 쓰는 Roblox 썸네일과 아이콘 분석입니다.",
+  "src": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do."
  },
  "IsaiaR09/daemon-pro-desktop": {
   "ko": "daemon-pro: 모든 기능이 포함된 완전 독립형 데스크톱 설치본",
@@ -1259,6 +1279,10 @@
   "ko": "안전하고 빠르며 효율적이고, 알리바바 규모에서 검증되었습니다. 결정적 파이프라인과 LLM 에이전트를 결합한 하이브리드 코드 리뷰 도구로, 정밀한 라인 단위 코멘트를 제공하며 NPE, 스레드 안전성, XSS, SQL 인젝션 등 다국어 기본 규칙셋을 내장하고 OpenAI 및 Anthropic과 호환됩니다.",
   "src": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
  },
+ "ampdonortrolley/antimicrox-Enhanced": {
+  "ko": "AntiMicroX 3.4.1(GPL-3.0)의 비공식 고급 포크. 게임별 자동 프로필, 자이로 에이밍, 매크로 녹화기, 1,000Hz 폴링, 지연 시간 모니터. Windows x64.",
+  "src": "Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles, gyro aiming, macro recorder, 1 000 Hz polling, latency monitor. Windows x64."
+ },
  "andrew-babo/muse4ai": {
   "ko": "Muse4AI: AI 에이전트가 이미지와 영상을 만들 수 있게 해줍니다. REST, MCP, OAuth를 통해 Muse에 연결하는 로컬 Windows 브리지입니다.",
   "src": "Muse4AI — let your AI agent make the pictures and the videos. Local Windows bridge for Muse via REST, MCP, and OAuth."
@@ -1434,6 +1458,10 @@
  "berkantay/gpucanvas": {
   "ko": "무한 캔버스에 수천 개의 실시간 DOM 노드를 올릴 수 있습니다. GPU가 이를 그리고, 편집기로 선택·이동·크기 조절할 수 있으며, 셰이더와 전환 효과를 적용할 수 있고, AI 에이전트가 이를 읽고 가리킬 수 있습니다.",
   "src": "Put thousands of live DOM nodes on an infinite canvas: the GPU draws them, an editor selects, moves and resizes them, shaders and transitions run on them, and an AI agent can read them and point at them."
+ },
+ "bharinosha/portfolio-analysis": {
+  "ko": "미국 주식 포트폴리오 분석: CAGR, 샤프, 소르티노, 최대 낙폭, 칼마 등 성과 지표, 효율적 프런티어, 최대 샤프 및 최소 변동성 포트폴리오, 몬테카를로, 리스크 패리티와 리밸런싱. CLI와 Python 기반, Yahoo Finance 실시간 가격 사용, API 키 불필요.",
+  "src": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key."
  },
  "bigedpauprof1983/commonvault": {
   "ko": "Commonvault 배너 (HTML 마크업)",
@@ -2962,6 +2990,10 @@
  "s1dashu/quiet-md": {
   "ko": "macOS와 Windows를 위한 매우 빠른 네이티브 노트 앱입니다. Rust와 GPUI로 만들었고, 로컬 우선으로 동작하며 Feishu/Lark DocxXML과 호환됩니다.",
   "src": "Blazing-fast native notes app for macOS & Windows. Rust + GPUI, local-first, compatible with Feishu/Lark DocxXML."
+ },
+ "saadkamal/opensky": {
+  "ko": "macOS, Windows, Linux에서 쓸 수 있는 OpenAI Skydive의 실험적 오픈소스 대안. 음성이나 텍스트로 데스크톱을 제어합니다. Codex의 GPT-6.3 Astra로 Opensky를 만들었습니다.",
+  "src": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex."
  },
  "sai2fast/zword": {
   "ko": "AI 에이전트를 위해 만든 리버스 엔지니어링 엔진. 전체 바이너리를 몇 초 만에 디컴파일하며, 모든 답변은 원본 바이트에 근거합니다.",
