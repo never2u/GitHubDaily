@@ -7,6 +7,10 @@
   "ko": "Mac 메뉴 바와 iPhone에서 집을 실시간 3D 모델로 보여줍니다. Smart Life, Home Assistant, Philips Hue, Apple Home을 통해 조명과 에어컨을 제어할 수 있습니다.",
   "src": "Your home as a live 3D model in the Mac menu bar and on iPhone — lights and ACs via Smart Life, Home Assistant, Philips Hue and Apple Home."
  },
+ "11charts/11charts-app": {
+  "ko": "암호화폐용 무료 주문 흐름 터미널입니다. 풋프린트, 델타 클러스터, CVD, TPO, DOM, 틱 리플레이를 제공하며 Windows와 macOS를 지원합니다.",
+  "src": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS."
+ },
  "21stware/bowel": {
   "ko": "Bowel은 macOS, Windows, Linux, Android용 mihomo 클라이언트입니다",
   "src": "Bowel is a mihomo client for macOS, Windows, Linux and Android."
@@ -687,6 +691,10 @@
   "ko": "Minecraft 런처 Plain Craft Launcher(PCL).",
   "src": "Minecraft 启动器 Plain Craft Launcher（PCL）。"
  },
+ "MengTo/Skills": {
+  "ko": "Codex, Claude, Cursor 등 AI 코딩 에이전트를 사용하는 디자이너와 빌더를 위한 에이전트 스킬",
+  "src": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
+ },
  "MervinPraison/PraisonAI": {
   "ko": "규제가 엄격한 팀과 자신의 컴퓨터에서 AI를 쓰고 싶은 모든 사람을 위한 비공개 AI 에이전트. 완전히 오프라인으로 실행되는 오픈소스 Python 에이전트 프레임워크.",
   "src": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
@@ -1079,6 +1087,10 @@
   "ko": "Playwright와 AI를 기반으로 한 센위(闲鱼, Xianyu) 다중 작업 실시간/예약 모니터링 및 지능형 분석 시스템으로, 기능이 잘 갖춰진 백엔드 관리 UI를 제공합니다. 방대한 센위 상품 중에서 마음에 드는 제품을 찾을 수 있도록 도와줍니다.",
   "src": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。"
  },
+ "VGLALALA/vodka-rdna": {
+  "ko": "AMD Radeon 카드에서 실행되도록 만든 Xbox Series 호환 레이어 VODKA입니다. skuza-oss/vodka의 포크이며, RX 7900 XTX에서 테스트된 초기 버전입니다.",
+  "src": "VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX."
+ },
  "VITASID57/bluntcore-intimacy-lab": {
   "ko": "🧬 钝核｜인간-기계 친밀 실험실 · Bluntcore Intimacy Lab: 인간-AI 연애, 성인용 AI, 프롬프트, 메모리, 에이전트, 모델 테스트 및 실험 기록.",
   "src": "🧬 钝核｜人机亲密实验室 · Bluntcore Intimacy Lab｜人机恋、成人 AI、Prompt、Memory、Agent、模型床测与实验记录。"
@@ -1178,6 +1190,10 @@
  "Zagitta/gpu-unlock": {
   "ko": "Nvidia 3000 시리즈 카드에서 FP/BF16 명령 처리율을 전문가용 카드 수준으로 잠금 해제합니다.",
   "src": "Unlock FP/BF16 instruction issue rate on Nvidia 3000's cards to their professional equivalents"
+ },
+ "Zaneris/passenger": {
+  "ko": "Avalonia로 만든 C#과 .NET용 오픈소스 IDE로, Windows, macOS, Linux를 지원합니다. Roslyn 기반 에디터, Hot Reload를 지원하는 자체 디버거, CPU 및 메모리 프로파일러, Avalonia와 WPF용 XAML 도구, 코딩 에이전트용 MCP 서버를 제공합니다.",
+  "src": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
  },
  "Zfinix/eleven": {
   "ko": "macOS, Windows, Linux용 에이전트 우선 리버스 엔지니어링 도구. 모든 ACP 에이전트가 바이너리, 안드로이드 앱, GPU 커널을 읽고, 이름을 바꾸고, 패치할 수 있습니다.",
@@ -1379,6 +1395,10 @@
   "ko": "에이전트와 개발자를 위한 오픈소스 클라우드. 인증, 데이터베이스, 스토리지, 함수, 메시징, 호스팅, 실시간 기능, WAF 등을 포함합니다.",
   "src": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more"
  },
+ "aquasecurity/trivy": {
+  "ko": "취약점, 잘못된 설정, 시크릿, 컨테이너·Kubernetes·코드 저장소·클라우드 등의 SBOM을 찾아냅니다",
+  "src": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+ },
  "arjun988/blender-skills": {
   "ko": "Cursor, Claude Code, Kiro, Codex용 94개 전문 Blender 스킬 -> 블록아웃부터 엔진 내보내기까지 MCP 기반 제작 파이프라인",
   "src": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
@@ -1430,6 +1450,10 @@
  "aws/agent-toolkit-for-aws": {
   "ko": "AI 에이전트가 AWS에서 개발할 수 있도록 돕는, AWS가 공식 지원하는 MCP 서버, 스킬, 플러그인",
   "src": "Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS"
+ },
+ "azakhary/humanoit": {
+  "ko": "신체 및 얼굴 조각, 스트랜드 기반 헤어 그루밍, 의상 디자인, 애니메이션을 지원하는 오픈소스 3D 캐릭터 편집기입니다.",
+  "src": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
  },
  "backnotprop/plannotator": {
   "ko": "에이전트를 계속 파악하고 주도하기 위한 워크스페이스로, 형태 잡기, 결정, 계획, 주석 달기, 코드 리뷰, 팀 공유, 그리고 모든 피드백을 한 번의 클릭으로 에이전트에 전달하는 기능을 제공합니다.",
@@ -1723,6 +1747,10 @@
   "ko": "Univer Office SDK로 나만의 AI 오피스를 만들어 보세요. 편집, 계산, 협업, 파일 처리 기능을 사람과 AI 에이전트 모두를 위해 제품에 도입할 수 있습니다. 확장 가능한 오픈소스 코어 기반입니다.",
   "src": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core."
  },
+ "ds-kimi/keytremor": {
+  "ko": "맥북이 입력하는 내용을 감지할 수 있습니다. 내장 모션 센서(가속도계 + 자이로스코프)로 키 입력을 읽습니다. 브라우저 게임, 전체 평가, 방어 방법을 포함합니다.",
+  "src": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses."
+ },
  "dsx-ai-factory/nvke": {
   "ko": "NVIDIA Kubernetes Engine(NVKE). 베어메탈 환경에서 GPU Kubernetes를 관리하는 관리 플레인.",
   "src": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal."
@@ -1760,8 +1788,8 @@
   "src": "Free and Open Source, Distributed, RESTful Search Engine"
  },
  "elementalsouls/Claude-BugHunter": {
-  "ko": "버그 헌팅과 외부 레드팀 작업을 위한 Claude Code 스킬 묶음으로, 스킬 85개, 슬래시 명령어 16개, 24개 핵심 취약점 유형에 걸쳐 큐레이션된 공개 보고서 패턴 681개, 그리고 엔터프라이즈 ID 및 인프라 공격 매트릭스를 포함합니다.",
-  "src": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+  "ko": "버그 헌팅과 외부 레드팀 작업을 위한 Claude Code 스킬 묶음입니다. 스킬 87개, 슬래시 명령어 17개, 24개 핵심 취약점 유형에 걸쳐 정리된 공개 보고서 패턴 681개와 기업 ID·인프라 공격 매트릭스를 포함합니다.",
+  "src": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
  },
  "elie222/rakazo": {
   "ko": "오픈소스 Grok Bot 대안. 원하는 모델과 샌드박스를 직접 선택할 수 있습니다.",
@@ -1883,6 +1911,10 @@
   "ko": "가볍고 푹신하며 언제나 무료 - AWS 로컬 에뮬레이터 대안",
   "src": "Light, fluffy, and always free - The AWS Local Emulator alternative"
  },
+ "flowith-ai/awesome-gpt-6.3-astra": {
+  "ko": "사람들이 X에서 GPT-6.3 Astra로 만든 작품 2,908개를 표지, MP4, 제작 방법과 함께 정리했으며, 리소스 46개도 포함합니다. 새 작품이 나오면 업데이트됩니다. 포함된 스킬로 에이전트가 검색할 수 있습니다.",
+  "src": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill."
+ },
  "flutter/flutter": {
   "ko": "Flutter로 모바일과 그 밖의 플랫폼에서 아름다운 앱을 쉽고 빠르게 만들 수 있습니다",
   "src": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond"
@@ -1931,6 +1963,10 @@
   "ko": "f*ck_data_brokers.py는 사용자를 대신해 데이터 브로커에게 수집 거부 및 삭제 요청을 보내는 무료 오픈소스 Python 스크립트입니다.",
   "src": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
  },
+ "geohot0199/JEPA": {
+  "ko": "필요한 것은 이것입니다.",
+  "src": "Here is it what you need."
+ },
  "getarcaneapp/arcane": {
   "ko": "누구나 쓸 수 있는 현대적인 Docker 관리 도구",
   "src": "Modern Docker Management, Designed for Everyone"
@@ -1954,6 +1990,10 @@
  "gitroomhq/postiz-app": {
   "ko": "📨 최고의 에이전틱 소셜 미디어 예약 도구 🤖",
   "src": "📨 The ultimate agentic social media scheduling tool 🤖"
+ },
+ "gofiber/fiber": {
+  "ko": "Express에서 영감을 받은 Go로 작성된 웹 프레임워크 ⚡️",
+  "src": "⚡️ Express inspired web framework written in Go"
  },
  "goharbor/harbor": {
   "ko": "Harbor는 CNCF 졸업 프로젝트인 오픈소스 컨테이너 레지스트리로, 정책, 역할 기반 접근 제어, 취약점 스캔, 서명 기능으로 컨테이너 이미지와 기타 OCI 아티팩트를 안전하게 관리합니다.",
@@ -2127,6 +2167,10 @@
   "ko": "에이전트로 무언가를 만들어 갑니다.",
   "src": "Making things with agents."
  },
+ "icodehq/icode-dive": {
+  "ko": "OpenAI Skydive의 오픈소스 대안으로, 음성 중심의 로컬 우선 컴퓨터 사용 하네스입니다. Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode, Pi에서 에이전트 음성을 사용할 수 있습니다.",
+  "src": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi."
+ },
  "ikow/php2shell-poc": {
   "ko": "CVE-2026-109618/109619 — RCE 체인 5개와 탐지 규칙(Suricata, Sigma, ModSecurity). PHP session.upload_progress 인증 전 익스플로잇 연구.",
   "src": "CVE-2026-109618/109619 — 5 RCE chains + detection rules (Suricata, Sigma, ModSecurity). PHP session.upload_progress pre-auth exploit research."
@@ -2272,8 +2316,8 @@
   "src": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
  },
  "langbot-app/LangBot": {
-  "ko": "채팅 안에서 일하는 AI 에이전트 (让 AI 在对话里干活). 워크플로, 에이전트, 지식, 플러그인을 지원하며 Discord, Slack, LINE, Telegram, WeChat(企业微信, 企微智能机器人, 公众号), 飞书(Feishu), 钉钉(DingTalk), QQ, WhatsApp, Matrix용 봇을 제공합니다. ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 연동됩니다.",
-  "src": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+  "ko": "채팅 안에서 일하는 AI 에이전트 - 워크플로, 에이전트, 지식, 플러그인을 제공하며 Discord, Slack, LINE, Telegram, 위챗(企业微信, 企微智能机器人, 公众号), 飞书(페이슈), 钉钉(딩톡), QQ, WhatsApp, Matrix 봇을 지원합니다. ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 연동됩니다",
+  "src": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
  },
  "laravel/rust": {
   "ko": "Laravel Rust는 야심 찬 애플리케이션을 위한 풀스택 웹 프레임워크입니다.",
@@ -2394,6 +2438,10 @@
  "lxe/phoneuse": {
   "ko": "Linux PC에서 수정하지 않은 iPhone을 보고 조작합니다. AirPlay 미러링 입력, 블루투스 HID 마우스/키보드 출력, 그리고 에이전트용 CLI와 스킬을 제공합니다.",
   "src": "See and operate an unmodified iPhone from a Linux PC: AirPlay mirror in, Bluetooth HID mouse/keyboard out, plus a CLI and skill for agents."
+ },
+ "lymvista/DeskDive": {
+  "ko": "Linux, Windows, macOS를 위한 OpenAI Skydive의 오픈소스 대안으로, Rust로 작성된 16MB 크기의 프로그램입니다. 캡처 지연 6ms 미만, DeepSeek, Gemini Live, Ollama 및 모든 모델, stdio MCP를 지원합니다.",
+  "src": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
  },
  "lyramakesmusic/neuron-explorer": {
   "ko": "Qwen3.5-4B용 조향 중심 뉴런 탐색기. 모든 MLP 뉴런을 밀어보고, 모든 롤아웃을 보관하며, 결과를 탐색할 수 있습니다.",
@@ -2992,8 +3040,8 @@
   "src": "Blazing-fast native notes app for macOS & Windows. Rust + GPUI, local-first, compatible with Feishu/Lark DocxXML."
  },
  "saadkamal/opensky": {
-  "ko": "macOS, Windows, Linux에서 쓸 수 있는 OpenAI Skydive의 실험적 오픈소스 대안. 음성이나 텍스트로 데스크톱을 제어합니다. Codex의 GPT-6.3 Astra로 Opensky를 만들었습니다.",
-  "src": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex."
+  "ko": "macOS, Windows, Linux용 OpenAI Skydive의 최고의 오픈소스 대안입니다. ChatGPT 또는 Gemini Live로 음성이나 텍스트를 통해 데스크톱을 제어하거나, Ollama와 Whisper로 오프라인에서 실행할 수 있습니다.",
+  "src": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
  },
  "sai2fast/zword": {
   "ko": "AI 에이전트를 위해 만든 리버스 엔지니어링 엔진. 전체 바이너리를 몇 초 만에 디컴파일하며, 모든 답변은 원본 바이트에 근거합니다.",
@@ -3050,6 +3098,10 @@
  "shammahcharumbira/universal-neural-injector-center": {
   "ko": "모든 RTX 타이틀을 지원하는 범용 뉴럴 DLSS 5 인젝터 및 게임 센터",
   "src": "Universal Neural DLSS 5 Injector and Game Center for All RTX Titles"
+ },
+ "shanraisshan/claude-code-best-practice": {
+  "ko": "바이브 코딩에서 에이전트 엔지니어링까지 - 연습이 클로드를 완벽하게 만든다",
+  "src": "from vibe coding to agentic engineering - practice makes claude perfect"
  },
  "shanselman/gputaskman": {
   "ko": "Windows, Linux, WSL용 GPU 작업 관리자. 프로세스별 VRAM, GPU 활동, LLM 모델/KV 캐시 정보를 제공하며 Windows의 AMD와 NVIDIA를 지원합니다.",
@@ -3355,6 +3407,10 @@
   "ko": "젤다의 전설: 왕국의 눈물을 네이티브 Windows 및 Linux x86-64용으로 정적 재컴파일하고 Vulkan 렌더러를 탑재했습니다. 게임 파일은 포함되어 있지 않습니다.",
   "src": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included."
  },
+ "vanwayplus/open_solved_jepa": {
+  "ko": "오픈 'Solved JEPA'",
+  "src": "Open 'Solved JEPA'"
+ },
  "vectorize-io/hindsight": {
   "ko": "Hindsight: 학습하는 에이전트 메모리",
   "src": "Hindsight: Agent Memory That Learns"
@@ -3386,6 +3442,10 @@
  "vllm-project/vllm": {
   "ko": "처리량이 높고 메모리 효율이 좋은 LLM용 추론 및 서빙 엔진",
   "src": "A high-throughput and memory-efficient inference and serving engine for LLMs"
+ },
+ "vllm-project/vllm-ascend": {
+  "ko": "화웨이 Ascend에서 vLLM을 사용하기 위한 커뮤니티 유지보수 하드웨어 플러그인",
+  "src": "Community maintained hardware plugin for vLLM on Huawei Ascend"
  },
  "vorssaint/vorssaint-utils": {
   "ko": "무료 오픈소스 macOS 메뉴 막대 도구 모음입니다.",
