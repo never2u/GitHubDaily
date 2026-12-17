@@ -927,6 +927,10 @@
   "ko": "모든 무료 AI API를 모아 둔 큐레이션 목록: 검증된 제공자 89곳, 무료 모델 458개, 월 최대 200,000회 무료 요청.",
   "src": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
  },
+ "RitOnchain/awesome-free-fable": {
+  "ko": "Fable 5의 코딩 트레이스로 증류한 무료 로컬 코딩 AI를 실행하세요. llama.cpp, VS Code, OpenCode 설정을 단계별로 안내하며 API 키가 필요 없습니다.",
+  "src": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key."
+ },
  "Riven-639/windows-dwm-blur-glass-customizer": {
   "ko": "Aero, Acrylic, Mica, 블러 및 투명 제목 표시줄 효과를 지원하는 무료 Windows 10·11 DWM 사용자 지정 도구입니다.",
   "src": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects."
@@ -970,6 +974,10 @@
  "ShintoKosei/Opusetta": {
   "ko": "안드로이드용 LSPosed(API 102) 기기 지역 및 환경 보호 모듈",
   "src": "LSPosed (API 102) Device Region & Environment Guard Module for Android"
+ },
+ "SirilLM/siri-llm": {
+  "ko": "Siri 대형 모델: Siri의 일반 질의응답과 그림 그리기 기능을 사용자가 직접 만든 대형 모델로 바꿔 줍니다",
+  "src": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
  },
  "SnailSploit/Claude-Red": {
   "ko": "claude-red는 Claude 스킬 시스템을 위해 설계된 공격형 보안 스킬 큐레이션 라이브러리입니다. 각 스킬은 SQL 인젝션부터 셸코드, EDR 우회부터 익스플로잇 개발까지 특정 공격 영역에 대해 전문가 수준의 방법론을 Claude에 주입하는 구조화된 SKILL.md 파일입니다.",
@@ -1046,6 +1054,10 @@
  "Thysrael/Horizon": {
   "ko": "📡 나만의 AI 기반 뉴스 레이더입니다. 영어와 중국어로 일일 브리핑을 생성합니다. | AI로 나만의 뉴스 레이더를 구축하세요",
   "src": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+ },
+ "TiElixir/blender-anything": {
+  "ko": "휴대폰으로 장소를 촬영하면 Blender에서 실제 크기로 불러옵니다. 먼저 측정하고 추정값에는 라벨을 붙이는 에이전트 스킬입니다.",
+  "src": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
  },
  "TomyJan/SnowLuma": {
   "ko": "Next Remote Protocol 프레임워크",
@@ -1192,8 +1204,8 @@
   "src": "Unlock FP/BF16 instruction issue rate on Nvidia 3000's cards to their professional equivalents"
  },
  "Zaneris/passenger": {
-  "ko": "Avalonia로 만든 C#과 .NET용 오픈소스 IDE로, Windows, macOS, Linux를 지원합니다. Roslyn 기반 에디터, Hot Reload를 지원하는 자체 디버거, CPU 및 메모리 프로파일러, Avalonia와 WPF용 XAML 도구, 코딩 에이전트용 MCP 서버를 제공합니다.",
-  "src": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+  "ko": "Windows, macOS, Linux에서 사용할 수 있는 C# 및 .NET용 무료 오픈소스 IDE입니다. 단계별 디버깅(step back), 핫 리로드, CPU 및 메모리 프로파일러, 데이터베이스 도구, 실시간 XAML 미리보기, Godot 게임, Aspire 및 컨테이너, AI 코딩 에이전트가 사용할 수 있는 도구를 제공합니다.",
+  "src": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use."
  },
  "Zfinix/eleven": {
   "ko": "macOS, Windows, Linux용 에이전트 우선 리버스 엔지니어링 도구. 모든 ACP 에이전트가 바이너리, 안드로이드 앱, GPU 커널을 읽고, 이름을 바꾸고, 패치할 수 있습니다.",
@@ -1607,6 +1619,10 @@
   "ko": "완전한 타입 추론과 코드 생성 없이 .sql 파일을 TypeScript로 가져옵니다.",
   "src": "Import .sql files into TypeScript with full type inference and zero codegen."
  },
+ "commaai/openpilot": {
+  "ko": "openpilot은 로보틱스를 위한 운영체제입니다. 현재 300개 이상의 지원 차량에서 운전자 보조 시스템을 업그레이드합니다.",
+  "src": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+ },
  "coollabsio/coolify": {
   "ko": "Vercel, Heroku, Netlify를 대체할 수 있는 오픈소스 셀프 호스팅 PaaS. 정적 사이트, 데이터베이스, 풀스택 애플리케이션과 360개 이상의 원클릭 서비스를 자신의 서버에 쉽게 배포할 수 있습니다.",
   "src": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers."
@@ -2015,6 +2031,10 @@
   "ko": "Gemini의 능력을 터미널에서 바로 사용할 수 있게 해주는 오픈소스 AI 에이전트",
   "src": "An open-source AI agent that brings the power of Gemini directly into your terminal."
  },
+ "google-gemini/gemini-skills": {
+  "ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 스킬",
+  "src": "Skills for the Gemini API, SDK and model/agent interactions"
+ },
  "google-labs-code/stitch-skills": {
   "ko": "Stitch MCP 서버와 함께 작동하도록 설계된 에이전트 스킬 라이브러리입니다. 각 스킬은 Agent Skills 오픈 표준을 따르며, Antigravity, Gemini CLI, Claude Code, Cursor 등 코딩 에이전트와 호환됩니다.",
   "src": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
@@ -2138,6 +2158,10 @@
  "hugohe3/ppt-master": {
   "ko": "AI가 문서나 주제를 실제 네이티브 PowerPoint 프레젠테이션으로 만들어 줍니다. 네이티브 도형, 전환 효과, 애니메이션, 요청 시 데이터 기반 차트와 표, 발표자 노트를 활용한 음성 내레이션을 지원하며, 자신만의 .pptx 템플릿도 사용할 수 있습니다. · 제작자: Hugo He",
   "src": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He"
+ },
+ "huizhi-ai/AI-IAM": {
+  "ko": "사람과 AI 에이전트를 위한 엔터프라이즈 ID, RBAC 및 게이트웨이 거버넌스(OIDC/JWT, 토큰 교환, sk_live 키, APISIX 및 MCP 게이트웨이)",
+  "src": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"
  },
  "huladabang/luci-theme-maofan": {
   "ko": "마오판(猫点饭) OpenWrt / ImmortalWrt 24.10+용 현대적인 미니멀 테마 및 홈 네트워크 대시보드",
@@ -2440,8 +2464,8 @@
   "src": "See and operate an unmodified iPhone from a Linux PC: AirPlay mirror in, Bluetooth HID mouse/keyboard out, plus a CLI and skill for agents."
  },
  "lymvista/DeskDive": {
-  "ko": "Linux, Windows, macOS를 위한 OpenAI Skydive의 오픈소스 대안으로, Rust로 작성된 16MB 크기의 프로그램입니다. 캡처 지연 6ms 미만, DeepSeek, Gemini Live, Ollama 및 모든 모델, stdio MCP를 지원합니다.",
-  "src": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
+  "ko": "OpenAI Skydive의 대안으로, Linux, Windows, macOS를 지원하는 약 17MB 크기의 오픈소스 Rust 프로그램입니다. 캡처 지연 시간은 6ms 미만이며, DeepSeek, Gemini Live, Ollama 등 모든 모델과 stdio MCP를 지원합니다.",
+  "src": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
  },
  "lyramakesmusic/neuron-explorer": {
   "ko": "Qwen3.5-4B용 조향 중심 뉴런 탐색기. 모든 MLP 뉴런을 밀어보고, 모든 롤아웃을 보관하며, 결과를 탐색할 수 있습니다.",
@@ -2643,6 +2667,10 @@
   "ko": "자체 컴퓨터를 가진 오픈소스 개인 에이전트입니다. 실제 웹사이트에서 청구서를 추적하고, 통화를 준비하며, 체험판을 해지하고, 행동하기 전에 먼저 확인을 요청합니다. 사용자의 기기에서 원하는 모델로 실행됩니다. n8n 제작.",
   "src": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n."
  },
+ "naklecha/caramel-2": {
+  "ko": "MacBook에서 실행되는 음성 모델 Caramel-2",
+  "src": "Caramel-2, a voice model that runs on your MacBook"
+ },
  "nataphong-lab/Open-Source-Face-Recognition-Ultimate": {
   "ko": "얼굴 인식, 얼굴 라이브니스 탐지, 얼굴 위조 방지, 얼굴 검출, 얼굴 랜드마크, 얼굴 비교, 얼굴 매칭, 얼굴 자세, 얼굴 표정, 얼굴 속성, 얼굴 템플릿 추출, 얼굴 랜드마크",
   "src": "Face Recognition, Face Liveness Detection, Face Anti-Spoofing, Face Detection, Face Landmarks, Face Compare, Face Matching, Face Pose, Face Expression, Face Attributes, Face Templates Extraction, Face Landmarks"
@@ -2658,6 +2686,10 @@
  "nexu-io/opengame": {
   "ko": "슈퍼 게임 에이전트 — AI로 첫 10만 달러짜리 게임을 출시하세요. 20개 이상의 코딩 에이전트(Claude Code, Codex, DeepSeek)용 Unity 및 Unreal 지원, 리믹스할 수 있는 100개 이상의 바이럴 게임을 제공합니다. 3D 및 미니 게임을 TapTap, WeChat(위챗, 微信), Douyin(더우인, 抖音), Telegram, itch.io에 배포하고, 9개 네트워크(AppLovin, Meta, TikTok 등)에 플레이 가능한 광고를 게재할 수 있습니다.",
   "src": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
+ },
+ "nexu-io/opentv": {
+  "ko": "🎬 Higgsfield 및 LibTV의 오픈소스 대안입니다. 클릭 한 번으로 리믹스할 수 있는 워크플로와 200개 이상의 바이럴 숏드라마 및 모션 코믹 템플릿을 제공합니다. 🤖 Claude Code, Codex, DeepSeek 등 20개 이상의 코딩 에이전트를 지원하며, 로컬 실행 시 비용은 $0이고 모델 비용은 1/10 수준입니다. 🌍 ReelShort, DramaBox, ShortMax, PineDrama, 홍궈(红果), TikTok에 100만 조회수와 10만 달러 규모의 드라마를 출시하세요.",
+  "src": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok."
  },
  "nginx/nginx": {
   "ko": "NGINX 오픈 소스 공식 저장소.",
@@ -2774,6 +2806,10 @@
  "orkeveli1976/thicketry-scatter": {
   "ko": "Blender용 산포 브러시 애드온: 지오메트리 노드 기반 브러시로 풀, 꽃, 바위, 나무를 어떤 표면에든 칠할 수 있으며, 경사, 높이, 흔적에 따른 밀도 마스크, 레이어 프리셋, 원클릭으로 실제 지오메트리로 베이크하는 기능을 제공합니다.",
   "src": "Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered brush, density masks by slope, height and trail, layer presets and one-click bake to real geometry."
+ },
+ "os6/nocamera": {
+  "ko": "카메라를 끈 상태에서, 손에 든 물체의 색을 MacBook 화면에 읽어 보여줍니다",
+  "src": "read the color of anything you hold to your macbook's screen, with the camera off"
  },
  "os6/nospeaker": {
   "ko": "햅틱 모터를 이용해 맥북 트랙패드가 소리를 내게 만듭니다.",
@@ -3580,6 +3616,10 @@
   "ko": "기업 위챗(企业微信) 푸시 및 위챗 알림 게이트웨이(Server酱 / PushPlus 오픈소스 대체재) — Claude Code / AI 에이전트가 HTTP 한 번으로 개인 위챗에 메시지를 바로 보낼 수 있습니다 | 셀프 호스팅 WeCom / WeChat 알림 및 푸시 게이트웨이",
   "src": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway"
  },
+ "xzx34/PaperDraw": {
+  "ko": "PaperDraw는 연구 논문의 그림과 표를 그리기 위한 하네스로, Claude Code, Codex 같은 에이전트가 조작합니다",
+  "src": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"
+ },
  "yaojingang/GEOInflow": {
   "ko": "생성형 엔진 최적화(GEO)를 위한 자체 호스팅 웹 및 AI 크롤러 분석 도구입니다. 방문자, AI 검색 유입, 크롤링 로그, 콘텐츠 범위, 전환을 추적합니다. 리카이 테크놀로지와 베이징일보사 즈위안 GEO가 공동 발행했습니다. MIT 라이선스.",
   "src": "Self-hosted web and AI crawler analytics for Generative Engine Optimization (GEO). Track visitors, AI search referrals, crawl logs, content coverage, and conversions. Jointly published by 猎看科技 · 北京日报社智源GEO. MIT licensed."
@@ -3607,6 +3647,10 @@
  "yetone/rewind-for-x": {
   "ko": "X 홈 타임라인에서 지나쳐 버린 게시물을 다시 볼 수 있게 해주는 크롬 확장 프로그램",
   "src": "Chrome extension: look back at posts that scrolled past on your X home timeline"
+ },
+ "yushu-ing/MacOverseas": {
+  "ko": "중국 본토 Mac을 위해 만든 네이티브 외부 리전 생태계 점검 및 잠금 해제 런처(Liquid Glass) 【Mac外区伴侣】",
+  "src": "【Mac外区伴侣】专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台（Liquid Glass）"
  },
  "zcbacxc/mcd-party-planner": {
   "ko": "맥도날드 MCP 모임·단체 식사 조직 도우미: Model Context Protocol 기반의 파티 예약 및 단체 식사 계획 CLI/Skill",

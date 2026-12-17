@@ -701,6 +701,39 @@
    ],
    "subheadline": "클라우드플레어, 6단계 보안 감사 워크플로 'security-audit-skill' 공개"
   },
+  "commaai/openpilot": {
+   "date": "2026-12-18",
+   "headline": "오픈소스 로봇 OS, 325대 차량 운전을 돕다",
+   "highlights": [
+    "325종 이상의 지원 차량에서 운전자 보조 시스템 업그레이드",
+    "comma four와 카 하네스, 지원 차량이 있어야 사용 가능",
+    "안전 모델 코드는 C로 작성, 커밋마다 software-in-the-loop 테스트 실행",
+    "MIT 라이선스지만 알파 품질의 연구용 소프트웨어로 제품이 아님",
+    "주행 데이터는 기본 업로드되며 사용자가 수집을 끌 수 있음"
+   ],
+   "image": "https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772",
+   "image_caption": "로봇공학용 운영체제를 표방하는 openpilot 프로젝트의 대표 이미지",
+   "lead": "openpilot은 스스로를 '로봇공학을 위한 운영체제'로 소개하는 오픈소스 프로젝트다. 현재는 325종 이상의 지원 차량에서 운전자 보조 시스템을 업그레이드하는 용도로 쓰인다.",
+   "sections": [
+    {
+     "heading": "무엇인가: 로봇공학을 위한 운영체제",
+     "text": "openpilot은 Python으로 작성된 오픈소스 소프트웨어로, comma가 개발을 이끌고 있다. 프로젝트는 자신을 로봇공학용 운영체제로 규정하며, 현재 구체적인 활용처로 자동차 운전자 보조 기능의 개선을 내세운다. README에 따르면 지원 차량은 325종 이상이다."
+    },
+    {
+     "heading": "어떻게 쓰나: 기기, 소프트웨어, 차량, 하네스",
+     "text": "차량에서 openpilot을 사용하려면 네 가지가 필요하다. 첫째는 지원 기기인 comma four, 둘째는 소프트웨어다. comma four 설정 과정에서 사용자 지정 소프트웨어 URL을 입력할 수 있는데, 여기에 `openpilot.comma.ai`를 넣으면 릴리스 버전이 설치된다. 셋째는 지원 차량이며, 넷째는 기기와 차량을 연결할 카 하네스다. 설치 방법은 별도 안내서에 자세히 나와 있다. 다른 하드웨어에서도 실행할 수 있지만 plug-and-play 방식은 아니라고 밝혔다. `master` 등 다른 브랜치를 직접 실행하는 것도 지원되나, 미리 빌드된 브랜치를 권장한다."
+    },
+    {
+     "heading": "안전성과 테스트 체계",
+     "text": "프로젝트는 ISO26262 가이드라인을 따른다고 밝혔다. 안전 모델을 강제하는 코드는 C로 작성됐으며, 관련 내용은 opendbc와 panda 코드 문서에 정리돼 있다. 테스트는 모든 커밋마다 실행되는 software-in-the-loop 테스트, 지원 차량별 opendbc 안전 테스트, 기기에서 빌드하고 검증하는 hardware-in-the-loop 테스트 등으로 구성된다. panda에도 별도의 hardware-in-the-loop 테스트가 있다. 또 comma 기기 10대가 들어 있는 테스트용 설비에서 최신 openpilot이 주행 경로를 계속 재생하며 검증된다."
+    },
+    {
+     "heading": "사용 전 알아둘 점: 라이선스와 데이터",
+     "text": "openpilot은 MIT 라이선스로 공개되며, 일부 구성요소는 별도 라이선스를 따른다. README는 이 소프트웨어가 연구 목적의 알파 품질이며 제품이 아니라고 강조하고, 현지 법규 준수 책임은 사용자에게 있다고 명시한다. 기본 설정에서는 주행 데이터가 comma 서버로 업로드되어 모델 개선에 쓰이지만, 사용자는 수집을 끌 수 있다. 도로 전방 카메라, CAN, GPS, IMU 등이 기록되고, 운전자 쪽 카메라와 마이크는 사용자가 직접 동의한 경우에만 기록된다."
+    }
+   ],
+   "subheadline": "comma의 openpilot, 운전자 보조 시스템을 오픈소스로 업그레이드"
+  },
   "debpalash/VoiceStudio": {
    "date": "2026-10-26",
    "headline": "ElevenLabs 대안 오픈소스 VoiceStudio",
@@ -2203,6 +2236,11 @@
    "date": "2026-10-25",
    "long": false,
    "text": "Gemini CLI는 Gemini 모델의 기능을 터미널에서 바로 사용할 수 있게 해 주는 오픈소스 AI 에이전트입니다. npx, npm, Homebrew 등 여러 방법으로 설치할 수 있고 주간 프리뷰와 안정 버전 등 릴리스 채널을 제공합니다. 다만 README에는 이 도구가 Antigravity CLI로 대체되었고 최신 Gemini 모델에 최적화되어 있지 않다는 안내가 함께 적혀 있어 이 점을 확인하는 것이 좋습니다."
+  },
+  "google-gemini/gemini-skills": {
+   "date": "2026-12-18",
+   "long": true,
+   "text": "이 저장소는 Gemini API, SDK 및 모델과 에이전트 상호작용을 위한 스킬(skill) 모음입니다. LLM은 학습 시점 이후의 최신 라이브러리나 SDK 변경 사항을 알지 못하는데, 이 스킬을 에이전트에 컨텍스트로 추가하면 이런 지식 격차를 메울 수 있습니다. README에 따르면 이 스킬을 추가했을 때 Gemini 3 Flash에서는 올바른 API 코드 생성 비율이 87%, Gemini 3.1 Pro에서는 96%로 향상되었다고 합니다. Claude Code, Cursor, OpenAI Codex 등 여러 AI 코딩 어시스턴트에 설치할 수 있다는 점이 실용적입니다."
   },
   "google-research/paper-orchestra": {
    "date": "2026-11-16",
