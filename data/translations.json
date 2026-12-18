@@ -23,6 +23,10 @@
   "ko": "GTA VI가 아직 PC에서 실행되나요? 커뮤니티의 재컴파일 및 에뮬레이션 작업을 매일 업데이트하는 실시간 추적 페이지입니다.",
   "src": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
  },
+ "51bodila/101-percent-of-astra-6.3": {
+  "ko": "OpenAI 엔지니어들이 권장하는 방식으로 GPT-6.3 Astra의 101% 성능을 잠금 해제하세요. 전체 AGENTS.md 포함, 한 번의 설치로 완료.",
+  "src": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
+ },
  "51bodila/all-uncensored-ai": {
   "ko": "컴퓨터나 휴대폰에서 쓰는 나만의 검열 없는 AI. 명령어 하나로 기기를 확인하고 순위가 가장 높은 모델을 골라 Ollama에 설치하고 최적화합니다. 무료, 오프라인, 비공개.",
   "src": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
@@ -38,6 +42,10 @@
  "9bie/php2shell-bypass-aslr-exp": {
   "ko": "공식 버전을 수정할 필요가 없고 display_errors나 limit_memory가 필요 없는 php2shell 익스플로잇.",
   "src": "A php2shell exploit that requires no modifications to the official version, and does not require display_errors or limit_memory."
+ },
+ "A7s-AI/a7s-builder": {
+  "ko": "프로덕션급 제품을 위한 소망 기반 코딩. Cloudflare Workers, D1, R2, 결제 및 A7s Analytics를 위한 에이전트 네이티브 풀스택 빌더. (MIT)",
+  "src": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)"
  },
  "ACE-Music/ACE-Music-V1-Flash": {
   "ko": "ACE Music V1 Flash: 자신의 컴퓨터에서 텍스트로 전체 곡을 생성하며, 재생 속도보다 빠르게 스트리밍됩니다. MLX, PyTorch/vLLM, C++용 루프형 2B 언어 모델, DiT, 오디오 디코더를 포함합니다.",
@@ -495,6 +503,10 @@
   "ko": "하나의 미분 가능한 월드 모델로 구현한 휴머노이드 전신 동작 추적",
   "src": "Humanoid whole-body motion tracking with one differentiable world model."
  },
+ "IA-pour-adultes/ai-best-video-tool": {
+  "ko": "번거로운 제한 없이 AI 사진과 동영상을 만들어 보세요. 사실적인 결과, 빠른 생성 속도, 이미 매일 수백만 명이 사용 중입니다. 지금 체험하고 무료 크레딧을 받으세요: https://tinyurl.com/ai-hot-git",
+  "src": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git"
+ },
  "INK-Q/agy-fast": {
   "ko": "Google Antigravity(CLI/데스크톱/IDE)용 비침습적 MCP 가속 플러그인입니다. 기본 UI나 diff에 영향을 주지 않으면서 LLM 턴 수(-34%), 토큰 할당량(-31%), 업로드 트래픽(-40%)을 줄여줍니다.",
   "src": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs."
@@ -635,6 +647,10 @@
   "ko": "Rust로 만든 Windows 셸 대체 프로그램: 작업 표시줄, 파일 관리자, NTFS 검색, 작업 관리자, 디스크 정리 도구를 포함합니다. 설치 파일은 exe 하나입니다.",
   "src": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."
  },
+ "Leonxlnx/cinetic": {
+  "ko": "코딩 에이전트가 감독하는, 코드로 만든 영화 같은 런칭 필름과 모션 디자인.",
+  "src": "Cinematic launch films and motion design from code, directed by your coding agent."
+ },
  "Leonxlnx/earshot": {
   "ko": "코딩 에이전트를 위한 귀: AI가 듣고, 검토하고, 소리를 만들 수 있게 합니다. CPU만으로 동작하는 오픈소스입니다.",
   "src": "Ears for coding agents: let AI hear, review and make sound. CPU-only, open source."
@@ -674,6 +690,10 @@
  "MSNightmare/FastUnlock": {
   "ko": "FastUnlock: Windows 내레이터 잠금 화면 우회 0day 취약점",
   "src": "FastUnlock : Windows Narrator LockScreen Bypass 0day Vulnerability"
+ },
+ "MURAD135/AgeBloom": {
+  "ko": "실시간 카운터, 생일 카운트다운, 네 가지 달력을 지원하는 다국어 나이 계산기. 브라우저에서 로컬로 실행됩니다.",
+  "src": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser."
  },
  "MadsLorentzen/ai-job-search": {
   "ko": "내 컴퓨터에서 돌아가는 구직 도구. Claude Code 기반의 AI 지원 프레임워크로, 채용 공고 평가, 이력서 맞춤화, 자기소개서 작성, 면접 준비를 도와줍니다. 포크해서 내 것으로 만들어 쓰세요.",
@@ -762,6 +782,10 @@
  "NVIDIA/auto-ontology": {
   "ko": "Auto Ontology는 데이터 위에 의미론적이고 그래프 기반의 추론 계층을 구축하기 위한 Python 프레임워크입니다. 결정론적 쿼리 생성, 더 나은 컨텍스트 검색, LLM 및 에이전트 워크플로를 위한 더 설명 가능한 AI를 지원합니다.",
   "src": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows."
+ },
+ "NVIDIA/physicsnemo": {
+  "ko": "PhysicsNeMo는 최첨단 물리 AI 모델을 연구, 구현, 학습, 배포하기 위한 오픈소스 프레임워크입니다.",
+  "src": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
  },
  "NVlabs/nanolize": {
   "ko": "어떤 저장소든 나노 버전으로 줄입니다. 코드는 절반으로 줄이고 (선택된) 동작은 모두 유지합니다. Discord: https://discord.com/invite/dfVuTAB4GD",
@@ -894,6 +918,10 @@
  "RX-003/g1-multiline-research": {
   "ko": "Google One 다중 상품 구독 링크 재현 노트(今天 시작): 작업 매뉴얼 + 함정 체크리스트(踩坑清单)",
   "src": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单"
+ },
+ "Ray-lea/Argus": {
+  "ko": "현대적인 Windows 작업 관리자. Rust와 GPUI Kit으로 만들었습니다. (现代 Windows 任务管理器)",
+  "src": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
  },
  "Red2076-arch/waifu2x-image-upscaler-windows": {
   "ko": "Vulkan GPU 가속과 ncnn 신경망을 활용한 Windows용 무료 AI 이미지 업스케일러 및 사진 노이즈 제거 도구입니다",
@@ -1415,6 +1443,10 @@
   "ko": "Cursor, Claude Code, Kiro, Codex용 94개 전문 Blender 스킬 -> 블록아웃부터 엔진 내보내기까지 MCP 기반 제작 파이프라인",
   "src": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
  },
+ "arkanapatrick/AI-Waifu-Generator": {
+  "ko": "AI 와이푸 생성기: 대화하고 당신을 기억하며 사진을 보내는 애니메이션 여자친구(또는 남자친구)를 만듭니다. 스트리밍 사이트나 API가 아니며 코딩이 필요 없습니다. 18세 이상. 무료로 시작: https://dchai.in/g/github.com/ss",
+  "src": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss"
+ },
  "aronhy/pibrowse": {
   "ko": "오픈소스 브라우저 프로필 워크스페이스",
   "src": "Open-source browser profile workspaces"
@@ -1851,6 +1883,10 @@
   "ko": "잠든 사이 남은 AI 토큰을 써서, 노트에 적은 아이디어를 프로젝트로 만들어 줍니다.",
   "src": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
  },
+ "erlansandi76/AI-Futa-Manhwa-Generator": {
+  "ko": "검열 없는 AI 후타 및 만화 캐릭터 생성기: 애니메이션이나 웹툰 스타일의 트랜스 및 후타 성인 캐릭터를 만들고, 채팅, 사진, 짧은 동영상을 제공합니다. 18세 이상 전용. 체험: https://dchai.in/g/github.com/tn",
+  "src": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn"
+ },
  "etcd-io/etcd": {
   "ko": "분산 시스템의 가장 중요한 데이터를 위한 분산형 신뢰성 키-값 저장소",
   "src": "Distributed reliable key-value store for the most critical data of a distributed system"
@@ -1867,6 +1903,10 @@
   "ko": "Expo 프로젝트와 Expo Application Services를 다루기 위한 AI 에이전트 스킬 모음입니다.",
   "src": "A collection of AI agent skills for working with Expo projects and Expo Application Services"
  },
+ "facebookincubator/origami-oss": {
+  "ko": "Origami 오픈소스 소프트웨어 저장소. Origami Studio는 Meta의 macOS용 디자인 및 프로토타이핑 도구로, 인터페이스 아이디어를 인터랙티브 경험으로 바꿔 줍니다. 제품이 기기에서 어떻게 동작해야 하는지 디자이너가 탐색, 시연, 테스트하도록 돕는 것이 목적입니다.",
+  "src": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device."
+ },
  "facebookresearch/universal-brain": {
   "ko": "보편 뇌 모델: EEG, MEG, iEEG, fMRI, fNIRS를 아우르는 단일 기반 모델입니다.",
   "src": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS"
@@ -1882,6 +1922,10 @@
  "fastapi/fastapi": {
   "ko": "높은 성능, 배우기 쉬움, 빠른 코딩, 프로덕션 준비 완료된 FastAPI 프레임워크",
   "src": "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
+ },
+ "fastrepl/anarlog": {
+  "ko": "개인 회의를 위한 오픈소스 로컬 우선 AI 노트패드. 봇 없음, 로컬 SQLite 사용, BYOK 지원, Granola의 네이티브 Rust/GPUI 대안.",
+  "src": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
  },
  "feder-cr/git-ai": {
   "ko": "AI 에이전트를 위해 설계된 Git.",
@@ -2247,6 +2291,10 @@
   "ko": "각종 전자책 다운로드 링크를 모아 둔 전자책 다운로드 보고. 고전문학, 경제경영, 자기계발, 평생학습, 직장·창업, 기술 서적 등 다양한 분야의 책을 찾을 수 있습니다. 판샤오(帆书, 구 판덩독서), 위챗 읽기, 징둥 읽기, 시마라야 등 주요 독서 앱의 대부분의 전자책을 포함합니다.",
   "src": "欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术手册还是其他类型的书籍，这里都能满足你的需求。 该库涵盖了帆书app(原樊登读书)、微信读书、京东读书、喜马拉雅等读书app的大部分电子书。"
  },
+ "jd-opensource/AnyDive": {
+  "ko": "Joy Future Academy의 통합 Anything-Use Agent(AUA) 프레임워크. 컴퓨터, 휴대폰, 로봇을 실시간으로, 중간에 끊을 수 있는 음성으로 제어합니다.",
+  "src": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots."
+ },
  "jesdga95/basalt": {
   "ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
   "src": "Local inference engine optimized for NVIDIA Blackwell"
@@ -2266,6 +2314,10 @@
  "jiwoochris/artex-global": {
   "ko": "LLM 기반 멀티 에이전트 자율 침투 테스트 프레임워크 ARTEX의 글로벌 에디션. 기본 언어는 영어이며 한국어, 중국어, 스페인어, 일본어로 전환할 수 있다. 승인된 방어 및 탐지 목적으로만 사용할 것. (원본: Autumn-27/ARTEX, AGPL-3.0)",
   "src": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)"
+ },
+ "jonathanmuller/NoModem": {
+  "ko": "5달러짜리 ESP32-S3로 구현한 LTE: 모뎀 칩도 SIM 카드도 필요 없습니다. Wi-Fi 라디오가 SoftSIM을 갖춘 소프트웨어 정의 LTE 휴대폰이 되며, 실제 IP와 UDP, TCP 소켓을 지원합니다. 수신 전용 기지국 스캐너 포함.",
+  "src": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
  },
  "joshpuckett/allo": {
   "ko": "Allo는 가까운 이웃 같은 친근한 서체입니다. 무료이며 오픈 소스입니다.",
@@ -3247,6 +3299,10 @@
   "ko": "Reaper Daw, Windows용 Reaper Daw, Reaper Daw, Reaper",
   "src": "Reaper Daw, Reaper Daw Windows, Reaper Daw, Reaper"
  },
+ "stefaniaeth2/uncensored-ai-photo-video-generator": {
+  "ko": "무료로 이미지와 동영상을 생성하는 최고의 AI. 사실적인 결과, 빠른 생성 속도, 이미 매일 수백만 명이 사용 중입니다: https://aicompaniondesk.com",
+  "src": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com"
+ },
  "stellarr-studio/kelvaroq": {
   "ko": "Windows x64용으로 Rust로 개발한 실험적 Xbox Series 호환성 런타임입니다",
   "src": "Experimental Xbox Series compatibility runtime for Windows x64, built in Rust."
@@ -3431,6 +3487,10 @@
   "ko": "동영상과 오디오를 변환하고, 미디어를 일괄 처리하며, 품질을 분석할 수 있는 Windows용 무료 오픈소스 FFmpeg GUI",
   "src": "Free open-source FFmpeg GUI for Windows to convert video and audio, batch process media, and analyze quality."
  },
+ "unitycatalog/unitycatalog": {
+  "ko": "데이터와 AI를 위한 개방형 멀티모달 카탈로그",
+  "src": "Open, Multi-modal Catalog for Data & AI"
+ },
  "unslothai/unsloth": {
   "ko": "LLM과 디퓨전 모델을 빠르게 실행하고 학습할 수 있는 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다.",
   "src": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
@@ -3518,6 +3578,10 @@
  "weave-os/router": {
   "ko": "에이전트 시스템을 위한 모델 라우터. 모든 프롬프트를 50ms 이내에 적합한 모델로 라우팅합니다. 엔드포인트만 바꾸면 비용을 40~70% 절감할 수 있습니다.",
   "src": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+ },
+ "web-casa/divemakeup": {
+  "ko": "macOS 14+, Windows, Linux용 OpenAI Skydive의 오픈소스 약 30MB Go 대안. 실시간 음성, 클릭 통과 화면 주석, 기본 읽기 전용, BYOK(Qwen, Gemini Live, OpenAI, Ollama) 및 MCP 지원.",
+  "src": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP."
  },
  "weightcashiercupola/Gemini-Config-Checker-": {
   "ko": "Chain region scanner: Google AI Studio 및 Gemini에 접속할 수 있는 프록시 설정을 찾는 도구(로그인된 브라우저 확인, DPI 우회 방지 대응, Windows/macOS/Linux/Android 지원)",
@@ -3612,6 +3676,10 @@
   "ko": "크로스 플랫폼 Xcode 대체 도구. SwiftPM으로 Linux, Windows, macOS에서 iOS 앱을 빌드하고 배포합니다.",
   "src": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
  },
+ "xuliang2024/lowb": {
+  "ko": "AI 구독 카드망 가격 비교, 셀프 서비스 상점 시세 및 API 중계소 모니터링 레이더(lowb.cc)입니다. 1,400개 이상의 카드망/발급 사이트에서 39,500개 이상의 상품 가격을 모아 ChatGPT Plus/Pro, Claude, Gemini, Grok, Cursor의 재고 있는 최저가, 90일 가격 추이, 170개 이상 API 중계소의 가용률을 비교하며, AI 에이전트용 구매 CLI를 내장합니다. AI 구독 및 API 중계 가격 비교 추적기 (AI subscription & API relay price comparison tracker).",
+  "src": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker."
+ },
  "xuliang2024/wechat-notify-agent": {
   "ko": "기업 위챗(企业微信) 푸시 및 위챗 알림 게이트웨이(Server酱 / PushPlus 오픈소스 대체재) — Claude Code / AI 에이전트가 HTTP 한 번으로 개인 위챗에 메시지를 바로 보낼 수 있습니다 | 셀프 호스팅 WeCom / WeChat 알림 및 푸시 게이트웨이",
   "src": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway"
@@ -3649,8 +3717,8 @@
   "src": "Chrome extension: look back at posts that scrolled past on your X home timeline"
  },
  "yushu-ing/MacOverseas": {
-  "ko": "중국 본토 Mac을 위해 만든 네이티브 외부 리전 생태계 점검 및 잠금 해제 런처(Liquid Glass) 【Mac外区伴侣】",
-  "src": "【Mac外区伴侣】专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台（Liquid Glass）"
+  "ko": "【Mac外区伴侣 / MacOverseas】네이티브 macOS용 교차 지역 Apple 생태계 점검 및 런치패드 잠금 해제 도구 (Liquid Glass · 简体中文 / 日本語)",
+  "src": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）"
  },
  "zcbacxc/mcd-party-planner": {
   "ko": "맥도날드 MCP 모임·단체 식사 조직 도우미: Model Context Protocol 기반의 파티 예약 및 단체 식사 계획 CLI/Skill",
