@@ -1,5 +1,38 @@
 {
  "articles": {
+  "0x4m4/hexstrike-ai": {
+   "date": "2026-12-20",
+   "headline": "AI 에이전트에 보안 도구 150여 종을 쥐여주다",
+   "highlights": [
+    "150개 이상의 보안 도구를 MCP로 AI 에이전트에 연결",
+    "12개 이상의 자율 AI 에이전트와 의사결정 엔진 탑재",
+    "Claude Desktop, Cursor, VS Code Copilot, Roo Code 등 연동",
+    "네트워크·웹·인증·바이너리 분석 등 폭넓은 영역 포괄",
+    "결과에 따라 전략을 조정하고 시각적 보고서를 생성"
+   ],
+   "image": "https://raw.githubusercontent.com/0x4m4/hexstrike-ai/HEAD/assets/leaksapi-banner.png",
+   "image_caption": "헥스스트라이크 AI MCP 에이전트 v6.0의 대표 이미지",
+   "lead": "hexstrike-ai는 Claude, GPT, Copilot 같은 AI 에이전트가 150개 이상의 사이버 보안 도구를 자율적으로 실행하도록 해 주는 MCP 서버입니다. 모의 침투, 취약점 탐색, 버그 바운티 자동화, 보안 연구를 하나의 프레임워크로 묶는 것이 목표입니다.",
+   "sections": [
+    {
+     "heading": "무엇인가: LLM과 공격 보안 도구를 잇는 다리",
+     "text": "HexStrike AI MCP Agents v6.0은 OTT Cybersecurity LLC가 소유하고 개발하는 Python 기반 프로젝트입니다. README는 이를 'AI 기반 MCP 사이버 보안 자동화 플랫폼'으로 소개하며, 150개 이상의 보안 도구와 12개 이상의 자율 AI 에이전트를 갖춘 침투 테스트 프레임워크라고 설명합니다. Model Context Protocol(MCP)을 지원하는 에이전트라면 FastMCP 프로토콜로 연결해 도구를 호출할 수 있습니다."
+    },
+    {
+     "heading": "작동 방식: 분석부터 보고서까지 다섯 단계",
+     "text": "README가 밝힌 흐름은 다섯 단계입니다. 먼저 Claude, GPT 등 MCP 호환 에이전트가 연결됩니다. 이어 의사결정 엔진이 대상을 분석해 최적의 테스트 전략을 고르고, AI 에이전트가 종합적인 보안 평가를 자율 실행합니다. 이후 결과와 발견된 취약점에 따라 시스템이 실시간으로 대응 방식을 조정하며, 마지막으로 취약점 카드와 위험 분석이 담긴 시각적 보고서를 내놓습니다."
+    },
+    {
+     "heading": "도구 목록: 정찰에서 리버싱까지",
+     "text": "네트워크 정찰·스캐닝 분야(25개 이상)에는 Nmap, Rustscan, Masscan, AutoRecon, Amass, Subfinder 등이 포함됩니다. 웹 애플리케이션 테스트(40개 이상)에는 Gobuster, FFuf, Nuclei, SQLMap, WPScan, Dalfox 등이 있습니다. 인증·비밀번호 보안(12개 이상)은 Hydra, John the Ripper, Hashcat 등을, 바이너리 분석·리버스 엔지니어링(25개 이상)은 GDB, Radare2, Ghidra, IDA Free 등을 다룹니다. 여기에 Selenium 기반 헤드리스 Chrome 자동화, 스크린샷 수집, DOM 분석, 네트워크 트래픽 모니터링, 보안 헤더 점검 등을 제공하는 브라우저 에이전트도 포함됩니다."
+    },
+    {
+     "heading": "설치와 연동: 다양한 AI 클라이언트 지원",
+     "text": "README에 따르면 VS Code Copilot, Roo Code, Cursor, Claude Desktop 및 MCP 호환 에이전트에서 실행할 수 있습니다. 5ire는 최신 버전 v0.14.0이 아직 지원되지 않는다고 안내합니다. Claude Desktop이나 Cursor는 claude_desktop_config.json 파일을 편집해 연결하고, VS Code Copilot은 .vscode/settings.json에서 설정합니다. 설치와 시연 과정은 유튜브 영상으로도 제공됩니다. 핵심 도구, 클라우드 보안 도구, 브라우저 에이전트 요구 사항을 따로 설치한 뒤 서버를 시작하고 설치를 검증하는 순서입니다."
+    }
+   ],
+   "subheadline": "헥스스트라이크 AI, LLM과 실전 공격 보안 도구를 잇는 MCP 서버로 주목"
+  },
   "AlexsJones/llmfit": {
    "date": "2026-12-14",
    "headline": "내 PC에서 돌아갈 LLM, 명령 한 줄로 찾는다",
@@ -1815,6 +1848,16 @@
    "long": false,
    "text": "CLI-Anything은 소프트웨어를 AI 에이전트가 바로 다룰 수 있도록 CLI로 감싸는 Python 프로젝트입니다. pip install cli-anything-hub로 설치하는 CLI-Hub에서 커뮤니티가 만든 CLI를 찾고 설치할 수 있으며, 누구나 PR로 새 CLI를 추가할 수 있습니다. Pi, Cursor, Claude Code 등 여러 에이전트 환경에서 함께 쓸 수 있다는 점이 소개되어 있습니다."
   },
+  "HKUDS/Vibe-Trading": {
+   "date": "2026-12-20",
+   "long": true,
+   "text": "HKUDS/Vibe-Trading은 AI 에이전트에 종합적인 트레이딩 기능을 더해 주는 개인용 트레이딩 에이전트 프로젝트입니다. 명령어 하나로 설치할 수 있도록 pip 패키지로 배포되며, 최신 릴리스 v0.1.21은 연구 및 트레이딩 엔진을 새로 구성했다고 소개합니다. README에는 팩터 기반 순위 전략, 시가와 종가 신호를 활용한 일간 백테스트, 포트폴리오 비중 알림, 텔레그램과 디스코드 등을 통한 결과 알림 기능이 나와 있습니다. 백테스팅과 퀀트 금융 분야에서 주목받는 프로젝트입니다."
+  },
+  "HiveForensics-AI/knolo-core": {
+   "date": "2026-12-20",
+   "long": false,
+   "text": "HiveForensics-AI/knolo-core는 AI 에이전트들이 서로 지식을 공유하기 위해 만든 오픈 프레임워크입니다. 지식을 이동 가능하고 검증 가능한 Knowledge Image로 묶고, 다이제스트로 고정한 뒤 MCP를 통해 로컬에서 마운트할 수 있습니다. 벡터 데이터베이스 없이 로컬 우선, 결정론적으로 동작하는 것이 특징이며, 쿼리 결과에는 영수증 ID와 상태 루트가 함께 남습니다. README는 이것이 무결성 검사일 뿐 주장이 증명되었다는 뜻은 아니라고 분명히 밝히고 있습니다."
+  },
   "Infisical/infisical": {
    "date": "2026-12-05",
    "long": false,
@@ -2075,6 +2118,11 @@
    "long": true,
    "text": "Anthropic이 공개한 Claude용 에이전트 스킬 예제 저장소로, 스킬은 지시문, 스크립트, 리소스를 담은 폴더 형태다. 창의, 개발, 기업 커뮤니케이션, 문서 작업 등 다양한 스킬 예시를 담고 있으며, 각 스킬은 SKILL.md 파일로 동작을 정의한다. 문서 생성 스킬인 docx, pdf, pptx, xlsx는 소스 공개가 아닌 참고용으로 제공되며, 저장소 자체는 교육 목적이라고 명시되어 있다. Claude Code 플러그인 마켓플레이스로 등록해 바로 설치할 수 있다는 점이 실용적이다."
   },
+  "antirez/ds4": {
+   "date": "2026-12-20",
+   "long": false,
+   "text": "antirez/ds4는 DeepSeek 계열과 GLM, Mistral, Qwen 등 여러 대형 언어 모델을 일반 소비자용 하드웨어에서 실행하기 위한 로컬 추론 엔진입니다. 주 대상은 64GB 이상 메모리를 갖춘 Mac의 Metal 환경이며, NVIDIA CUDA와 ROCm도 지원합니다. 범용 GGUF 실행기가 아니라 프로젝트가 생성한 GGUF 파일만 사용하도록 범위를 좁혔고, 모델 로딩부터 HTTP 서버와 코딩 에이전트까지 통합 테스트한다는 점이 특징입니다."
+  },
   "antoniaci/blackbird": {
    "date": "2026-12-14",
    "long": false,
@@ -2290,6 +2338,11 @@
    "long": true,
    "text": "PaperOrchestra는 AI 연구 논문 작성을 자동화하는 멀티 에이전트 프레임워크입니다. 아이디어와 실험 로그 같은 원자료를 받아 개요 작성, 문헌 조사, 섹션 작성, 내용 보완, 그림 생성을 여러 전문 에이전트가 나눠 맡아 제출 가능한 LaTeX 원고를 만들어 냅니다. 학회 템플릿에 맞춘 LaTeX 자동화를 지원하며, 실행은 Python CLI나 셸 스크립트로 할 수 있습니다. 데이터셋은 저장소에 포함되어 있지 않고 추후 별도로 공개될 예정입니다."
   },
+  "google/GNM": {
+   "date": "2026-12-20",
+   "long": true,
+   "text": "google/GNM은 사람의 머리 등을 3D로 표현하는 파라메트릭 인체 모델과 이를 활용하는 인식 스택을 모은 오픈 생태계입니다. 현재 공개된 패키지는 고해상도 3D 머리 통계 모델인 GNM Head와 단안 영상 추론 및 피팅 도구인 GNM Prediction이며, 3D Morphable Model 기반의 컴퓨터 비전, 그래픽, 생성형 AI 작업에 활용할 수 있습니다. Apache 2.0 라이선스로 배포되어 비상업적 용도와 상업적 용도 모두에 쓸 수 있고, Python 3.12 이상을 요구합니다. 가장 정확하고 완전한 3D 파라메트릭 인체 모델을 목표로 한다는 점이 눈길을 끕니다."
+  },
   "google/skills": {
    "date": "2026-11-06",
    "long": true,
@@ -2324,6 +2377,11 @@
    "date": "2026-11-02",
    "long": false,
    "text": "Hyprland는 외부 컴포지터 라이브러리에 의존하지 않는 독립형 Wayland 컴포지터로, 창을 자동으로 배치하는 동적 타일링 방식을 사용합니다. 그림자, 블러, 애니메이션 같은 시각 효과를 풍부하게 갖추면서도 설정과 플러그인, 소켓 기반 IPC로 세부 동작을 폭넓게 바꿀 수 있습니다. 게임 성능을 위한 티어링 지원과 빠르게 이어지는 개발 속도도 눈에 띄는 장점입니다."
+  },
+  "immich-app/immich": {
+   "date": "2026-12-20",
+   "long": true,
+   "text": "immich-app/immich는 사진과 동영상을 자체 서버에 보관하고 관리할 수 있는 고성능 셀프 호스팅 솔루션입니다. 다국어 번역을 지원하며, 공식 문서와 설치 가이드, 데모 서버를 제공해 직접 사용해 볼 수 있습니다. README는 소중한 사진과 영상을 위해 3-2-1 백업 원칙을 지키라고 강조하고 있습니다. 클라우드 서비스 대신 직접 소유한 서버에서 가족 사진을 관리하려는 이용자에게 적합한 프로젝트입니다."
   },
   "jackwener/OpenCLI": {
    "date": "2026-12-08",
@@ -2620,6 +2678,11 @@
    "long": false,
    "text": "scenario-labs/skills는 Claude Code, Cursor, Codex 같은 AI 코딩 에이전트가 Scenario MCP 서버를 통해 이미지, 영상, 오디오, 3D 에셋을 제작할 수 있도록 가르치는 에이전트 스킬 모음입니다. 적합한 모델을 고르고 비용을 미리 계산하며 캐릭터와 브랜드의 일관성을 유지하는 기능이 핵심입니다. 여기에 Blender, Maya, ZBrush, Unreal, Unity 같은 DCC 소프트웨어와 게임 엔진을 조작하는 전문가 스킬 팀도 함께 제공합니다."
   },
+  "seemoo-lab/openhaystack": {
+   "date": "2026-12-20",
+   "long": false,
+   "text": "OpenHaystack은 애플의 Find My 네트워크를 활용해 개인용 블루투스 기기를 추적할 수 있게 해주는 프레임워크로, 사용자가 직접 에어태그(AirTag)와 비슷한 추적 태그를 만들 수 있도록 돕습니다. 맥과 BBC micro:bit 같은 블루투스 기기만 있으면 열쇠고리나 가방 같은 물건에 태그를 붙여 전 세계 어디서든 위치를 확인할 수 있다는 점이 흥미롭습니다. 애플 Find My 네트워크의 동작 방식을 역공학으로 분석한 연구에서 출발한 프로젝트라는 점도 주목할 만합니다."
+  },
   "sherlock-project/sherlock": {
    "date": "2026-11-08",
    "long": true,
@@ -2631,9 +2694,9 @@
    "text": "크로노스(Kronos)는 금융 시장의 K라인(캔들스틱) 데이터를 위해 만들어진 오픈소스 기반 모델입니다. 고노이즈 금융 데이터의 특성을 고려해 OHLCV 데이터를 계층적 이산 토큰으로 변환한 뒤 자기회귀 Transformer로 사전 학습하는 구조를 사용합니다. Hugging Face Hub에서 여러 규모의 사전 학습 모델을 받을 수 있고, KronosPredictor 클래스로 몇 줄의 코드만 작성해 예측을 시작할 수 있습니다. 비트코인과 테더 페어의 예측을 보여주는 라이브 데모도 제공됩니다."
   },
   "sickn33/agentic-awesome-skills": {
-   "date": "2026-10-21",
+   "date": "2026-12-20",
    "long": false,
-   "text": "AAS Core는 2,700여 개의 SKILL.md 플레이북을 담은 Agentic Awesome Skills 라이브러리의 로컬 제어 도구입니다. Codex나 Claude가 전체 로컬 카탈로그를 검색하고, 에이전트가 직접 고른 스킬을 기록한 뒤 대상에 적용하기 전에 계획을 미리 확인할 수 있게 해 줍니다. README에서는 Core가 스킬을 순위화하거나 추천하지 않는다고 명시하고 있으며, CLI, 로컬 MCP, 카탈로그, 플러그인, Workbench를 함께 제공합니다. 적용과 복구 기능은 아직 실험 단계라고 밝혀져 있습니다."
+   "text": "sickn33/agentic-awesome-skills는 Claude Code, Codex, Cursor, Gemini CLI 같은 AI 코딩 에이전트에서 쓸 수 있는 수천 개의 재사용 가능한 스킬을 모아 놓은 라이브러리입니다. 각 SKILL.md 파일은 풀 리퀘스트 검토나 데이터베이스 마이그레이션 계획처럼 반복 가능한 작업 방식을 에이전트에 제공합니다. AAS Core는 로컬 카탈로그 탐색과 계획 미리보기 기능을 더하며, GitHub CLI로 개별 스킬을 설치하거나 CLI, MCP, 플러그인 형태로 사용할 수 있습니다."
   },
   "solidjs/solid": {
    "date": "2026-11-19",
