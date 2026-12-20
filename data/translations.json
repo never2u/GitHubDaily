@@ -15,6 +15,10 @@
   "ko": "암호화폐용 무료 주문 흐름 터미널입니다. 풋프린트, 델타 클러스터, CVD, TPO, DOM, 틱 리플레이를 제공하며 Windows와 macOS를 지원합니다.",
   "src": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS."
  },
+ "1jehuang/jcode": {
+  "ko": "여러 에이전트가 참여하는 개발 워크플로에 맞춰 만든 고성능 Rust 코딩 에이전트 하네스",
+  "src": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+ },
  "21stware/bowel": {
   "ko": "Bowel은 macOS, Windows, Linux, Android용 mihomo 클라이언트입니다",
   "src": "Bowel is a mihomo client for macOS, Windows, Linux and Android."
@@ -200,8 +204,8 @@
   "src": "Autonomous Hacking Agent for Red Team"
  },
  "Bndrwe/bob": {
-  "ko": "AI 에이전트를 위한 3D 모델링, 조명 및 경로 추적. 1.08 MB 단일 파일, 의존성 없음.",
-  "src": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies."
+  "ko": "AI 에이전트를 위한 3D 모델링, 조명, 경로 추적. 1.1MB 파일 하나, 의존성 없음.",
+  "src": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies."
  },
  "Bodila51/gtavi-claudecode": {
   "ko": "GTA 6 스트림을 유료 세로형 클립으로 바꿔 주는 Claude Code 플러그인: 실시간 캠페인, 인기 영상, 베스트 장면, 후킹 문구·자막·크레딧이 포함된 9:16 편집본.",
@@ -226,6 +230,10 @@
  "Centiplatrap/pc-game-fps-doctor": {
   "ko": "버튼 하나로 게임이 끊기는 이유, 렉이 걸리는 이유, 실행되지 않는 이유를 파악합니다. Pitstop은 PresentMon으로 측정하고 쉬운 말로 설명하며, Windows에서만 수정하고 모든 변경 사항을 한 번의 클릭으로 되돌립니다.",
   "src": "One button: why the game stutters, why it lags and why it won't start. Pitstop measures with PresentMon, explains in plain words, fixes Windows only, and undoes every change in one click."
+ },
+ "ChipBeeRegister/Lossless-Scaling-2026": {
+  "ko": "Lossless Scaling은 화질 손실 없이 이미지와 동영상의 크기를 조절할 수 있는 다목적 애플리케이션입니다. 여러 포맷과 알고리즘을 지원하며, 어떤 해상도에서도 선명함을 유지하고 여러 플랫폼에서 동작합니다.",
+  "src": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
  },
  "ChromeDevTools/chrome-devtools-mcp": {
   "ko": "코딩 에이전트를 위한 Chrome DevTools",
@@ -643,6 +651,10 @@
   "ko": "영상 복원 도구",
   "src": "Video restoration tool"
  },
+ "LEXUGE/robotic": {
+  "ko": "알려진 Anthropic 소스 네트워크 차단",
+  "src": "Block known Anthropic source networks"
+ },
  "LNPANDY/HGhub-MacOS-iOS-Version": {
   "ko": "HGhub 크로스 플랫폼 클라이언트(macOS 및 iOS 강화판) · Apple Silicon/Intel 이중 아키텍처 DMG 및 iOS 무서명 IPA 지원 · 몰입형 드라마 시청 / 제스처 확대·축소 / 네이티브 가로 전체화면 / 다중 회선 미러 속도 테스트",
   "src": "HGhub 跨平台客户端 (macOS & iOS 增强版) · 支持 Apple Silicon / Intel 双架构 DMG 与 iOS 免签 IPA · 沉浸式刷剧 / 手势缩放 / 原生横屏全屏 / 多线路镜像测速"
@@ -975,6 +987,10 @@
   "ko": "Fable 5의 코딩 트레이스로 증류한 무료 로컬 코딩 AI를 실행하세요. llama.cpp, VS Code, OpenCode 설정을 단계별로 안내하며 API 키가 필요 없습니다.",
   "src": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key."
  },
+ "RitOnchain/opentick": {
+  "ko": "네이티브 바이너리 하나로 제공되는 오픈소스 TradingView 대안. Anthropic의 Rattle로 작성됨. UI 130KB, 메모리 약 8MB, 의존성 0개. 회원가입과 API 키가 필요 없음.",
+  "src": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
+ },
  "Riven-639/windows-dwm-blur-glass-customizer": {
   "ko": "Aero, Acrylic, Mica, 블러 및 투명 제목 표시줄 효과를 지원하는 무료 Windows 10·11 DWM 사용자 지정 도구입니다.",
   "src": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects."
@@ -1043,6 +1059,10 @@
   "ko": "디컴파일, 재컴파일, 리버스 엔지니어링된 게임을 평가와 함께 자동 갱신하는 목록. 디컴프, 정적 리컴파일, 소스 포트, 엔진 리메이크, 브라우저 포트를 포함합니다.",
   "src": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports."
  },
+ "Sudhendra/pretrain-index": {
+  "ko": "마크다운 중심의 사전 학습 지식 베이스 및 경량 그래프: 명세 354개, 엣지 1,450개, 프런티어 연구소 24곳, 실시간 검증된 출처 1,104개, REST/Scalar API 및 MCP 지원",
+  "src": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
+ },
  "Supermedo/uncharted_pc": {
   "ko": "SuperMedo가 만든, Windows에서 네이티브로 실행되는 언차티드: 네이선 드레이크 컬렉션입니다.",
   "src": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo"
@@ -1078,6 +1098,10 @@
  "TencentCloud/Octop": {
   "ko": "더 똑똑한 직접 호스팅 AI 어시스턴트로, 다중 사용자와 다중 에이전트를 지원합니다.",
   "src": "A smarter, self-hosted AI assistant — multi-user, multi-agent."
+ },
+ "TestingSpecialist999/Global-AI-API-Gateway-Rankings": {
+  "ko": "AI 중계 서비스 순위표. 중국 내 사용자를 위한 GPT·Claude·Codex API 중계 서비스 추천, 대형 모델 API 비교, 해외 AI 중계 서비스 소개 등을 다루는 키워드 모음(원문은 중국어 키워드 목록).",
+  "src": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 ·"
  },
  "Th0rgal/satmux": {
   "ko": "따뜻한 BBR TCP 다중화, 1-RTT Ground-TLS, zlib(의존성 없음)을 활용해 지연 시간이 높은 GEO 기내 Wi-Fi를 가속합니다",
@@ -1274,6 +1298,10 @@
  "ZigZagBoi1/ScarlettPort": {
   "ko": "Xbox Series X|S 타이틀용 네이티브 PC 포팅 레이어. 게임의 x64 코드는 CPU에서 실행되고, RDNA2 GPU 코드는 사용자의 그래픽카드에 맞게 재컴파일됨. 게임 파일은 직접 준비해야 함.",
   "src": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files."
+ },
+ "ZigZagBoi1/V14.00-v14.23-Research": {
+  "ko": "오픈소스 PS5 14.00 커널 읽기/쓰기(R/W) 탈옥 연구, V14.00-14.23 지원. 커널 R/W 기능 완성. 클론해서 직접 빌드할 수 있음.",
+  "src": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own."
  },
  "abdulmannanmalik13-wq/adobe-substance-3d-studio": {
   "ko": "Adobe Substance 3D Creative Studio 2026 - 보안 에셋 파이프라인 데스크톱 설치 프로그램",
@@ -1856,8 +1884,8 @@
   "src": "Free and Open Source, Distributed, RESTful Search Engine"
  },
  "elementalsouls/Claude-BugHunter": {
-  "ko": "버그 헌팅과 외부 레드팀 작업을 위한 Claude Code 스킬 묶음입니다. 스킬 87개, 슬래시 명령어 17개, 24개 핵심 취약점 유형에 걸쳐 정리된 공개 보고서 패턴 681개와 기업 ID·인프라 공격 매트릭스를 포함합니다.",
-  "src": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+  "ko": "버그 헌팅과 외부 레드팀 작업을 위한 Claude Code 스킬 번들. 스킬 88개, 슬래시 명령 17개, 24개 핵심 취약점 유형에서 큐레이션한 공개 보고서 패턴 681개, 그리고 기업 신원 및 인프라 공격 매트릭스 포함.",
+  "src": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
  },
  "elie222/rakazo": {
   "ko": "오픈소스 Grok Bot 대안. 원하는 모델과 샌드박스를 직접 선택할 수 있습니다.",
@@ -2395,6 +2423,10 @@
   "ko": "손으로 그린 shadcn/ui: 종이에 그린 듯한 모습의 접근성 높은 React 컴포넌트 123개와 shadcn 레지스트리를 제공합니다.",
   "src": "shadcn/ui, drawn by hand: 123 accessible React components that look drawn on paper, with a shadcn registry."
  },
+ "khanhduytran0/3uFPSync": {
+  "ko": "3uTools의 FairPlay 인증 정보를 기기에 설치하고, 삭제된 앱의 영구 서명을 허용하는 독립 실행형 스크립트",
+  "src": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
+ },
  "kitlangton/scrawl": {
   "ko": "에이전트에게 문제를 보여 주세요: 표시하고, 기록하고, 전송합니다.",
   "src": "Show an agent a problem: mark up, record, send"
@@ -2552,8 +2584,8 @@
   "src": "See and operate an unmodified iPhone from a Linux PC: AirPlay mirror in, Bluetooth HID mouse/keyboard out, plus a CLI and skill for agents."
  },
  "lymvista/DeskDive": {
-  "ko": "OpenAI Skydive의 대안으로, Linux, Windows, macOS를 지원하는 약 17MB 크기의 오픈소스 Rust 프로그램입니다. 캡처 지연 시간은 6ms 미만이며, DeepSeek, Gemini Live, Ollama 등 모든 모델과 stdio MCP를 지원합니다.",
-  "src": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
+  "ko": "Linux, Windows, macOS용 OpenAI Skydive의 오픈소스 대안. 약 10~14MB Rust 구현, 6ms 미만 캡처, DeepSeek / Gemini Live / Ollama 등 모든 모델 및 stdio MCP 지원.",
+  "src": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
  },
  "lyramakesmusic/neuron-explorer": {
   "ko": "Qwen3.5-4B용 조향 중심 뉴런 탐색기. 모든 MLP 뉴런을 밀어보고, 모든 롤아웃을 보관하며, 결과를 탐색할 수 있습니다.",
@@ -2882,6 +2914,10 @@
  "opengeos/RustGIS": {
   "ko": "순수 Rust로 만든 빠르고 무료인 오픈 소스 GIS",
   "src": "A fast, free and open-source GIS in pure Rust."
+ },
+ "openhackai/OpenHack": {
+  "ko": "#1 오픈소스 펜테스트 하네스",
+  "src": "The #1 Open Source Pentest Harness"
  },
  "openssl/openssl": {
   "ko": "범용 TLS 및 암호화 라이브러리",
@@ -3286,6 +3322,10 @@
  "smithjohn78390/tongjiang-lab": {
   "ko": "고등학생을 위한 무료 인터랙티브 3D 과학 수업 · 통장 실험실 · https://lab.tongjiang.app",
   "src": "Free interactive 3D science lessons for high school · 铜匠实验室 · https://lab.tongjiang.app"
+ },
+ "soci-art/3uFPSync-iOS": {
+  "ko": "상위 프로젝트 3uFPSync를 이식하여 iOS에 LocalDevVPN을 영구 설치할 수 있으며, 내장 루프백을 제공합니다. 설치 시 Wi-Fi가 필요하고, 이후 내장 루프백에 연결합니다(移植上游3uFPSync项目，可以在iOS上永久性安装LocalDevVPN，内置回环).",
+  "src": "移植上游3uFPSync项目，可以在iOS上永久性安装LocalDevVPN，内置回环，安装的时候需要WIFI，连接内置回环 Ported from the upstream 3uFPSync project: permanently install LocalDevVPN on iOS with a built-in loopback; Wi-Fi is required during installation, then connect the built-in loopback."
  },
  "sol1560/Captae": {
   "ko": "macOS, Windows, Linux용 로컬 미디어 다운로더 및 라이브러리로, 브라우저 확장 프로그램과 AI 어시스턴트용 MCP 서버를 제공합니다",

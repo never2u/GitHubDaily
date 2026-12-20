@@ -801,37 +801,37 @@
    "subheadline": "comma의 openpilot, 운전자 보조 시스템을 오픈소스로 업그레이드"
   },
   "debpalash/VoiceStudio": {
-   "date": "2026-10-26",
-   "headline": "ElevenLabs 대안 오픈소스 VoiceStudio",
+   "date": "2026-12-21",
+   "headline": "ElevenLabs 대안 로컬 음성 스튜디오 등장",
    "highlights": [
-    "음성 복제·디자인·영상 더빙·받아쓰기·전사·오디오북을 한 앱에서 처리",
-    "646개 언어 지원, 로컬 하드웨어 기반 실행",
-    "macOS·Windows·Linux·Docker 설치와 코딩 에이전트용 설치 안내 제공",
-    "Electron이 유일한 데스크톱·웹 UI, Tauri는 0.5.3이 마지막",
-    "AGPL-3.0, 모델·음성 권리는 별도이며 음성 복제는 허락받은 경우에만"
+    "음성 복제·디자인·영상 더빙·받아쓰기·전사·오디오북을 646개 언어로 지원",
+    "계정 없이 무료, 모든 작업이 사용자 기기에서 로컬 실행",
+    "Windows·macOS·Linux·Docker·Android·iOS까지 폭넓은 플랫폼 지원",
+    "로컬 API, MCP, 레시피, 감시 폴더로 작업 자동화",
+    "기본 OmniVoice 가중치는 CC-BY-NC라 상업 사용 전 모델별 라이선스 확인 필요"
    ],
-   "image": "https://raw.githubusercontent.com/debpalash/VoiceStudio/HEAD/docs/media/electron/voicestudio.gif",
-   "image_caption": "VoiceStudio의 음성 복제, 영상 더빙, 음성 디자인 작업 화면",
-   "lead": "VoiceStudio는 음성 복제, 음성 디자인, 영상 더빙, 받아쓰기, 전사, 오디오북 제작을 한곳에 모은 오픈소스 프로젝트다. 로컬 환경에서 작동하는 ElevenLabs 대안을 표방하며 646개 언어를 지원한다고 밝혔다.",
+   "image": null,
+   "image_caption": "VoiceStudio의 기본 다크 테마 작업 공간 화면",
+   "lead": "VoiceStudio는 음성 복제, 음성 디자인, 영상 더빙, 받아쓰기, 전사, 오디오북 제작을 646개 언어로 지원하는 오픈소스 AI 음성 스튜디오입니다. 모든 작업을 사용자의 기기에서 실행하며, 계정 없이 무료로 쓸 수 있다고 밝혔습니다.",
    "sections": [
     {
-     "heading": "무엇인가: 음성 작업을 한데 모은 작업 공간",
-     "text": "VoiceStudio는 음성과 관련된 여러 작업을 하나의 애플리케이션에서 처리하도록 설계됐다. README는 음성 복제, 음성 디자인, 영상 더빙, 받아쓰기, 전사, 오디오북 제작을 핵심 기능으로 소개한다. 기본 엔진은 k2-fsa/OmniVoice 기반의 VoiceStudio이며, 사용자가 다른 엔진을 선택할 수도 있다. 프로젝트는 '당신의 목소리, 당신의 워크플로'라는 문구를 내세운다."
+     "heading": "무엇인가: 클라우드 없이 쓰는 음성 작업대",
+     "text": "VoiceStudio는 'ElevenLabs의 완전 로컬 오픈소스 대안'을 내세웁니다. 깨끗한 참조 녹음으로 비슷한 목소리의 음성을 만드는 음성 복제, 말로 설명해 목소리를 생성하는 음성 디자인, 원본 타이밍에 맞춰 번역·더빙하는 영상 더빙이 핵심 기능입니다. 여기에 플로팅 받아쓰기 위젯과 로컬 전사, 이야기와 오디오북을 만드는 내레이션·일괄 작업, ACE Music 기반의 로컬 음악 생성도 포함됩니다. 기본 엔진은 k2-fsa/OmniVoice 기반의 VoiceStudio이며, Model Manager에서 수십 가지 다른 엔진을 고를 수 있고 필요한 모델만 내려받는 방식입니다. 모델을 내려받기 전에는 앱이 먼저 사용자에게 확인을 요청합니다."
     },
     {
-     "heading": "작동 방식: 로컬 우선, 원격은 선택",
-     "text": "로컬 워크플로는 사용자의 하드웨어에서 실행된다. 원격 서비스는 선택 사항이며, 사용 분석은 사용자가 동의해야 활성화된다고 설명한다. 사용 흐름은 단순하다. 음성 복제 화면을 열고 기존 음성을 고르거나 깨끗한 참조 녹음을 추가한 뒤 텍스트를 입력해 생성하면 된다. 필요한 모델은 안내에 따라 설치한다. 필요한 하드웨어 사양은 엔진마다 다르다."
+     "heading": "어떻게 동작하나: 하드웨어와 플랫폼 폭이 넓다",
+     "text": "지원 환경이 폭넓습니다. macOS는 Apple Silicon에서 Metal(MPS)을 사용하며 DMG와 원커맨드 설치 방식을 제공합니다. Windows 10/11 x64는 NVIDIA CUDA, 선택형 AMD ROCm, CPU를 지원합니다. Linux는 AUR, Snap, DEB, AppImage, Nix로 설치할 수 있고, Docker 이미지는 CPU, NVIDIA CUDA, AMD ROCm용이 GHCR와 Docker Hub에 올라 있습니다. Android 10 이상과 iOS/iPadOS 17 이상은 프리뷰 상태로, 모델 다운로드 후 오프라인으로 동작합니다. GPU가 없어도 CPU로 사용할 수 있으나 속도는 느립니다. 네이티브 GGUF 엔진은 AMD, Intel, NVIDIA GPU에서 Vulkan 가속을 지원합니다. 실험적 Windows ROCm 설정은 일부 RDNA 2 RX 6000 GPU를 대상으로 합니다."
     },
     {
-     "heading": "설치: 한 줄 명령부터 코딩 에이전트까지",
-     "text": "macOS와 Linux에서는 원커맨드 설치 스크립트를 제공하고, Windows에서는 PowerShell에서 `irm https://voicestudio.sh/install | iex`를 실행하면 된다. 주소에 접속할 수 없으면 저장소의 스크립트나 `scripts/install.sh`를 쓸 수 있다. 릴리스 페이지에서 macOS `.dmg`, Windows `.exe`, Linux `.AppImage`·`.deb`를 내려받을 수도 있고 Docker 안내도 마련돼 있다. 설정, 프로젝트, 모델은 설치 과정에서 보존된다. Claude Code, Codex, Cursor 같은 코딩 에이전트에 붙여 넣어 설치를 맡기는 방식도 지원하며, 에이전트는 하드웨어를 감지하고 모델 다운로드 전에 확인을 구한다. `npx skills add debpalash/VoiceStudio` 명령으로 에이전트 스킬도 추가할 수 있다."
+     "heading": "자동화와 연동",
+     "text": "로컬 API, MCP, 재사용 가능한 레시피, 감시 폴더(watch folder)를 통해 작업을 자동화할 수 있습니다. 소스 실행은 `bun run dev`로 하며, Claude Code, Codex, Cursor 같은 코딩 에이전트용 스킬도 `npx skills add debpalash/VoiceStudio` 명령으로 설치할 수 있습니다. 0.5.3 이하 Tauri 앱 사용자는 새 앱을 별도로 설치해야 합니다."
     },
     {
-     "heading": "알아둘 점: Electron 전환과 라이선스",
-     "text": "데스크톱 앱과 웹 UI는 Electron이 유일하다. Tauri 버전은 0.5.3이 마지막이며, 기존 Tauri 사용자는 Electron을 별도로 설치해야 한다. 애플리케이션은 AGPL-3.0 라이선스이며 상업적 사용도 조건 아래 허용된다. 다만 모델 가중치, 토크나이저, 음성, 생성물에는 별도 조건이 적용되고, 유료 앱 라이선스가 이런 권리까지 부여하지는 않는다. 음성 복제는 허락을 받은 경우에만 해야 한다고 명시한다. Model Manager는 모델 출처 고지와 근거 링크, 미해결 검토 항목을 보여주지만 상업적 사용 허가를 보증하지는 않는다."
+     "heading": "라이선스와 유료 옵션: 모델 가중치는 별도 확인",
+     "text": "앱은 AGPL-3.0이며 상업적 사용도 해당 조건 아래 무료입니다. 선택 사항인 VoiceStudio Pro는 한 명이 최대 3대 기기에서 쓰는 상용 라이선스와 다른 GPU로의 작업 전송 등을 제공하는 비공개 소스 빌드로, 계정이 필요하고 7일 전액 환불을 안내합니다. 호스팅 API인 VoiceStudio Cloud는 아직 출시 전이며 얼리액세스를 받고 있습니다. 두 라이선스 모두 모델 가중치는 포함하지 않습니다. 기본 OmniVoice 가중치는 비상업(CC-BY-NC)이므로 상업 작업 전에 각 모델의 라이선스를 확인해야 합니다."
     }
    ],
-   "subheadline": "음성 복제부터 영상 더빙, 오디오북까지 646개 언어를 로컬에서 처리한다"
+   "subheadline": "복제·디자인·더빙·받아쓰기까지 내 기기에서 처리하는 오픈소스 VoiceStudio"
   },
   "elementalsouls/Claude-BugHunter": {
    "date": "2026-11-29",
@@ -1763,6 +1763,11 @@
   }
  },
  "blurbs": {
+  "1jehuang/jcode": {
+   "date": "2026-12-21",
+   "long": false,
+   "text": "jcode는 Rust로 작성된 고성능 코딩 에이전트 하네스로, 하나의 공유 백그라운드 프로세스를 통해 여러 에이전트를 병렬로 실행하는 것을 지향합니다. README에 따르면 10개의 헤드리스 세션이 5턴 스크립트 테스트에서 총 62.02 MiB를 사용했고, 추가 세션당 중앙값 비용은 1.41 MiB에서 0.67 MiB로 줄었다고 합니다. 여러 세션을 동시에 돌리는 개발 워크플로에 메모리 부담을 낮추려는 목적이 드러납니다."
+  },
   "AgriciDaniel/claude-seo": {
    "date": "2026-10-26",
    "long": true,
@@ -1994,9 +1999,9 @@
    "text": "니하이샤(倪海厦)의 《천기(天纪)》 체계를 바탕으로 한 자미두수(紫微斗数) 오픈소스 명반 계산 엔진입니다. TypeScript로 작성된 이 프로젝트는 명반 계산 알고리즘, 사화 체계, 격국 지식베이스와 고서 원문 데이터를 공개합니다. 알고리즘은 전통의 지식이므로 공개되어야 한다는 철학을 내세우며, 2026년 10월 발표된 v4.0 해석 데이터셋은 명반 약 67.5만 장에 대한 해석을 담고 있습니다. 육친 판단에는 한계가 있다는 점을 README에서 분명히 밝히고 있습니다."
   },
   "SnailSploit/Claude-Red": {
-   "date": "2026-10-24",
+   "date": "2026-12-21",
    "long": true,
-   "text": "Claude 스킬 시스템을 위한 공격적 보안(오펜시브 시큐리티) 스킬 모음 프로젝트입니다. 각 스킬은 특정 공격 표면에 대한 전문가 수준의 방법론을 담은 SKILL.md 파일로 구성되어, SQL 인젝션부터 셸코드, EDR 우회, 익스플로잇 개발까지 다룹니다. 대화 내용에 따라 필요한 스킬만 자동으로 불러오기 때문에 컨텍스트를 낭비하지 않는 점이 특징입니다. 레드팀 작업, 버그 바운티, CTF 준비 등 승인된 보안 점검 용도로 활용할 수 있으며, MIT 라이선스로 공개되어 있습니다."
+   "text": "claude-red는 Claude 스킬 시스템에 맞춘 공격 보안 스킬 모음으로, 각 스킬은 SKILL.md 파일 형태로 SQL 인젝션부터 셸코드, EDR 회피까지 특정 공격 영역의 방법론을 Claude에 알려줍니다. 스킬은 대화 내용에 따라 필요할 때만 로드되므로 사용하지 않는 스킬이 컨텍스트를 차지하지 않습니다. 레드팀 작업, 버그 바운티, CTF 준비 등 허가된 보안 업무를 염두에 두고 만들어졌으며 MIT 라이선스로 공개되어 있습니다."
   },
   "THU-MAIC/OpenMAIC": {
    "date": "2026-11-01",
@@ -2053,6 +2058,11 @@
    "long": true,
    "text": "Passenger는 Avalonia로 만든 C#과 .NET용 오픈소스 IDE로, Windows, macOS, Linux에서 동작합니다. Roslyn 기반 편집기에 자체 디버거와 Hot Reload, CPU와 메모리 프로파일러, Avalonia와 WPF용 XAML 도구까지 한 프로그램에 담았습니다. 코딩 에이전트가 MCP 서버를 통해 이 기능들을 함께 사용할 수 있다는 점도 눈에 띕니다. 유료 IDE에서나 보던 도구들을 MIT 라이선스로 무료 제공한다는 점이 특징입니다."
   },
+  "ZigZagBoi1/V14.00-v14.23-Research": {
+   "date": "2026-12-21",
+   "long": false,
+   "text": "이 저장소는 PS5 펌웨어 14.00에서 14.23까지를 대상으로 한 탈옥 연구 자료로, WebKit 사용자 영역 공격과 커널 공격 표면 분석, 재현 가능한 검증 워크플로를 담고 있습니다. 결과마다 [PROVEN], [ANALYSIS], [REPORTED], [CLOSED] 등급을 붙여 실제 기기에서 입증된 내용과 아직 실행되지 않은 분석을 구분합니다. README는 정식 출시 14.00에서 커널 읽기/쓰기가 실기기에서 입증되었다고 밝힙니다."
+  },
   "abhinavxd/libredesk": {
    "date": "2026-12-14",
    "long": true,
@@ -2062,6 +2072,11 @@
    "date": "2026-11-18",
    "long": true,
    "text": "Claude Code, Codex, Opencode, Cursor 등 여러 에이전트 하네스에서 쓸 수 있는 성능 최적화 시스템으로, 스킬, 인스팅트, 메모리, 보안, 리서치 중심 개발 기능을 제공합니다. 계획 수립, 테스트를 통한 변경 검증, 새로운 맥락에서의 자체 리뷰 같은 작업 절차를 에이전트에 한 번 설치해 두고 반복해서 쓰는 방식입니다. README에 따르면 MIT 라이선스 오픈소스이며 Claude Code에 가장 잘 맞고, 설치할 때는 github.com/affaan-m/ECC나 npm 패키지 ecc-universal 같은 공식 채널만 이용하라고 안내하고 있습니다. 매번 프롬프트마다 같은 절차를 다시 쓰고 싶지 않은 개발자에게 유용해 보입니다."
+  },
+  "ag-ui-protocol/ag-ui": {
+   "date": "2026-12-21",
+   "long": false,
+   "text": "AG-UI는 AI 에이전트를 사용자 앱에 연결하는 개방형 경량 이벤트 기반 프로토콜로, 프레임워크와 관계없이 하나의 양방향 이벤트 스트림으로 에이전트와 클라이언트를 잇습니다. 1.0 버전에서 JSON 스키마 기반의 안정적이고 동결된 사양이 제공되며, TypeScript, Python, .NET SDK가 이 사양에서 생성됩니다. 0.x 에이전트와 1.0 클라이언트가 서로 호환된다는 점도 강조됩니다."
   },
   "akitaonrails/ai-memory": {
    "date": "2026-10-18",
@@ -2333,6 +2348,11 @@
    "long": true,
    "text": "이 저장소는 Gemini API, SDK 및 모델과 에이전트 상호작용을 위한 스킬(skill) 모음입니다. LLM은 학습 시점 이후의 최신 라이브러리나 SDK 변경 사항을 알지 못하는데, 이 스킬을 에이전트에 컨텍스트로 추가하면 이런 지식 격차를 메울 수 있습니다. README에 따르면 이 스킬을 추가했을 때 Gemini 3 Flash에서는 올바른 API 코드 생성 비율이 87%, Gemini 3.1 Pro에서는 96%로 향상되었다고 합니다. Claude Code, Cursor, OpenAI Codex 등 여러 AI 코딩 어시스턴트에 설치할 수 있다는 점이 실용적입니다."
   },
+  "google-research/harness2": {
+   "date": "2026-12-21",
+   "long": true,
+   "text": "Harness²는 모델 가중치를 고정한 채 에이전트를 둘러싼 시스템인 프롬프트, 도구, 메모리 등을 최적화하는 재귀적 하네싱 프레임워크입니다. 작업 수준에서는 Propose–Probe–Compose 단계를 거쳐 실행 하네스를 다듬고, 상위 수준에서는 작업마다 얻은 검증된 교훈으로 개선 하네스를 지속적으로 갱신합니다. README는 세 가지 전문 벤치마크에서 기본 하네스 대비 성능이 향상되었다고 보고하며, WorkBuddy-Bench에서는 최대 11.5포인트 개선을 기록했다고 밝힙니다."
+  },
   "google-research/paper-orchestra": {
    "date": "2026-11-16",
    "long": true,
@@ -2577,6 +2597,11 @@
    "date": "2026-12-15",
    "long": false,
    "text": "openai/plugins는 Codex 플러그인 예제를 모아 둔 저장소로, 각 플러그인은 .codex-plugin/plugin.json 매니페스트와 선택적인 skills, MCP 설정, hooks 같은 파일로 구성됩니다. figma, notion, expo, netlify 등 여러 서비스용 플러그인 예시가 포함되어 있으며, 기본 마켓플레이스와 API 키 로그인 사용자용 마켓플레이스가 따로 있다고 설명합니다. 직접 플러그인을 만들려는 개발자가 구조를 참고하기에 적합한 자료입니다."
+  },
+  "openhackai/OpenHack": {
+   "date": "2026-12-21",
+   "long": true,
+   "text": "OpenHack은 로컬에서 실행되는 AI 보안 스캐너로, 소스 코드를 검토하고 사용자가 테스트 권한을 가진 실행 중인 웹 앱에 펜테스트를 수행합니다. 소스 스캔은 확인된 취약점마다 직접 실행해 볼 수 있는 개념 증명(PoC)을 함께 제공하고, 펜테스트는 Docker 샌드박스에서 진행되며 별도의 에이전트가 각 발견 사항을 재현합니다. 스캔 기록과 설정은 로컬 워크스페이스에 남고 계정 없이 쓸 수 있다는 점이 특징입니다."
   },
   "openvinotoolkit/openvino": {
    "date": "2026-11-27",
