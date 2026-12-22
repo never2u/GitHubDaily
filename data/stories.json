@@ -367,6 +367,43 @@
    ],
    "subheadline": "기업 메타데이터에서 온톨로지를 자동 생성해 AI 에이전트의 SQL 답변 신뢰도를 높이는 오픈 라이브러리"
   },
+  "NVIDIA/garak": {
+   "date": "2026-12-22",
+   "headline": "엔비디아 garak, LLM 취약점 점검의 nmap을 꿈꾸다",
+   "highlights": [
+    "190개 이상의 프로브로 환각, 데이터 유출, 프롬프트 인젝션, 탈옥 등을 점검",
+    "제너레이터·프로브·디텍터·버프·하니스로 구성된 플러그인 구조",
+    "Hugging Face, OpenAI, Anthropic, NVIDIA NIM, REST 엔드포인트 등 폭넓은 대상 지원",
+    "OWASP LLM Top 10, AVID, CWE, EU AI Act 태그로 실행과 결과 분류 가능",
+    "Linux, macOS, Windows에서 pip로 설치하는 무료 명령줄 도구"
+   ],
+   "image": "https://i.imgur.com/8Dxf45N.png",
+   "image_caption": "LLM 취약점 스캐너 garak의 명령줄 실행 화면과 프로브 결과 요약",
+   "lead": "NVIDIA가 공개한 garak은 LLM 기반 애플리케이션이 의도하지 않은 방식으로 실패할 수 있는지 확인하는 취약점 스캐너입니다. 보안 도구 nmap이나 Metasploit Framework에 비유되며, 모델 단독부터 가드레일과 도구가 결합된 완성형 애플리케이션까지 점검 대상으로 삼습니다.",
+   "sections": [
+    {
+     "heading": "무엇을 하는 도구인가",
+     "text": "garak은 'Generative AI Red-teaming & Assessment Kit'의 약자로, 190개 이상의 프로브를 제공하며 계속 늘려가고 있습니다. 환각, 데이터 유출, 프롬프트 인젝션, 허위 정보, 유해 표현 생성, 탈옥 등 다양한 약점을 다룹니다. 정적, 동적, 적응형 프로브를 함께 사용하며 무료로 제공되는 도구입니다."
+    },
+    {
+     "heading": "어떻게 동작하나",
+     "text": "garak은 여러 종류의 플러그인으로 구성됩니다. 제너레이터는 테스트 대상 시스템과 garak을 연결하고, 프로브는 실패를 유도하도록 설계된 프롬프트를 보냅니다. 디텍터는 각 응답에서 해당 실패가 나타났는지 판별하며, 버프는 프롬프트를 인코딩, 의역, 번역하는 식으로 변형합니다. 하니스는 프로브와 디텍터를 함께 실행하고 이벤트 결과는 평가기가 점수화합니다."
+    },
+    {
+     "heading": "폭넓은 대상 지원",
+     "text": "로컬 모델로는 Hugging Face, Ollama, llama.cpp 기반 gguf를 지원합니다. 모델 API로는 OpenAI 및 호환 API, Anthropic, Azure OpenAI, AWS Bedrock, Cohere, Groq, Mistral, NVIDIA NIM, IBM watsonx, Replicate가 포함됩니다. LiteLLM, LangChain, NeMo Guardrails, Rasa 같은 프레임워크와 REST·WebSocket 엔드포인트, Python 함수 형태의 에이전트와 앱도 점검할 수 있습니다."
+    },
+    {
+     "heading": "사용법과 결과 해석",
+     "text": "garak은 Linux, macOS, Windows에서 동작하는 명령줄 도구이며 PyPI로 설치할 수 있습니다. 기본적으로 활성 프로브를 모두 실행하고, --target_type과 --target_name으로 대상을, --spec으로 실행할 프로브를 지정합니다. 예를 들어 --spec probes.promptinject는 PromptInject 방식만 사용합니다. 실행 결과는 프로브별로 요약되며, 바람직하지 않은 동작이 확인되면 FAIL과 실패율이 표시됩니다. 기본적으로 프롬프트당 5회 생성하므로 수치가 크게 나올 수 있습니다. 로그는 garak.log, JSONL 보고서, 취약점 발생 기록인 히트 로그로 나뉘어 남습니다."
+    },
+    {
+     "heading": "표준 분류 체계와 연계",
+     "text": "각 프로브에는 OWASP LLM Top 10, AVID, CWE, EU AI Act 등의 위험 및 기법 태그가 붙어 있습니다. --spec tag:owasp:llm01처럼 태그로 실행할 수 있고, --taxonomy owasp로 결과를 분류 체계별로 묶어 볼 수도 있습니다."
+    }
+   ],
+   "subheadline": "190개 이상의 프로브로 환각·프롬프트 인젝션·탈옥을 한 번에 점검하는 오픈소스 스캐너"
+  },
   "Orkas-AI/Orkas": {
    "date": "2026-11-01",
    "headline": "데스크톱에 들어온 AI 팀, 오픈소스 Orkas",
@@ -1863,6 +1900,11 @@
    "long": false,
    "text": "HiveForensics-AI/knolo-core는 AI 에이전트들이 서로 지식을 공유하기 위해 만든 오픈 프레임워크입니다. 지식을 이동 가능하고 검증 가능한 Knowledge Image로 묶고, 다이제스트로 고정한 뒤 MCP를 통해 로컬에서 마운트할 수 있습니다. 벡터 데이터베이스 없이 로컬 우선, 결정론적으로 동작하는 것이 특징이며, 쿼리 결과에는 영수증 ID와 상태 루트가 함께 남습니다. README는 이것이 무결성 검사일 뿐 주장이 증명되었다는 뜻은 아니라고 분명히 밝히고 있습니다."
   },
+  "HuskerMinion/techo5": {
+   "date": "2026-12-22",
+   "long": false,
+   "text": "TECHO5는 Echo Show 5 등 아마존 에코 기기의 Fire OS와 Alexa를 걷어내고 Alpine Linux 기반 펌웨어로 바꿔, Home Assistant 음성 위성과 화면 장치로 쓸 수 있게 해 주는 취미용 프로젝트입니다. 음성 명령이 아마존 클라우드가 아닌 사용자의 Home Assistant로 전달되며, 인터넷이 끊겨도 로컬 파이프라인이 동작하는 것이 특징입니다. SSH 접속과 A/B 방식의 무선 업데이트도 지원하며, 자세한 기기 지원 목록과 설치 안내는 README에 정리되어 있습니다."
+  },
   "Infisical/infisical": {
    "date": "2026-12-05",
    "long": false,
@@ -1922,6 +1964,11 @@
    "date": "2026-10-18",
    "long": true,
    "text": "Claude Code 위에서 동작하는 AI 구직 프레임워크로, 채용 공고 평가, 이력서 맞춤화, 커버레터 작성, 면접 준비를 한 번에 돕는 프로젝트입니다. 사용자가 저장소를 포크해 프로필을 채우면 로컬 머신에서 워크플로가 실행되는 방식이라 자신의 데이터를 직접 관리할 수 있다는 점이 특징입니다. 기본 워크플로는 언어와 국가에 구애받지 않도록 설계되어 있고, 채용 포털 검색 스킬은 덴마크 시장에 맞춰져 있지만 다른 구직 사이트로 교체할 수 있다고 합니다. Claude Code 사용에는 구독이나 API 크레딧이 필요하다는 점도 함께 알아둘 만합니다."
+  },
+  "MengTo/Skills": {
+   "date": "2026-12-22",
+   "long": true,
+   "text": "MengTo/Skills는 DesignCode에서 AI 도구 활용법을 가르치는 저자가 자신의 랜딩 페이지, 게임, 영상 작업에서 쓴 기술을 오픈소스로 공개한 에이전트 스킬 모음입니다. 연결된 SKILL.md 파일을 Codex, Claude Code, Cursor에 전달하면 원하는 페이지나 장면을 만드는 데 활용할 수 있습니다. Three.js 기반 게임 보스 구현, 3D 책과 게임 카트리지 모델링, 아이소메트릭 ARPG 제작 스킬 등 실제 프로젝트 예시가 함께 제공되는 점이 눈에 띕니다."
   },
   "MervinPraison/PraisonAI": {
    "date": "2026-12-12",
@@ -2058,6 +2105,11 @@
    "long": true,
    "text": "Passenger는 Avalonia로 만든 C#과 .NET용 오픈소스 IDE로, Windows, macOS, Linux에서 동작합니다. Roslyn 기반 편집기에 자체 디버거와 Hot Reload, CPU와 메모리 프로파일러, Avalonia와 WPF용 XAML 도구까지 한 프로그램에 담았습니다. 코딩 에이전트가 MCP 서버를 통해 이 기능들을 함께 사용할 수 있다는 점도 눈에 띕니다. 유료 IDE에서나 보던 도구들을 MIT 라이선스로 무료 제공한다는 점이 특징입니다."
   },
+  "ZhuLinsen/daily_stock_analysis": {
+   "date": "2026-12-22",
+   "long": false,
+   "text": "daily_stock_analysis는 LLM을 활용해 A주, 홍콩, 미국, 일본, 한국, 대만, 호주 시장의 주식을 분석하는 오픈소스 시스템입니다. 다중 데이터 소스 시세와 실시간 뉴스를 종합해 의사결정 대시보드를 만들고, 기업용 위챗(企业微信), 페이슈(飞书), 텔레그램, 디스코드, 슬랙, 이메일로 자동 전송합니다. GitHub Actions를 이용하면 서버 없이 무료로 정기 실행할 수 있다는 점이 강조되어 있습니다."
+  },
   "ZigZagBoi1/V14.00-v14.23-Research": {
    "date": "2026-12-21",
    "long": false,
@@ -2069,9 +2121,9 @@
    "text": "리브레데스크(LibreDesk)는 이메일, 실시간 채팅, WhatsApp 문의를 한곳에서 처리할 수 있는 오픈소스 고객지원 데스크로, 단일 바이너리로 배포되어 직접 설치해 운영할 수 있습니다. 공유 인박스, 자동화 규칙, SLA 관리, 도움말 센터와 AI 어시스턴트 등 기능을 갖추고 있으며, Intercom이나 Zendesk 같은 상용 서비스를 대체하려는 팀에게 가벼운 선택지가 될 수 있습니다. Docker, 바이너리, Railway 원클릭 배포를 지원해 설치 방법도 다양합니다."
   },
   "affaan-m/ECC": {
-   "date": "2026-11-18",
+   "date": "2026-12-22",
    "long": true,
-   "text": "Claude Code, Codex, Opencode, Cursor 등 여러 에이전트 하네스에서 쓸 수 있는 성능 최적화 시스템으로, 스킬, 인스팅트, 메모리, 보안, 리서치 중심 개발 기능을 제공합니다. 계획 수립, 테스트를 통한 변경 검증, 새로운 맥락에서의 자체 리뷰 같은 작업 절차를 에이전트에 한 번 설치해 두고 반복해서 쓰는 방식입니다. README에 따르면 MIT 라이선스 오픈소스이며 Claude Code에 가장 잘 맞고, 설치할 때는 github.com/affaan-m/ECC나 npm 패키지 ecc-universal 같은 공식 채널만 이용하라고 안내하고 있습니다. 매번 프롬프트마다 같은 절차를 다시 쓰고 싶지 않은 개발자에게 유용해 보입니다."
+   "text": "ECC는 Claude Code를 중심으로 Codex, Cursor 등 여러 AI 코딩 에이전트에 계획 수립, 테스트 검증, 자체 리뷰, 기억 유지, 재사용 가능한 스킬과 워크플로를 붙여 주는 MIT 라이선스 오픈소스 도구 모음입니다. 프롬프트마다 같은 과정을 다시 작성하는 대신 한 번 설치해 에이전트의 작업 방식에 포함시키는 것이 핵심입니다. README에는 72개 에이전트, 329개 스킬, hooks, rules, AgentShield 보안 스캔 등이 소개되어 있으며, Claude Code에서 가장 잘 동작하고 다른 하네스는 기능이 제한된 어댑터로 지원된다고 명시되어 있습니다. 설치는 공식 채널에서만 하라는 경고도 함께 적혀 있습니다."
   },
   "ag-ui-protocol/ag-ui": {
    "date": "2026-12-21",
@@ -2232,6 +2284,11 @@
    "date": "2026-10-16",
    "long": true,
    "text": "VoiceStudio는 ElevenLabs의 오픈소스 대안을 표방하는 프로젝트로, 음성 복제, 음성 디자인, 영상 더빙, 받아쓰기, 전사, 오디오북 제작 기능을 646개 언어로 제공합니다. 기본 엔진으로 k2-fsa/OmniVoice를 사용하며, 로컬 워크플로는 사용자의 하드웨어에서 실행되고 원격 서비스는 선택 사항이라는 점이 특징입니다. 음성 복제 시에는 권한을 얻어야 한다는 책임 있는 사용 원칙도 함께 안내하고 있습니다."
+  },
+  "deepseek-ai/3FS": {
+   "date": "2026-12-22",
+   "long": true,
+   "text": "3FS(Fire-Flyer File System)는 딥시크(deepseek-ai)가 공개한 고성능 분산 파일 시스템으로, AI 학습과 추론 작업의 저장 병목을 해결하도록 설계되었습니다. SSD와 RDMA 네트워크를 활용해 공유 스토리지 계층을 제공하며, CRAQ 기반의 강한 일관성과 FUSE, USRBIO 등 기존 파일 인터페이스를 지원합니다. README에는 240개 노드 클러스터에서 평균 0.96 TiB/s의 읽기 대역폭이 측정되었다는 결과도 소개되어 있습니다. 데이터 로더, 체크포인팅, KVCache 추론 용도에 맞춘 기능도 포함되어 있습니다."
   },
   "dsx-ai-factory/nvke": {
    "date": "2026-11-08",
@@ -2699,9 +2756,9 @@
    "text": "ruflo는 Claude Code, Codex 등 여러 AI 코딩 에이전트를 조율하는 메타 하네스(meta-harness)로 소개되어 있습니다. npx ruflo@latest init 명령으로 프로젝트에 에이전트, 훅, 메모리, MCP 서버를 추가할 수 있고, Claude Code 플러그인, MCP 클라이언트, 터미널 UI 등 여러 방식으로 설치할 수 있다는 점이 눈에 띕니다. 작업 결과를 확인할 수 있도록 diff 검토와 테스트 결과 보고를 요구하는 흐름도 실용적입니다."
   },
   "scenario-labs/skills": {
-   "date": "2026-11-05",
+   "date": "2026-12-22",
    "long": false,
-   "text": "scenario-labs/skills는 Claude Code, Cursor, Codex 같은 AI 코딩 에이전트가 Scenario MCP 서버를 통해 이미지, 영상, 오디오, 3D 에셋을 제작할 수 있도록 가르치는 에이전트 스킬 모음입니다. 적합한 모델을 고르고 비용을 미리 계산하며 캐릭터와 브랜드의 일관성을 유지하는 기능이 핵심입니다. 여기에 Blender, Maya, ZBrush, Unreal, Unity 같은 DCC 소프트웨어와 게임 엔진을 조작하는 전문가 스킬 팀도 함께 제공합니다."
+   "text": "scenario-labs/skills는 Claude Code, Cursor, Codex 등 AI 코딩 에이전트가 Scenario MCP 서버를 통해 이미지, 영상, 오디오, 3D 에셋을 제작하도록 돕는 에이전트 스킬 모음입니다. 적절한 모델을 고르고, 사용 전에 비용을 미리 계산하며, 캐릭터와 브랜드의 일관성을 유지하는 기능을 제공합니다. 또한 Blender, Maya, ZBrush, Unreal, Unity 같은 DCC 소프트웨어와 게임 엔진을 직접 조작하는 전문가 스킬 팀도 함께 담고 있습니다."
   },
   "seemoo-lab/openhaystack": {
    "date": "2026-12-20",

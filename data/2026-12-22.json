@@ -1,0 +1,1425 @@
+{
+ "date": "2026-12-22",
+ "trending": {
+  "daily": [
+   {
+    "rank": 1,
+    "full_name": "sickn33/agentic-awesome-skills",
+    "owner": "sickn33",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "language": "Python",
+    "stars": 53453,
+    "forks": 7702,
+    "stars_gained": 753,
+    "built_by": [
+     "sickn33",
+     "sck000",
+     "WHOISABHISHEKADHIKARI",
+     "claude"
+    ]
+   },
+   {
+    "rank": 2,
+    "full_name": "Leonxlnx/cinetic",
+    "owner": "Leonxlnx",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars": 8967,
+    "forks": 579,
+    "stars_gained": 1926,
+    "built_by": [
+     "claude",
+     "Leonxlnx",
+     "ThomasKirst",
+     "mogheess"
+    ]
+   },
+   {
+    "rank": 3,
+    "full_name": "google/GNM",
+    "owner": "google",
+    "url": "https://github.com/google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "language": "Python",
+    "stars": 6761,
+    "forks": 595,
+    "stars_gained": 1839,
+    "built_by": [
+     "gaspardzoss",
+     "bednarikjan",
+     "mircom-g",
+     "alexanderwaldin",
+     "winbergs"
+    ]
+   },
+   {
+    "rank": 4,
+    "full_name": "openhackai/OpenHack",
+    "owner": "openhackai",
+    "url": "https://github.com/openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness",
+    "language": "TypeScript",
+    "stars": 4132,
+    "forks": 670,
+    "stars_gained": 1134,
+    "built_by": [
+     "ananay",
+     "kartikk-k",
+     "claude"
+    ]
+   },
+   {
+    "rank": 5,
+    "full_name": "debpalash/VoiceStudio",
+    "owner": "debpalash",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "language": "Python",
+    "stars": 133225,
+    "forks": 14975,
+    "stars_gained": 1640,
+    "built_by": [
+     "debpalash",
+     "velixio",
+     "claude",
+     "DeryFerd",
+     "kevin9327"
+    ]
+   },
+   {
+    "rank": 6,
+    "full_name": "fastrepl/anarlog",
+    "owner": "fastrepl",
+    "url": "https://github.com/fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "stars": 12585,
+    "forks": 972,
+    "stars_gained": 793,
+    "built_by": [
+     "yujonglee",
+     "ComputelessComputer",
+     "duckduckhero",
+     "cursoragent"
+    ]
+   },
+   {
+    "rank": 7,
+    "full_name": "HKUDS/Vibe-Trading",
+    "owner": "HKUDS",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "language": "Python",
+    "stars": 41742,
+    "forks": 6700,
+    "stars_gained": 311,
+    "built_by": [
+     "warren618",
+     "shadowinlife",
+     "he-yufeng",
+     "claude"
+    ]
+   },
+   {
+    "rank": 8,
+    "full_name": "NVIDIA/garak",
+    "owner": "NVIDIA",
+    "url": "https://github.com/NVIDIA/garak",
+    "description": "the LLM vulnerability scanner",
+    "language": "Python",
+    "stars": 11925,
+    "forks": 1828,
+    "stars_gained": 678,
+    "built_by": [
+     "leondz",
+     "jmartin-tech",
+     "patriciapampanelli",
+     "erickgalinkin"
+    ]
+   },
+   {
+    "rank": 9,
+    "full_name": "scenario-labs/skills",
+    "owner": "scenario-labs",
+    "url": "https://github.com/scenario-labs/skills",
+    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+    "language": "Python",
+    "stars": 5715,
+    "forks": 543,
+    "stars_gained": 115,
+    "built_by": [
+     "hervenivon",
+     "claude",
+     "codex",
+     "joanbanbury"
+    ]
+   },
+   {
+    "rank": 10,
+    "full_name": "affaan-m/ECC",
+    "owner": "affaan-m",
+    "url": "https://github.com/affaan-m/ECC",
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "language": "JavaScript",
+    "stars": 326344,
+    "forks": 47662,
+    "stars_gained": 616,
+    "built_by": [
+     "affaan-m",
+     "haelyra",
+     "claude",
+     "montjeffrey"
+    ]
+   },
+   {
+    "rank": 11,
+    "full_name": "1jehuang/jcode",
+    "owner": "1jehuang",
+    "url": "https://github.com/1jehuang/jcode",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "language": "Rust",
+    "stars": 23453,
+    "forks": 2760,
+    "stars_gained": 442,
+    "built_by": [
+     "1jehuang",
+     "claude",
+     "SiavZ",
+     "gdamprint-cmyk"
+    ]
+   },
+   {
+    "rank": 12,
+    "full_name": "HuskerMinion/techo5",
+    "owner": "HuskerMinion",
+    "url": "https://github.com/HuskerMinion/techo5",
+    "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+    "language": "Go",
+    "stars": 1746,
+    "forks": 227,
+    "stars_gained": 159,
+    "built_by": [
+     "HuskerMinion",
+     "nuno407",
+     "Uthrom",
+     "tioan",
+     "miraassist"
+    ]
+   },
+   {
+    "rank": 13,
+    "full_name": "HiveForensics-AI/knolo-core",
+    "owner": "HiveForensics-AI",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "language": "JavaScript",
+    "stars": 1208,
+    "forks": 365,
+    "stars_gained": 471,
+    "built_by": [
+     "The3seus",
+     "HiveForensicsAI",
+     "newgodev",
+     "mahdikarray",
+     "Bxsi-ai"
+    ]
+   },
+   {
+    "rank": 14,
+    "full_name": "deepseek-ai/3FS",
+    "owner": "deepseek-ai",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "language": "C++",
+    "stars": 11634,
+    "forks": 1267,
+    "stars_gained": 396,
+    "built_by": [
+     "mrin9",
+     "nautaa",
+     "yigitkucuk"
+    ]
+   },
+   {
+    "rank": 15,
+    "full_name": "ZhuLinsen/daily_stock_analysis",
+    "owner": "ZhuLinsen",
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "language": "Python",
+    "stars": 78182,
+    "forks": 60267,
+    "stars_gained": 137,
+    "built_by": [
+     "ZhuLinsen",
+     "massif-01",
+     "freesme",
+     "Activer007",
+     "birdxs"
+    ]
+   },
+   {
+    "rank": 16,
+    "full_name": "MengTo/Skills",
+    "owner": "MengTo",
+    "url": "https://github.com/MengTo/Skills",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "language": "HTML",
+    "stars": 12489,
+    "forks": 1357,
+    "stars_gained": 505,
+    "built_by": [
+     "MengTo",
+     "claude",
+     "codex"
+    ]
+   }
+  ],
+  "weekly": [
+   {
+    "rank": 1,
+    "full_name": "BitterSecurity/Decepticon",
+    "owner": "BitterSecurity",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 21943,
+    "forks": 3690,
+    "stars_gained": 8514,
+    "built_by": [
+     "PurpleCHOIms",
+     "NetVar1337",
+     "claude",
+     "ChazyTheBest"
+    ]
+   },
+   {
+    "rank": 2,
+    "full_name": "Leonxlnx/cinetic",
+    "owner": "Leonxlnx",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars": 8967,
+    "forks": 579,
+    "stars_gained": 6203,
+    "built_by": [
+     "claude",
+     "Leonxlnx",
+     "ThomasKirst",
+     "mogheess"
+    ]
+   },
+   {
+    "rank": 3,
+    "full_name": "openai/plugins",
+    "owner": "openai",
+    "url": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 12637,
+    "forks": 1481,
+    "stars_gained": 3891,
+    "built_by": [
+     "cching-openai",
+     "ashwinm-oai",
+     "Aismit",
+     "vb-openai",
+     "gverma-openai"
+    ]
+   },
+   {
+    "rank": 4,
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "owner": "shanraisshan",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars": 74859,
+    "forks": 7245,
+    "stars_gained": 4857,
+    "built_by": [
+     "claude",
+     "shanraisshan",
+     "neutmute",
+     "shayangd"
+    ]
+   },
+   {
+    "rank": 5,
+    "full_name": "twobirdsfly/Hentai-Park",
+    "owner": "twobirdsfly",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "language": "TypeScript",
+    "stars": 23683,
+    "forks": 2326,
+    "stars_gained": 9060,
+    "built_by": [
+     "twobirdsfly",
+     "GdUniverse",
+     "remmylove",
+     "sucipnoto5-bit",
+     "wym572"
+    ]
+   },
+   {
+    "rank": 6,
+    "full_name": "Ray-lea/Argus",
+    "owner": "Ray-lea",
+    "url": "https://github.com/Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "language": "Rust",
+    "stars": 31134,
+    "forks": 1034,
+    "stars_gained": 11237,
+    "built_by": [
+     "Ray-lea",
+     "claude",
+     "bronyaicu",
+     "hayxe1",
+     "digital-bombyx"
+    ]
+   },
+   {
+    "rank": 7,
+    "full_name": "google-gemini/gemini-skills",
+    "owner": "google-gemini",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 7619,
+    "forks": 752,
+    "stars_gained": 2247,
+    "built_by": [
+     "philschmid",
+     "markmcd",
+     "Giom-V",
+     "thorwebdev"
+    ]
+   },
+   {
+    "rank": 8,
+    "full_name": "deepseek-ai/3FS",
+    "owner": "deepseek-ai",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "language": "C++",
+    "stars": 11634,
+    "forks": 1267,
+    "stars_gained": 830,
+    "built_by": [
+     "mrin9",
+     "nautaa",
+     "yigitkucuk"
+    ]
+   },
+   {
+    "rank": 9,
+    "full_name": "mattpocock/skills",
+    "owner": "mattpocock",
+    "url": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 354689,
+    "forks": 30033,
+    "stars_gained": 7815,
+    "built_by": [
+     "mattpocock",
+     "claude",
+     "gabimoncha",
+     "shuhuNB515"
+    ]
+   },
+   {
+    "rank": 10,
+    "full_name": "magnitudedev/magnitude",
+    "owner": "magnitudedev",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "stars": 23895,
+    "forks": 2002,
+    "stars_gained": 4335,
+    "built_by": [
+     "anerli",
+     "thrgreenwald",
+     "claude",
+     "RafaelK-F"
+    ]
+   },
+   {
+    "rank": 11,
+    "full_name": "NousResearch/hermes-agent",
+    "owner": "NousResearch",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "language": "Python",
+    "stars": 275231,
+    "forks": 62954,
+    "stars_gained": 3412,
+    "built_by": [
+     "teknium1",
+     "kshitijk4poor",
+     "OutThisLife",
+     "c2h5oh",
+     "BearHuddleston"
+    ]
+   },
+   {
+    "rank": 12,
+    "full_name": "horizon-rust/horizon",
+    "owner": "horizon-rust",
+    "url": "https://github.com/horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "language": "Rust",
+    "stars": 15590,
+    "forks": 2620,
+    "stars_gained": 3261,
+    "built_by": [
+     "claude",
+     "ludovic111",
+     "rdbtCVS",
+     "kacpherek",
+     "levzzz5154"
+    ]
+   },
+   {
+    "rank": 13,
+    "full_name": "fastrepl/anarlog",
+    "owner": "fastrepl",
+    "url": "https://github.com/fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "stars": 12585,
+    "forks": 972,
+    "stars_gained": 2079,
+    "built_by": [
+     "yujonglee",
+     "ComputelessComputer",
+     "duckduckhero",
+     "cursoragent"
+    ]
+   }
+  ],
+  "monthly": [
+   {
+    "rank": 1,
+    "full_name": "BaaRai/ARTEX",
+    "owner": "BaaRai",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "language": "Go",
+    "stars": 48834,
+    "forks": 17603,
+    "stars_gained": 34294,
+    "built_by": [
+     "BaaRai",
+     "Autumn-27",
+     "claude",
+     "Coff0xc",
+     "sisantaChhatoi"
+    ]
+   },
+   {
+    "rank": 2,
+    "full_name": "openai/plugins",
+    "owner": "openai",
+    "url": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 12637,
+    "forks": 1481,
+    "stars_gained": 4655,
+    "built_by": [
+     "cching-openai",
+     "ashwinm-oai",
+     "Aismit",
+     "vb-openai",
+     "gverma-openai"
+    ]
+   },
+   {
+    "rank": 3,
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "owner": "elementalsouls",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "language": "Python",
+    "stars": 40190,
+    "forks": 3501,
+    "stars_gained": 25257,
+    "built_by": [
+     "elementalsouls",
+     "claude",
+     "injectifytest",
+     "rudycelekli"
+    ]
+   },
+   {
+    "rank": 4,
+    "full_name": "p-e-w/heretic",
+    "owner": "p-e-w",
+    "url": "https://github.com/p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "stars": 49521,
+    "forks": 11110,
+    "stars_gained": 7051,
+    "built_by": [
+     "p-e-w",
+     "Vinay-Umrethe",
+     "anrp",
+     "spikymoth"
+    ]
+   },
+   {
+    "rank": 5,
+    "full_name": "mvanhorn/last30days-skill",
+    "owner": "mvanhorn",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "language": "Python",
+    "stars": 86519,
+    "forks": 7698,
+    "stars_gained": 15040,
+    "built_by": [
+     "mvanhorn",
+     "claude",
+     "tmchow",
+     "iliaal"
+    ]
+   },
+   {
+    "rank": 6,
+    "full_name": "stablyai/orca",
+    "owner": "stablyai",
+    "url": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "stars": 202228,
+    "forks": 13112,
+    "stars_gained": 70792,
+    "built_by": [
+     "nwparker",
+     "brennanb2025",
+     "AmethystLiang",
+     "Jinwoo-H",
+     "OrcaWin"
+    ]
+   },
+   {
+    "rank": 7,
+    "full_name": "pingdotgg/t3code",
+    "owner": "pingdotgg",
+    "url": "https://github.com/pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "stars": 107804,
+    "forks": 17955,
+    "stars_gained": 39454,
+    "built_by": [
+     "juliusmarminge",
+     "claude",
+     "maria-rcks",
+     "t3dotgg",
+     "only21mil"
+    ]
+   },
+   {
+    "rank": 8,
+    "full_name": "VoltAgent/awesome-design-md",
+    "owner": "VoltAgent",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": null,
+    "stars": 143868,
+    "forks": 15469,
+    "stars_gained": 15657,
+    "built_by": [
+     "necatiozmen",
+     "claude",
+     "omeraplak",
+     "doanbactam",
+     "LeeDoYup"
+    ]
+   },
+   {
+    "rank": 9,
+    "full_name": "HKUDS/CLI-Anything",
+    "owner": "HKUDS",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "language": "Python",
+    "stars": 75197,
+    "forks": 6793,
+    "stars_gained": 13616,
+    "built_by": [
+     "yuh-yang",
+     "claude",
+     "AiMiDi",
+     "omerarslan0",
+     "hito0512"
+    ]
+   },
+   {
+    "rank": 10,
+    "full_name": "cursor/plugins",
+    "owner": "cursor",
+    "url": "https://github.com/cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "stars": 26939,
+    "forks": 2933,
+    "stars_gained": 9011,
+    "built_by": [
+     "cursoragent",
+     "poteto",
+     "sahasravellanki1",
+     "djiang-jq",
+     "minupalaniappan"
+    ]
+   },
+   {
+    "rank": 11,
+    "full_name": "google-labs-code/stitch-skills",
+    "owner": "google-labs-code",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "stars": 18664,
+    "forks": 1659,
+    "stars_gained": 7539,
+    "built_by": [
+     "JLXIA",
+     "davideast",
+     "rudycelekli",
+     "Emp1500",
+     "dalmaer"
+    ]
+   },
+   {
+    "rank": 12,
+    "full_name": "mksglu/context-mode",
+    "owner": "mksglu",
+    "url": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "language": "JavaScript",
+    "stars": 43695,
+    "forks": 2879,
+    "stars_gained": 9475,
+    "built_by": [
+     "mksglu",
+     "claude",
+     "ipedro",
+     "ousamabenyounes"
+    ]
+   },
+   {
+    "rank": 13,
+    "full_name": "lemomo-ai/lemo-opuscar",
+    "owner": "lemomo-ai",
+    "url": "https://github.com/lemomo-ai/lemo-opuscar",
+    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+    "language": "JavaScript",
+    "stars": 31693,
+    "forks": 4240,
+    "stars_gained": 12331,
+    "built_by": [
+     "lemomo-ai",
+     "claude",
+     "terngphrp",
+     "rrm297",
+     "marouentayarisepur"
+    ]
+   },
+   {
+    "rank": 14,
+    "full_name": "anthropics/skills",
+    "owner": "anthropics",
+    "url": "https://github.com/anthropics/skills",
+    "description": "Public repository for Agent Skills",
+    "language": "Python",
+    "stars": 210594,
+    "forks": 24592,
+    "stars_gained": 12731,
+    "built_by": [
+     "rlancemartin",
+     "klazuka",
+     "claude",
+     "cj-ant",
+     "ericharmeling"
+    ]
+   },
+   {
+    "rank": 15,
+    "full_name": "MengTo/Skills",
+    "owner": "MengTo",
+    "url": "https://github.com/MengTo/Skills",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "language": "HTML",
+    "stars": 12489,
+    "forks": 1357,
+    "stars_gained": 4143,
+    "built_by": [
+     "MengTo",
+     "claude",
+     "codex"
+    ]
+   },
+   {
+    "rank": 16,
+    "full_name": "obra/superpowers",
+    "owner": "obra",
+    "url": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars": 341867,
+    "forks": 30297,
+    "stars_gained": 21084,
+    "built_by": [
+     "obra",
+     "arittr",
+     "claude",
+     "clkao",
+     "arimu1"
+    ]
+   },
+   {
+    "rank": 17,
+    "full_name": "LadybirdBrowser/ladybird",
+    "owner": "LadybirdBrowser",
+    "url": "https://github.com/LadybirdBrowser/ladybird",
+    "description": "Truly independent web browser",
+    "language": "Rust",
+    "stars": 72598,
+    "forks": 3501,
+    "stars_gained": 5655,
+    "built_by": [
+     "awesomekling",
+     "trflynn89",
+     "kalenikaliaksandr",
+     "shannonbooth",
+     "AtkinsSJ"
+    ]
+   },
+   {
+    "rank": 18,
+    "full_name": "kajisho5/ffmpeg-skill",
+    "owner": "kajisho5",
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "language": "Python",
+    "stars": 18404,
+    "forks": 1385,
+    "stars_gained": 9265,
+    "built_by": [
+     "claude",
+     "kajisho5",
+     "Ethereal49"
+    ]
+   }
+  ]
+ },
+ "new_arrivals": [
+  {
+   "rank": 1,
+   "full_name": "anthropics/rattle",
+   "owner": "anthropics",
+   "url": "https://github.com/anthropics/rattle",
+   "description": "",
+   "language": "Rust",
+   "stars": 29835,
+   "forks": 2416,
+   "stars_gained": 29835,
+   "topics": [],
+   "created_at": "2026-12-17T15:10:54Z",
+   "built_by": [
+    "anthropics"
+   ]
+  },
+  {
+   "rank": 2,
+   "full_name": "the-shop/mitnc",
+   "owner": "the-shop",
+   "url": "https://github.com/the-shop/mitnc",
+   "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "language": null,
+   "stars": 19692,
+   "forks": 511,
+   "stars_gained": 19692,
+   "topics": [],
+   "created_at": "2026-12-19T13:24:49Z",
+   "built_by": [
+    "the-shop"
+   ]
+  },
+  {
+   "rank": 3,
+   "full_name": "jonathanmuller/NoModem",
+   "owner": "jonathanmuller",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+   "language": "C",
+   "stars": 9602,
+   "forks": 1214,
+   "stars_gained": 9602,
+   "topics": [],
+   "created_at": "2026-12-17T08:51:46Z",
+   "built_by": [
+    "jonathanmuller"
+   ]
+  },
+  {
+   "rank": 4,
+   "full_name": "Bndrwe/bob",
+   "owner": "Bndrwe",
+   "url": "https://github.com/Bndrwe/bob",
+   "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+   "language": "Python",
+   "stars": 2833,
+   "forks": 247,
+   "stars_gained": 2833,
+   "topics": [
+    "3d",
+    "agents",
+    "ai-agents",
+    "cad",
+    "llm-tools",
+    "mcp"
+   ],
+   "created_at": "2026-12-18T20:56:48Z",
+   "built_by": [
+    "Bndrwe"
+   ]
+  },
+  {
+   "rank": 5,
+   "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "owner": "GuangYiDing",
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+   "language": "C++",
+   "stars": 2701,
+   "forks": 429,
+   "stars_gained": 2701,
+   "topics": [],
+   "created_at": "2026-12-16T14:12:21Z",
+   "built_by": [
+    "GuangYiDing"
+   ]
+  },
+  {
+   "rank": 6,
+   "full_name": "SirilLM/siri-llm",
+   "owner": "SirilLM",
+   "url": "https://github.com/SirilLM/siri-llm",
+   "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "language": "JavaScript",
+   "stars": 2512,
+   "forks": 297,
+   "stars_gained": 2512,
+   "topics": [],
+   "created_at": "2026-12-16T14:01:50Z",
+   "built_by": [
+    "SirilLM"
+   ]
+  },
+  {
+   "rank": 7,
+   "full_name": "emberian/swarmholler",
+   "owner": "emberian",
+   "url": "https://github.com/emberian/swarmholler",
+   "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+   "language": "Python",
+   "stars": 2301,
+   "forks": 255,
+   "stars_gained": 2301,
+   "topics": [],
+   "created_at": "2026-12-16T21:24:57Z",
+   "built_by": [
+    "emberian"
+   ]
+  },
+  {
+   "rank": 8,
+   "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+   "owner": "julianpatrick73",
+   "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+   "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+   "language": "Python",
+   "stars": 2228,
+   "forks": 3,
+   "stars_gained": 2228,
+   "topics": [
+    "ai-futa-generator",
+    "ai-futanari-generator",
+    "ai-girl",
+    "ai-waifu",
+    "aigirl",
+    "anime-downloader"
+   ],
+   "created_at": "2026-12-17T18:51:24Z",
+   "built_by": [
+    "julianpatrick73"
+   ]
+  },
+  {
+   "rank": 9,
+   "full_name": "khanhduytran0/3uFPSync",
+   "owner": "khanhduytran0",
+   "url": "https://github.com/khanhduytran0/3uFPSync",
+   "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+   "language": "Python",
+   "stars": 1970,
+   "forks": 336,
+   "stars_gained": 1970,
+   "topics": [],
+   "created_at": "2026-12-19T10:07:18Z",
+   "built_by": [
+    "khanhduytran0"
+   ]
+  },
+  {
+   "rank": 10,
+   "full_name": "TiElixir/blender-anything",
+   "owner": "TiElixir",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "language": "Python",
+   "stars": 1864,
+   "forks": 141,
+   "stars_gained": 1864,
+   "topics": [
+    "3d-reconstruction",
+    "agent-skills",
+    "blender",
+    "camera-tracking",
+    "claude-code",
+    "python"
+   ],
+   "created_at": "2026-12-16T12:56:18Z",
+   "built_by": [
+    "TiElixir"
+   ]
+  },
+  {
+   "rank": 11,
+   "full_name": "Sudhendra/pretrain-index",
+   "owner": "Sudhendra",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+   "language": "TypeScript",
+   "stars": 1652,
+   "forks": 447,
+   "stars_gained": 1652,
+   "topics": [
+    "ai-agents",
+    "cloudflare-pages",
+    "foundation-models",
+    "knowledge-base",
+    "llm",
+    "machine-learning"
+   ],
+   "created_at": "2026-12-19T21:14:14Z",
+   "built_by": [
+    "Sudhendra"
+   ]
+  },
+  {
+   "rank": 12,
+   "full_name": "51bodila/101-percent-of-astra-6.3",
+   "owner": "51bodila",
+   "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+   "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+   "language": "PowerShell",
+   "stars": 1506,
+   "forks": 87,
+   "stars_gained": 1506,
+   "topics": [],
+   "created_at": "2026-12-17T17:43:09Z",
+   "built_by": [
+    "51bodila"
+   ]
+  },
+  {
+   "rank": 13,
+   "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+   "owner": "stefaniaeth2",
+   "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+   "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+   "language": null,
+   "stars": 1449,
+   "forks": 2,
+   "stars_gained": 1449,
+   "topics": [
+    "adult-api",
+    "ai-image-generator-free",
+    "chatbot",
+    "chatbot-development",
+    "chatbots",
+    "nudity"
+   ],
+   "created_at": "2026-12-18T16:12:00Z",
+   "built_by": [
+    "stefaniaeth2"
+   ]
+  },
+  {
+   "rank": 14,
+   "full_name": "erlansandi76/AI-Futa-Manhwa-Generator",
+   "owner": "erlansandi76",
+   "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+   "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+   "language": "Python",
+   "stars": 1304,
+   "forks": 0,
+   "stars_gained": 1304,
+   "topics": [
+    "9anime",
+    "ai-futa-generator",
+    "ai-futanari-generator",
+    "ai-generated-futa",
+    "ai-generator-tools",
+    "ai-girlfriend"
+   ],
+   "created_at": "2026-12-17T18:20:29Z",
+   "built_by": [
+    "erlansandi76"
+   ]
+  },
+  {
+   "rank": 15,
+   "full_name": "arkanapatrick/AI-Waifu-Generator",
+   "owner": "arkanapatrick",
+   "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+   "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+   "language": "Python",
+   "stars": 1299,
+   "forks": 1,
+   "stars_gained": 1299,
+   "topics": [
+    "adult-api",
+    "ai-animation-generator",
+    "ai-companion",
+    "ai-image-generator-free",
+    "anime-api",
+    "anime-downloader"
+   ],
+   "created_at": "2026-12-17T18:14:39Z",
+   "built_by": [
+    "arkanapatrick"
+   ]
+  },
+  {
+   "rank": 16,
+   "full_name": "web-casa/divemakeup",
+   "owner": "web-casa",
+   "url": "https://github.com/web-casa/divemakeup",
+   "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "language": "Go",
+   "stars": 1285,
+   "forks": 89,
+   "stars_gained": 1285,
+   "topics": [
+    "ai-agent",
+    "byok",
+    "computer-use",
+    "computer-use-agent",
+    "desktop-agent",
+    "desktop-automation"
+   ],
+   "created_at": "2026-12-17T04:27:51Z",
+   "built_by": [
+    "web-casa"
+   ]
+  },
+  {
+   "rank": 17,
+   "full_name": "yushu-ing/MacOverseas",
+   "owner": "yushu-ing",
+   "url": "https://github.com/yushu-ing/MacOverseas",
+   "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+   "language": "Swift",
+   "stars": 1284,
+   "forks": 98,
+   "stars_gained": 1284,
+   "topics": [
+    "cat-app",
+    "liquid-glass",
+    "macos",
+    "swiftui"
+   ],
+   "created_at": "2026-12-16T07:40:07Z",
+   "built_by": [
+    "yushu-ing"
+   ]
+  },
+  {
+   "rank": 18,
+   "full_name": "RitOnchain/opentick",
+   "owner": "RitOnchain",
+   "url": "https://github.com/RitOnchain/opentick",
+   "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+   "language": "HTML",
+   "stars": 1266,
+   "forks": 180,
+   "stars_gained": 1266,
+   "topics": [
+    "anthropic",
+    "rattle",
+    "self-hosted",
+    "tradingview-alternative"
+   ],
+   "created_at": "2026-12-19T18:23:00Z",
+   "built_by": [
+    "RitOnchain"
+   ]
+  },
+  {
+   "rank": 19,
+   "full_name": "xzx34/PaperDraw",
+   "owner": "xzx34",
+   "url": "https://github.com/xzx34/PaperDraw",
+   "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+   "language": "Python",
+   "stars": 1051,
+   "forks": 61,
+   "stars_gained": 1051,
+   "topics": [],
+   "created_at": "2026-12-16T21:50:17Z",
+   "built_by": [
+    "xzx34"
+   ]
+  },
+  {
+   "rank": 20,
+   "full_name": "soci-art/3uFPSync-iOS",
+   "owner": "soci-art",
+   "url": "https://github.com/soci-art/3uFPSync-iOS",
+   "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。",
+   "language": "Swift",
+   "stars": 883,
+   "forks": 104,
+   "stars_gained": 883,
+   "topics": [],
+   "created_at": "2026-12-19T19:41:53Z",
+   "built_by": [
+    "soci-art"
+   ]
+  },
+  {
+   "rank": 21,
+   "full_name": "xuliang2024/lowb",
+   "owner": "xuliang2024",
+   "url": "https://github.com/xuliang2024/lowb",
+   "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+   "language": "TypeScript",
+   "stars": 877,
+   "forks": 103,
+   "stars_gained": 877,
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-pricing",
+    "ai-subscription",
+    "api-relay",
+    "chatgpt"
+   ],
+   "created_at": "2026-12-16T14:46:24Z",
+   "built_by": [
+    "xuliang2024"
+   ]
+  },
+  {
+   "rank": 22,
+   "full_name": "huizhi-ai/AI-IAM",
+   "owner": "huizhi-ai",
+   "url": "https://github.com/huizhi-ai/AI-IAM",
+   "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+   "language": "Java",
+   "stars": 833,
+   "forks": 40,
+   "stars_gained": 833,
+   "topics": [
+    "ai-agent",
+    "apisix",
+    "iam",
+    "litellm",
+    "mcp",
+    "oauth2"
+   ],
+   "created_at": "2026-12-16T08:59:17Z",
+   "built_by": [
+    "huizhi-ai"
+   ]
+  },
+  {
+   "rank": 23,
+   "full_name": "naklecha/caramel-2",
+   "owner": "naklecha",
+   "url": "https://github.com/naklecha/caramel-2",
+   "description": "Caramel-2, a voice model that runs on your MacBook",
+   "language": "Python",
+   "stars": 831,
+   "forks": 72,
+   "stars_gained": 831,
+   "topics": [],
+   "created_at": "2026-12-16T01:37:29Z",
+   "built_by": [
+    "naklecha"
+   ]
+  },
+  {
+   "rank": 24,
+   "full_name": "LEXUGE/robotic",
+   "owner": "LEXUGE",
+   "url": "https://github.com/LEXUGE/robotic",
+   "description": "Block known Anthropic source networks",
+   "language": null,
+   "stars": 831,
+   "forks": 254,
+   "stars_gained": 831,
+   "topics": [],
+   "created_at": "2026-12-20T11:23:33Z",
+   "built_by": [
+    "LEXUGE"
+   ]
+  },
+  {
+   "rank": 25,
+   "full_name": "fundotinc/joyride",
+   "owner": "fundotinc",
+   "url": "https://github.com/fundotinc/joyride",
+   "description": "Skydive foreground prototype for stock Android",
+   "language": "Kotlin",
+   "stars": 799,
+   "forks": 185,
+   "stars_gained": 799,
+   "topics": [],
+   "created_at": "2026-12-16T01:03:43Z",
+   "built_by": [
+    "fundotinc"
+   ]
+  },
+  {
+   "rank": 26,
+   "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "owner": "TestingSpecialist999",
+   "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "description": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 ·",
+   "language": null,
+   "stars": 752,
+   "forks": 27,
+   "stars_gained": 752,
+   "topics": [],
+   "created_at": "2026-12-18T09:07:51Z",
+   "built_by": [
+    "TestingSpecialist999"
+   ]
+  },
+  {
+   "rank": 27,
+   "full_name": "jd-opensource/AnyDive",
+   "owner": "jd-opensource",
+   "url": "https://github.com/jd-opensource/AnyDive",
+   "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+   "language": "Python",
+   "stars": 692,
+   "forks": 63,
+   "stars_gained": 692,
+   "topics": [],
+   "created_at": "2026-12-17T05:47:05Z",
+   "built_by": [
+    "jd-opensource"
+   ]
+  },
+  {
+   "rank": 28,
+   "full_name": "facebookincubator/origami-oss",
+   "owner": "facebookincubator",
+   "url": "https://github.com/facebookincubator/origami-oss",
+   "description": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
+   "language": "Objective-C++",
+   "stars": 656,
+   "forks": 54,
+   "stars_gained": 656,
+   "topics": [],
+   "created_at": "2026-12-16T21:15:39Z",
+   "built_by": [
+    "facebookincubator"
+   ]
+  },
+  {
+   "rank": 29,
+   "full_name": "DanielOu1208/stardive",
+   "owner": "DanielOu1208",
+   "url": "https://github.com/DanielOu1208/stardive",
+   "description": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+   "language": "Swift",
+   "stars": 622,
+   "forks": 107,
+   "stars_gained": 622,
+   "topics": [
+    "ai-agent",
+    "ios",
+    "iphone",
+    "swift",
+    "voice-agent"
+   ],
+   "created_at": "2026-12-16T10:20:02Z",
+   "built_by": [
+    "DanielOu1208"
+   ]
+  },
+  {
+   "rank": 30,
+   "full_name": "whstudio123/ChipCell",
+   "owner": "whstudio123",
+   "url": "https://github.com/whstudio123/ChipCell",
+   "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+   "language": "C",
+   "stars": 615,
+   "forks": 124,
+   "stars_gained": 615,
+   "topics": [],
+   "created_at": "2026-12-21T10:00:52Z",
+   "built_by": [
+    "whstudio123"
+   ]
+  }
+ ],
+ "layout": {
+  "top": "NVIDIA/garak",
+  "rising": [
+   "affaan-m/ECC",
+   "MengTo/Skills",
+   "deepseek-ai/3FS"
+  ],
+  "fresh": [
+   "scenario-labs/skills",
+   "HuskerMinion/techo5",
+   "ZhuLinsen/daily_stock_analysis"
+  ],
+  "steady": [
+   "sickn33/agentic-awesome-skills",
+   "Leonxlnx/cinetic",
+   "google/GNM",
+   "openhackai/OpenHack",
+   "debpalash/VoiceStudio",
+   "fastrepl/anarlog",
+   "HKUDS/Vibe-Trading",
+   "1jehuang/jcode",
+   "HiveForensics-AI/knolo-core"
+  ],
+  "arrivals": [
+   "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "julianpatrick73/Anime-AI-Image-Video-Generator",
+   "Sudhendra/pretrain-index",
+   "erlansandi76/AI-Futa-Manhwa-Generator"
+  ]
+ },
+ "top_story": "NVIDIA/garak"
+}
