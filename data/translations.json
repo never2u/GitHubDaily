@@ -19,6 +19,10 @@
   "ko": "여러 에이전트가 참여하는 개발 워크플로에 맞춰 만든 고성능 Rust 코딩 에이전트 하네스",
   "src": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
  },
+ "21ar/open-ui": {
+  "ko": "디자이너와 개발자를 위한 실제 UI 인터랙션, 모션 패턴, 디자인 가이드를 엄선한 모음.",
+  "src": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
+ },
  "21stware/bowel": {
   "ko": "Bowel은 macOS, Windows, Linux, Android용 mihomo 클라이언트입니다",
   "src": "Bowel is a mihomo client for macOS, Windows, Linux and Android."
@@ -214,6 +218,10 @@
  "BookracyFOS/bookracy": {
   "ko": "무료 오픈소스 도서 검색, 리더, 도서관 프로그램입니다.",
   "src": "Free, open-source book search, reader and library."
+ },
+ "BreadJS/elnino": {
+  "ko": "14.00, 14.10, 14.20, 14.22, 14.23 버전용 PS5 탈옥. 아직 작업 중입니다. https://breadjs.github.io/elnino/",
+  "src": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/"
  },
  "BreezeSolicitorMap/undress.ai": {
   "ko": "사진 한 장으로 가상 의류 착용을 체험하는 모바일 웹 앱. 사람 사진과 의류 사진을 업로드하면 사실적인 결과물을 얻을 수 있습니다.",
@@ -951,6 +959,10 @@
   "ko": "데스크톱용 올인원 로컬 AI 스튜디오입니다. 채팅, 이미지 및 영상 생성, 코딩 에이전트를 하나의 무료 오픈소스 앱에서 제공합니다. Windows와 Linux를 지원하며, Docker, 터미널, 클라우드가 필요 없습니다.",
   "src": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
  },
+ "PycKamil/skyfall": {
+  "ko": "Gemma와 Apple Core AI로 구동되는 로컬 우선 macOS 컴퓨터 사용 에이전트. 화면을 이해하고 데이터를 클라우드로 보내지 않고 동작을 제안합니다.",
+  "src": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
+ },
  "Quill400/windows-image-viewer": {
   "ko": "사진 탐색, 편집, 폴더 관리와 선택적 동영상 재생을 지원하는 빠르고 무료인 Windows 이미지 뷰어입니다.",
   "src": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback."
@@ -1091,6 +1103,10 @@
   "ko": "마크다운 중심의 사전 학습 지식 베이스 및 경량 그래프: 명세 354개, 엣지 1,450개, 프런티어 연구소 24곳, 실시간 검증된 출처 1,104개, REST/Scalar API 및 MCP 지원",
   "src": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
  },
+ "Sujalx77/Rustyrar": {
+  "ko": "Rust와 Tauri v2로 만든 빠르고 메모리 안전하며 멀티스레드를 지원하는 데스크톱 압축 파일 관리자",
+  "src": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2"
+ },
  "Supermedo/uncharted_pc": {
   "ko": "SuperMedo가 만든, Windows에서 네이티브로 실행되는 언차티드: 네이선 드레이크 컬렉션입니다.",
   "src": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo"
@@ -1110,6 +1126,10 @@
  "TagPhaseArcade/tiktok-uploader": {
   "ko": "일괄 처리, 예약 발행, 해시태그 관리를 지원하는 자동 TikTok 영상 업로더입니다. 로컬 세션 기반 인증을 사용하며, 오픈소스이고 여러 플랫폼에서 동작합니다.",
   "src": "Automated TikTok video uploader with batch processing, scheduling, and hashtag management. Local session-based auth. Open-source and cross-platform"
+ },
+ "Taichu-AI/ZDTaichu5.1-4B": {
+  "ko": "ZDTaichu5.1-4B: 물리 세계 이해와 장기 구현형(embodied) 행동을 위한 멀티모달 파운데이션 모델",
+  "src": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"
  },
  "TauricResearch/TradingAgents": {
   "ko": "TradingAgents: 에이전트 기반 금융 리서치를 향하여",
@@ -1499,6 +1519,10 @@
   "ko": "Blender용 AI 어시스턴트이자 MCP 서버입니다. 시각적 채팅, 씬 도구, 다중 에이전트 워크플로를 제공합니다. OpenAI, ChatGPT, Claude, Gemini, Ollama, OpenCode와 함께 작동합니다. Blender AI 애드온과 플러그인, 3D 코파일럿, bpy Python 스크립팅, MCP 연동을 지원합니다.",
   "src": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with OpenAI, ChatGPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon and plugin, copilot for 3D, bpy Python scripting, MCP integration."
  },
+ "apache/kafka": {
+  "ko": "Apache Kafka - 분산 이벤트 스트리밍 플랫폼",
+  "src": "Apache Kafka - A distributed event streaming platform"
+ },
  "apex-compute/ANR": {
   "ko": "Apex Compute의 Apex Neural Rendering(ANR)",
   "src": "Apex Neural Rendering (ANR) by Apex Compute"
@@ -1606,6 +1630,10 @@
  "bharinosha/portfolio-analysis": {
   "ko": "미국 주식 포트폴리오 분석: CAGR, 샤프, 소르티노, 최대 낙폭, 칼마 등 성과 지표, 효율적 프런티어, 최대 샤프 및 최소 변동성 포트폴리오, 몬테카를로, 리스크 패리티와 리밸런싱. CLI와 Python 기반, Yahoo Finance 실시간 가격 사용, API 키 불필요.",
   "src": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key."
+ },
+ "bharinosha/t3code": {
+  "ko": "t3code: 휴대폰이나 모든 컴퓨터에서 Claude Code / Codex를 제어합니다. 클라우드 터미널과 스캔 기반 페어링을 지원하며, 실행 중인 세션을 30초 만에 이어받을 수 있습니다.",
+  "src": "t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds."
  },
  "bigedpauprof1983/commonvault": {
   "ko": "Commonvault 배너 (HTML 마크업)",
@@ -1859,6 +1887,10 @@
   "ko": "Schedule I 모드 메뉴(MelonLoader) — 아이템 스포너, 무제한 현금, 경찰 무효화 및 속도 배율 [직접 다운로드] — 미리 빌드된 Windows 10/11 x64 릴리스 다운로드. 키워드: schedule 1, schedule i, 치트, 모드 메뉴, 트레이너, 모드, 세이브 편집기, melonloader.",
   "src": "Schedule I Mod Menu (MelonLoader) — Item Spawner, Unlimited Cash, No Police & Speed Multiplier [Direct Download] — Download prebuilt Windows 10/11 x64 release. Keywords: schedule 1, schedule i, schedule 1 cheat, schedule 1 mod menu, schedule 1 trainer, schedule 1 mods, schedule 1 save editor, melonloader."
  },
+ "dmlc/xgboost": {
+  "ko": "확장 가능하고 이식성이 뛰어난 분산 그래디언트 부스팅(GBDT, GBRT, GBM) 라이브러리. Python, R, Java, Scala, C 등을 지원하며, 단일 머신, Hadoop, Spark, Dask, Flink, DataFlow에서 실행 가능합니다.",
+  "src": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow"
+ },
  "dmtrKovalenko/fframes": {
   "ko": "정말 빠른 프로그래매틱 비디오 렌더링 프레임워크",
   "src": "programmatic video rendering framework that is actually fast"
@@ -1931,6 +1963,10 @@
   "ko": "무료 오픈소스 분산형 RESTful 검색 엔진",
   "src": "Free and Open Source, Distributed, RESTful Search Engine"
  },
+ "electron/electron": {
+  "ko": "JavaScript, HTML, CSS로 크로스 플랫폼 데스크톱 앱을 만들기",
+  "src": "Build cross-platform desktop apps with JavaScript, HTML, and CSS"
+ },
  "elementalsouls/Claude-BugHunter": {
   "ko": "버그 헌팅과 외부 레드팀 작업을 위한 Claude Code 스킬 번들. 스킬 88개, 슬래시 명령 17개, 24개 핵심 취약점 유형에서 큐레이션한 공개 보고서 패턴 681개, 그리고 기업 신원 및 인프라 공격 매트릭스 포함.",
   "src": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
@@ -1987,6 +2023,10 @@
   "ko": "검열 없는 AI 후타 및 만화 캐릭터 생성기: 애니메이션이나 웹툰 스타일의 트랜스 및 후타 성인 캐릭터를 만들고, 채팅, 사진, 짧은 동영상을 제공합니다. 18세 이상 전용. 체험: https://dchai.in/g/github.com/tn",
   "src": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn"
  },
+ "eslint/eslint": {
+  "ko": "JavaScript 코드의 문제를 찾아 수정합니다.",
+  "src": "Find and fix problems in your JavaScript code."
+ },
  "etcd-io/etcd": {
   "ko": "분산 시스템의 가장 중요한 데이터를 위한 분산형 신뢰성 키-값 저장소",
   "src": "Distributed reliable key-value store for the most critical data of a distributed system"
@@ -1998,6 +2038,10 @@
  "eunomia-bpf/ebpfos": {
   "ko": "Linux를 eBPF로 컴파일해 동적으로 조합 가능한 운영체제로 만듭니다",
   "src": "Compile Linux into eBPF and make it a dynamically composable operating system"
+ },
+ "evanw/esbuild": {
+  "ko": "웹을 위한 매우 빠른 번들러",
+  "src": "An extremely fast bundler for the web"
  },
  "expo/skills": {
   "ko": "Expo 프로젝트와 Expo Application Services를 다루기 위한 AI 에이전트 스킬 모음입니다.",
@@ -2163,9 +2207,17 @@
   "ko": "Harbor는 CNCF 졸업 프로젝트인 오픈소스 컨테이너 레지스트리로, 정책, 역할 기반 접근 제어, 취약점 스캔, 서명 기능으로 컨테이너 이미지와 기타 OCI 아티팩트를 안전하게 관리합니다.",
   "src": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing."
  },
+ "gohugoio/hugo": {
+  "ko": "세계에서 가장 빠른 웹사이트 구축 프레임워크.",
+  "src": "The world’s fastest framework for building websites."
+ },
  "gokayfem/glsl-studies": {
   "ko": "WebGL2용 GLSL ES 3.00으로 작성된 454개의 절차적 그래픽 연구. 직조 천과 동물 털부터 빙하 지형, 대기 광학까지 다룹니다. 각 연구에는 셰이더 소스와 렌더링된 미리보기가 포함됩니다.",
   "src": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview."
+ },
+ "golang/go": {
+  "ko": "Go 프로그래밍 언어",
+  "src": "The Go programming language"
  },
  "google-deepmind/formal-papers": {
   "ko": "Lean 4로 작성된, 기계 검증된 수학 및 컴퓨터 과학 형식화 자료의 공개 컬렉션",
@@ -2294,6 +2346,10 @@
  "horizon-rust/horizon": {
   "ko": "Rust로 다시 작성한 Minecraft 26.3.",
   "src": "Minecraft 26.3 rewritten in Rust."
+ },
+ "houlong-xiong/Harmonic-Reasoning": {
+  "ko": "사고와 행동을 동시에 수행합니다. 반응형 VLA 정책을 위한 비동기 연속 시간 롤링 디노이징.",
+  "src": "Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies."
  },
  "huami1314/Facet": {
   "ko": "iOS 지갑 카드 페이스, 상태 표시줄 및 시스템 커스터마이징 유틸리티 (iOS 16.0–27.3 RC)",
@@ -2487,6 +2543,10 @@
   "ko": "손으로 그린 shadcn/ui: 종이에 그린 듯한 모습의 접근성 높은 React 컴포넌트 123개와 shadcn 레지스트리를 제공합니다.",
   "src": "shadcn/ui, drawn by hand: 123 accessible React components that look drawn on paper, with a shadcn registry."
  },
+ "keycloak/keycloak": {
+  "ko": "최신 애플리케이션과 서비스를 위한 오픈소스 ID 및 접근 관리",
+  "src": "Open Source Identity and Access Management For Modern Applications and Services"
+ },
  "khang99kl/orca": {
   "ko": "orca: 자신의 구독으로 봇 함대를 운영합니다. Claude Code, Codex, Grok, Agy를 지원하며, 에이전트 IDE의 병렬 세션과 터미널, 모바일 함대 보기를 제공합니다.",
   "src": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view."
@@ -2667,6 +2727,10 @@
   "ko": "Macro는 팀을 위한 통합 워크스페이스로, 이메일, 채팅, 문서, 작업, 에이전트, 통화, CRM을 @ 링크로 연결하고 공유 AI 메모리를 제공합니다.",
   "src": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory."
  },
+ "madriztra/Madify": {
+  "ko": "Rust로 작성된 Windows 10 및 11용 경량 웹 브라우저. 약 1MB 크기이며, 12가지 테마, 암호화된 DNS, 광고 차단, 자동으로 닫히는 비공개 탭을 제공합니다.",
+  "src": "Lightweight web browser for Windows 10 and 11, written in Rust. About 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs."
+ },
  "magnitudedev/magnitude": {
   "ko": "GPU, RAM, SSD에 모델을 분산해 일반 Mac과 PC에서도 실행할 수 있게 해주는 오픈소스 추론 엔진. Apple Silicon, NVIDIA, AMD, Intel은 물론 CPU만으로도 동작합니다.",
   "src": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
@@ -2795,9 +2859,17 @@
   "ko": "로드맵과 Colab 노트북으로 배우는 대규모 언어 모델(LLM) 입문 강좌.",
   "src": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks."
  },
+ "mlflow/mlflow": {
+  "ko": "에이전트, LLM, ML 모델을 위한 오픈소스 AI 엔지니어링 플랫폼. MLflow는 규모에 관계없이 팀이 프로덕션 품질의 AI 애플리케이션을 디버깅, 평가, 모니터링, 최적화할 수 있도록 지원하며, 비용을 관리하고 모델과 데이터에 대한 접근 권한도 관리할 수 있게 해줍니다.",
+  "src": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
+ },
  "mocasus/unprompted": {
   "ko": "AI 코딩 에이전트를 위한 아트 디렉션 웹 디자인 엔진 및 AI 슬롭 필터: WCAG 아키타입 6종, Tailwind v4 및 shadcn 내보내기 도구, 25개 규칙 CLI 게이트와 자동 수정기, 5개 도구를 갖춘 MCP 서버.",
   "src": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server."
+ },
+ "mongodb/mongo": {
+  "ko": "MongoDB 데이터베이스",
+  "src": "The MongoDB Database"
  },
  "morganlinton/BeautifulRust": {
   "ko": "관용적인 Rust 코드를 작성, 리뷰, 이식하도록 코딩 에이전트를 가르치는 에이전트 스킬과 검증된 clippy 설정. Claude Code, Codex, Copilot, Cursor, Gemini CLI와 함께 작동합니다.",
@@ -2814,6 +2886,10 @@
  "mpv-player/mpv": {
   "ko": "🎥 명령줄 미디어 플레이어",
   "src": "🎥 Command line media player"
+ },
+ "mrdoob/three.js": {
+  "ko": "JavaScript 3D 라이브러리.",
+  "src": "JavaScript 3D Library."
  },
  "mromidev/claude-animated-shorts": {
   "ko": "무료 Claude 스킬: three.js와 Remotion으로 만든 바이럴 애니메이션 스토리 숏폼(3D 세계 속 2D 캐릭터).",
@@ -3123,6 +3199,10 @@
   "ko": "MCP 서버 모음.",
   "src": "A collection of MCP servers."
  },
+ "pydantic/pydantic": {
+  "ko": "Python 타입 힌트를 활용한 데이터 검증",
+  "src": "Data validation using Python type hints"
+ },
  "qianyiai/KuroCat": {
   "ko": "KuroCat — 무료 오픈소스 3D/2D 데스크톱 타이핑 고양이 및 AI 코딩 동반자(Bongo Cat 대안 · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜오픈소스 3D 데스크톱 타이핑 검은 고양이 및 AI 동반자",
   "src": "KuroCat — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜开源3D桌面打字小黑猫与AI伴侣"
@@ -3360,8 +3440,8 @@
   "src": "Honkai Star Rail 2026 Trainer Tool: Complete Standalone Setup, Ready to Run"
  },
  "shellus/phonelink": {
-  "ko": "남는 안드로이드 기기로 브라우저에서 전화를 걸고 받으며 문자를 주고받고, BeeSIM을 전환합니다. 직접 호스팅하는 안드로이드 통화 및 SMS, WebRTC 기반. Self-hosted Android calls and SMS over WebRTC.",
-  "src": "用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC."
+  "ko": "여분의 안드로이드 기기를 주력 기기의 두 번째 폰으로 바꿔줍니다. 클라이언트에서 잠금 화면 전화 수신과 웹을 통한 양방향 통화, 문자 송수신, 원격 eSIM 전환을 지원합니다. WebRTC 기반의 자체 호스팅 안드로이드 통화, SMS 및 eSIM 전환.",
+  "src": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC."
  },
  "shengshu-ai/Vidu-S3": {
   "ko": "Vidu S3의 오픈소스 저장소: 실시간 상호작용, 편집, 코드 기반 게임 제작.",
@@ -3376,8 +3456,8 @@
   "src": "Kronos: A Foundation Model for the Language of Financial Markets"
  },
  "sickn33/agentic-awesome-skills": {
-  "ko": "Claude Code, Codex, Cursor, Gemini CLI용 재사용 가능한 AI 에이전트 스킬 3,899개 이상. AAS Core는 로컬 카탈로그 탐색, 에이전트 주도 선택, 계획 미리보기 기능을 추가합니다. CLI, MCP, 플러그인 제공.",
-  "src": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+  "ko": "Claude Code, Codex, Cursor, Gemini CLI에서 사용할 수 있는 3,925개 이상의 재사용 가능한 AI 에이전트 스킬. AAS Core는 로컬 카탈로그 탐색, 에이전트 주도 선택, 계획 미리보기를 추가합니다. CLI, MCP, 플러그인을 지원합니다.",
+  "src": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
  },
  "siliconjungle/shapeshift-labs-ink-studio": {
   "ko": "픽셀 아트 가우시안 스플랫을 위한 조각, 애니메이션 및 시뮬레이션 툴킷",
@@ -3438,6 +3518,10 @@
  "sous-labs/songe": {
   "ko": "유휴 컴퓨팅 자원을 활용해 로컬 모델을 학습시키는 학습 엔진입니다.",
   "src": "A training engine for your local model, using your idle compute"
+ },
+ "southforemancrack/Lossless-Scaling-Desktop": {
+  "ko": "화질 손실 없이 이미지와 동영상의 크기를 조절하는 다목적 애플리케이션입니다. 여러 형식과 알고리즘을 지원하며, 모든 해상도에서 선명함을 유지하고 여러 플랫폼에서 동작합니다.",
+  "src": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
  },
  "speridlabs/idol-sdk": {
   "ko": "Idol: 단일 이미지를 3D 가우시안으로 변환. 추론 SDK와 데모.",
@@ -3574,6 +3658,10 @@
  "thiagoaureliomartins-programador/chief-architect-premier": {
   "ko": "Chief Architect Premier 2026: 모든 기능이 활성화된 사전 구성 데스크톱 에디션",
   "src": "Chief Architect Premier 2026: Pre-Configured Desktop Edition with All Features Enabled"
+ },
+ "thom-heinrich/piratecontextprotocol": {
+  "ko": "링크 하나면 LLM을 내가 제어하는 무엇과도 연결할 수 있습니다. PCP(Pirate Context Protocol)의 핵심 아이디어입니다. 플러그인, SDK, 벤더 승인이 필요 없습니다. 거의 모든 AI 에이전트가 할 수 있는 일이 링크 열기이기 때문에 PCP는 GET 요청으로 데이터를 전송합니다(이것이 나쁘다는 건 알고 있습니다).",
+  "src": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do."
  },
  "threerocks/sweety-handdraw-video": {
   "ko": "주제나 글로 손그림 강의 영상을 만들어 줍니다. 부위별 선 그리기, 글자별 필기, VoiceStudio 더빙, 기본 제공 제작 의존성 5종을 지원합니다.",
@@ -3903,6 +3991,10 @@
  "yushu-ing/MacOverseas": {
   "ko": "Mac 잠금 해제 도우미 / MacOverseas(원명: Mac외区伴侣). 네이티브 macOS용 교차 지역 Apple 생태계 점검 및 잠금 해제 런치패드(Liquid Glass 지원, 简体中文 / 日本語 / English).",
   "src": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）"
+ },
+ "yyexee/dsh-go": {
+  "ko": "dsh-go: 주머니 속의 DeepSeek Harness. 휴대폰에서 DSH를 바로 실행하거나 컴퓨터의 DSH 세션을 원격으로 제어할 수 있습니다. DSH 플러그인 및 TUI 어댑터 포함.",
+  "src": "dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin + TUI adapter."
  },
  "zcbacxc/mcd-party-planner": {
   "ko": "맥도날드 MCP 모임·단체 식사 조직 도우미: Model Context Protocol 기반의 파티 예약 및 단체 식사 계획 CLI/Skill",
