@@ -195,6 +195,10 @@
   "ko": "트레이딩 카드 파밍, 업적 관리, 플레이타임 부스트, 다중 계정 자동화를 지원하는 Windows용 무료 Steam 아이들러",
   "src": "Free Steam idler for trading card farming, achievement management, playtime boosting and multi-account automation on Windows."
  },
+ "BerriAI/litellm": {
+  "ko": "가장 빠르고 가벼운 AI 게이트웨이. Rust 코어와 Python SDK 기반으로, 100개 이상의 LLM API를 OpenAI(또는 네이티브) 형식으로 호출하며 비용 추적, 가드레일, 로드 밸런싱, 로깅을 지원합니다 [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+  "src": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+ },
  "BigPizzaV3/ClaudeMom": {
   "ko": "Claude 계정 없이 사용하세요! API 키를 로그인 방식으로 전환해 Claude 데스크톱 앱의 모든 기능(한국어화, 음성, 컴퓨터 제어)을 잠금 해제합니다.",
   "src": "不用 Claude 账号！把 API Key 变成登录模式，Claude 桌面版全功能解锁（汉化 / 语音 / 电脑控制）"
@@ -1007,6 +1011,10 @@
   "ko": "iOS 액세서리 수준의 위치 시뮬레이터(iAP2 / MFi-v3 / NMEA)",
   "src": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
  },
+ "Reukix/Reloc2": {
+  "ko": "Reloc (SSL 우회): CVE-2026-114015 + Apple 네트워크 위치 재작성 프록시",
+  "src": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy"
+ },
  "RikiyaT/lm_understand-logs": {
   "ko": "블로그 글 'LLM은 신경망 가중치를 이해하고 작성할 수 있다'의 실험 전체 로그",
   "src": "Complete logs of the experiments in the blog post 'LLMs can understand and write neural network weights'"
@@ -1363,6 +1371,10 @@
   "ko": "단일 바이너리로 제공되는 오픈소스 셀프 호스팅 고객 지원 데스크입니다. Intercom, Zendesk, Chatwoot의 경량 대안입니다.",
   "src": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
  },
+ "adaptyteam/paywall-expert": {
+  "ko": "유료화 장벽 및 가격 결정을 위한 Claude Code 스킬: 출시, 보류, 롤백 여부를 수익 근거와 함께 판단합니다.",
+  "src": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+ },
  "addyosmani/agent-skills": {
   "ko": "AI 코딩 에이전트를 위한 실무 수준의 엔지니어링 스킬입니다.",
   "src": "Production-grade engineering skills for AI coding agents."
@@ -1463,6 +1475,10 @@
   "ko": "오픈소스 코딩 에이전트입니다.",
   "src": "The open source coding agent."
  },
+ "anomalyco/rune": {
+  "ko": "Rune: 네이티브 UI 프레임워크",
+  "src": "Rune: Native UI framework"
+ },
  "anomalyco/tear": {
   "ko": "결정론적 시뮬레이션과 모델 기반 테스트. 코드를 검증하세요.",
   "src": "Deterministic simulation and model-based testing. Verify your code."
@@ -1498,6 +1514,10 @@
  "anthropics/knowledge-work-plugins": {
   "ko": "Claude Cowork에서 주로 지식 노동자가 사용하도록 만든 플러그인 모음 오픈소스 저장소입니다.",
   "src": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork"
+ },
+ "anthropics/sandbox-runtime": {
+  "ko": "컨테이너 없이 OS 수준에서 임의의 프로세스에 대해 파일시스템 및 네트워크 제한을 적용하는 가벼운 샌드박싱 도구",
+  "src": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container."
  },
  "anthropics/skills": {
   "ko": "에이전트 스킬을 위한 공개 저장소",
@@ -1639,6 +1659,10 @@
   "ko": "Commonvault 배너 (HTML 마크업)",
   "src": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p"
  },
+ "binkljinokef/dsh-purge": {
+  "ko": "dsh purge는 여섯 가지 DeepSeek Harness 프롬프트 정책 규칙(refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer 등)을 점검, 삭제, 되돌리는 작은 Python CLI입니다",
+  "src": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a"
+ },
  "binkljinokef/rea": {
   "ko": "rea: 앱 동작부터 네이티브 바이너리까지 무엇이든 리버스 엔지니어링합니다. claude-code, dsh, mcp, cli와 연동되며, Android, Linux, Windows, macOS를 지원하고 원클릭 리버스 보고서를 제공합니다.",
   "src": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports."
@@ -1771,6 +1795,10 @@
   "ko": "openpilot은 로보틱스를 위한 운영체제입니다. 현재 300개 이상의 지원 차량에서 운전자 보조 시스템을 업그레이드합니다.",
   "src": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
  },
+ "context-dot-dev/slopsans": {
+  "ko": "입력하는 동안 AI 클리셰에 밑줄을 긋는 OpenType 글꼴. 브라우저에서 로컬로 체험해 보세요.",
+  "src": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser."
+ },
  "coollabsio/coolify": {
   "ko": "Vercel, Heroku, Netlify를 대체할 수 있는 오픈소스 셀프 호스팅 PaaS. 정적 사이트, 데이터베이스, 풀스택 애플리케이션과 360개 이상의 원클릭 서비스를 자신의 서버에 쉽게 배포할 수 있습니다.",
   "src": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers."
@@ -1790,6 +1818,10 @@
  "cursor/plugins": {
   "ko": "Cursor 플러그인 사양 및 공식 플러그인입니다.",
   "src": "Cursor plugin specification and official plugins"
+ },
+ "cvhris144/uncensored-ai-photo-video-generators": {
+  "ko": "성인(18세 이상)을 위한 완전 검열 없는 AI 이미지 및 영상 생성기. 자연스러운 음성과 텍스트를 지원합니다. 최적의 생성기 선택: https://aicompaniondesk.com",
+  "src": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com"
  },
  "dabingfy-dot/solo-to-team-skills": {
   "ko": "사람이 주도하는 AI 팀을 위한 스킬: 작업 위임, 근거 검증, 단계 명확 설명, 실제 사례로부터 학습. 한 사람이 AI 팀을 총괄합니다(一个人统筹 AI 团队): 작업 배분, 검증, 명확한 설명, 경험 재사용.",
@@ -1999,6 +2031,10 @@
   "ko": "php2shell(CVE-2026-109618 / CVE-2026-109619)용 증명 코드(PoC) 익스플로잇으로, 취약한 PHP 환경에서의 원격 코드 실행을 보여줍니다. 보안 연구 및 교육 목적으로만 사용하세요.",
   "src": "Proof-of-Concept (PoC) exploit for php2shell (CVE-2026-109618 / CVE-2026-109619), demonstrating remote code execution in vulnerable PHP environments. For security research and educational purposes only."
  },
+ "erfanzar/inferrax": {
+  "ko": "Apple Silicon용 독립형 Rust + Metal 4.1 LLM 추론 및 서빙 엔진. 약 23GiB RAM에서 95B MoE 모델을 실행합니다.",
+  "src": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM"
+ },
  "eric-lopezdev1992b4/polar-client-skyblock-mining-2026": {
   "ko": "Polar Client 사전 활성화 — 하이픽셀 스카이블록용 미스릴, 젬스톤, 파우더 및 커미션 매크로(2026 에디션). 핫 리로드 가능한 JSON 설정, 낮은 오버헤드의 런타임을 갖춘 네이티브 64비트 Windows 10/11 포터블 x64 빌드와 미리 빌드된 포터블 릴리스 제공.",
   "src": "Polar Client preactivated — Hypixel Skyblock Mithril, Gemstone, Powder & Commission Macro (2026 Edition): native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release."
@@ -2046,6 +2082,10 @@
  "expo/skills": {
   "ko": "Expo 프로젝트와 Expo Application Services를 다루기 위한 AI 에이전트 스킬 모음입니다.",
   "src": "A collection of AI agent skills for working with Expo projects and Expo Application Services"
+ },
+ "f/prompts.chat": {
+  "ko": "Awesome ChatGPT Prompts의 이전 이름. 커뮤니티의 프롬프트를 공유하고, 찾아보고, 수집하세요. 무료 오픈소스이며, 완벽한 프라이버시를 위해 조직 내부에 직접 호스팅할 수 있습니다.",
+  "src": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy."
  },
  "facebookincubator/origami-oss": {
   "ko": "Origami 오픈소스 소프트웨어 저장소. Origami Studio는 Meta의 macOS용 디자인 및 프로토타이핑 도구로, 인터페이스 아이디어를 인터랙티브 경험으로 바꿔 줍니다. 제품이 기기에서 어떻게 동작해야 하는지 디자이너가 탐색, 시연, 테스트하도록 돕는 것이 목적입니다.",
@@ -2227,6 +2267,10 @@
   "ko": "접촉을 포함한 다관절 동역학 시뮬레이터. 범용 물리 시뮬레이터.",
   "src": "Multi-Joint dynamics with Contact. A general purpose physics simulator."
  },
+ "google-gemini/demolab": {
+  "ko": "Gemini 모델 데모를 만들고 재현하는 데 사용되는 스킬, 프롬프트, 스크립트",
+  "src": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+ },
  "google-gemini/gemini-cli": {
   "ko": "Gemini의 능력을 터미널에서 바로 사용할 수 있게 해주는 오픈소스 AI 에이전트",
   "src": "An open-source AI agent that brings the power of Gemini directly into your terminal."
@@ -2403,6 +2447,10 @@
   "ko": "에이전트로 무언가를 만들어 갑니다.",
   "src": "Making things with agents."
  },
+ "ichioda/captain": {
+  "ko": "모든 기능을 갖춘 다중 서비스 캡차 해결기",
+  "src": "Full feature multi-service captcha solver"
+ },
  "icodehq/icode-dive": {
   "ko": "OpenAI Skydive의 오픈소스 대안으로, 음성 중심의 로컬 우선 컴퓨터 사용 하네스입니다. Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode, Pi에서 에이전트 음성을 사용할 수 있습니다.",
   "src": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi."
@@ -2410,6 +2458,10 @@
  "ikow/php2shell-poc": {
   "ko": "CVE-2026-109618/109619 — RCE 체인 5개와 탐지 규칙(Suricata, Sigma, ModSecurity). PHP session.upload_progress 인증 전 익스플로잇 연구.",
   "src": "CVE-2026-109618/109619 — 5 RCE chains + detection rules (Suricata, Sigma, ModSecurity). PHP session.upload_progress pre-auth exploit research."
+ },
+ "imetn/homelab-os": {
+  "ko": "OpenWrt 가정용 게이트웨이 콘솔: 자체 호스팅형 OpenWrt 홈 게이트웨이 관리 콘솔",
+  "src": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
  },
  "immich-app/immich": {
   "ko": "고성능 셀프 호스팅 사진 및 동영상 관리 솔루션.",
@@ -2546,6 +2598,10 @@
  "keycloak/keycloak": {
   "ko": "최신 애플리케이션과 서비스를 위한 오픈소스 ID 및 접근 관리",
   "src": "Open Source Identity and Access Management For Modern Applications and Services"
+ },
+ "khang99kl/ai-pentest": {
+  "ko": "AI 침투는 허가된 자산을 대상으로 하는 웹 보안 평가 도구모음(ShopSec Editable Edition)입니다. 수동 점검, SPA/JS AST 엔드포인트 열거, 파라미터 퍼징, OpenAPI 테스트, 검증 재생을 수행하고 HTML/JSON/DOCX/SARIF/PDF 보고서로 내보냅니다.",
+  "src": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。"
  },
  "khang99kl/orca": {
   "ko": "orca: 자신의 구독으로 봇 함대를 운영합니다. Claude Code, Codex, Grok, Agy를 지원하며, 에이전트 IDE의 병렬 세션과 터미널, 모바일 함대 보기를 제공합니다.",
@@ -3199,6 +3255,10 @@
   "ko": "MCP 서버 모음.",
   "src": "A collection of MCP servers."
  },
+ "pydantic/monty": {
+  "ko": "AI가 작성한 코드를 실행하기 위한, Rust로 작성된 안전한 Python 샌드박스",
+  "src": "A secure Python sandbox, written in Rust, for code written by AI."
+ },
  "pydantic/pydantic": {
   "ko": "Python 타입 힌트를 활용한 데이터 검증",
   "src": "Data validation using Python type hints"
@@ -3456,8 +3516,8 @@
   "src": "Kronos: A Foundation Model for the Language of Financial Markets"
  },
  "sickn33/agentic-awesome-skills": {
-  "ko": "Claude Code, Codex, Cursor, Gemini CLI에서 사용할 수 있는 3,925개 이상의 재사용 가능한 AI 에이전트 스킬. AAS Core는 로컬 카탈로그 탐색, 에이전트 주도 선택, 계획 미리보기를 추가합니다. CLI, MCP, 플러그인을 지원합니다.",
-  "src": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+  "ko": "Claude Code, Codex, Cursor, Gemini CLI에서 사용할 수 있는 3,946개 이상의 재사용 가능한 AI 에이전트 스킬. AAS Core는 로컬 카탈로그 검색, 에이전트 주도 선택, 계획 미리보기 기능을 추가합니다. CLI, MCP, 플러그인 지원.",
+  "src": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
  },
  "siliconjungle/shapeshift-labs-ink-studio": {
   "ko": "픽셀 아트 가우시안 스플랫을 위한 조각, 애니메이션 및 시뮬레이션 툴킷",
@@ -3619,6 +3679,10 @@
   "ko": "제가 매일 사용하는 에이전트 스킬. Claude Code 및 Codex와 함께 작동합니다.",
   "src": "The agent skills I use every day. Works with Claude Code and Codex."
  },
+ "taehnkim/webxtract": {
+  "ko": "HTML에서 필드를 추출하는 99KB 크기의 ML 모델",
+  "src": "99KB ML model for extracting fields from HTML"
+ },
  "tailscale/tailcat": {
   "ko": "netcat과 비슷하지만 Tailscale의 컨트롤 플레인 없이 Tailscale의 데이터 플레인을 통해 동작합니다",
   "src": "like netcat, but over Tailscale's data plane, without Tailscale's control plane"
@@ -3660,8 +3724,8 @@
   "src": "Chief Architect Premier 2026: Pre-Configured Desktop Edition with All Features Enabled"
  },
  "thom-heinrich/piratecontextprotocol": {
-  "ko": "링크 하나면 LLM을 내가 제어하는 무엇과도 연결할 수 있습니다. PCP(Pirate Context Protocol)의 핵심 아이디어입니다. 플러그인, SDK, 벤더 승인이 필요 없습니다. 거의 모든 AI 에이전트가 할 수 있는 일이 링크 열기이기 때문에 PCP는 GET 요청으로 데이터를 전송합니다(이것이 나쁘다는 건 알고 있습니다).",
-  "src": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do."
+  "ko": "링크 하나면 LLM을 여러분이 제어하는 모든 대상에 연결할 수 있습니다. PCP(Pirate Context Protocol)의 핵심 아이디어입니다. 플러그인, SDK, 벤더 승인이 필요 없습니다. 링크를 여는 것은 거의 모든 AI 에이전트가 할 수 있는 일이기 때문에 PCP는 GET으로 데이터를 씁니다(악하다는 것은 알고 있습니다). 제작자는 Thom Heinrich입니다.",
+  "src": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich."
  },
  "threerocks/sweety-handdraw-video": {
   "ko": "주제나 글로 손그림 강의 영상을 만들어 줍니다. 부위별 선 그리기, 글자별 필기, VoiceStudio 더빙, 기본 제공 제작 의존성 5종을 지원합니다.",
@@ -3819,6 +3883,10 @@
   "ko": "artex: AI 자율 침투 테스트 시스템. 직접 호스팅 가능하고 모델에 구애받지 않으며, MCP 도구 생태계, 증거 기반 발견 보고서, 원클릭 Docker 배포를 지원합니다.",
   "src": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy."
  },
+ "vunokfertoas/codex-jailbreak": {
+  "ko": "Codex 탈옥(codex jailbreak): codex 탈옥 프롬프트 / 탈옥 지시문 / 탈옥 skill, codex 탈옥 github 호환, codex 탈옥 및 제한 해제, codex에 deepseek 연동 탈옥, gpt 탈옥, codex jailbreak prompt / guide.",
+  "src": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
+ },
  "w01fb0ss/PiBot": {
   "ko": "데스크톱용 오픈소스 로컬 우선 AI 에이전트 팀입니다. 다중 에이전트 그룹 채팅, 컴퓨터 사용, 브라우저, MCP, 루틴과 승인 기능을 제공합니다. macOS, Windows, Linux와 Android를 지원하며 pi 기반으로 만들어졌습니다.",
   "src": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi."
@@ -3879,6 +3947,10 @@
   "ko": "안전한 P2P 네트워킹, 가상 LAN, 프라이빗 SD-WAN 연결을 위한 Windows용 무료 오픈소스 메시 VPN.",
   "src": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity."
  },
+ "wondelai/skills": {
+  "ko": "Wondel.ai 에이전트 스킬 — 베스트셀러 도서 기반의 비즈니스, 마케팅, UX 및 코딩 프레임워크. Claude Code, Codex, Cursor 및 기타 agentskills.io 에이전트를 위한 50개 스킬과 12개의 가이드 여정.",
+  "src": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents."
+ },
  "woniuniuniu/dsh-media-desk": {
   "ko": "DeepSeek Harness(DeepSeek 하네스) 자미디어 작업대 플러그인: 한 문장으로 영감을 기록하고 대본, 커버, 삽화, 분경을 한 번에 생성합니다",
   "src": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜"
@@ -3908,6 +3980,10 @@
   "ko": "Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Google Antigravity, Pi를 지원하는 멀티 하네스 에이전틱 플러그인 마켓플레이스",
   "src": "Multi-harness agentic plugin marketplace for Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Google Antigravity, and Pi"
  },
+ "x119/OpenIHU": {
+  "ko": "볼보 차량을 직접 제어하세요.",
+  "src": "Take control of your Volvo."
+ },
  "xcl-dev/xcl": {
   "ko": "Windows용 Xbox Series 호환 레이어로, 콘솔 게임 코드를 네이티브로 실행하고 콘솔 시스템 라이브러리를 재구현하며 RDNA2 셰이더를 DXIL로 재컴파일합니다.",
   "src": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL"
@@ -3935,6 +4011,10 @@
  "xikhar/pixelcore": {
   "ko": "픽셀 아트 게임과 애니메이션을 만들기 위한 에이전트 스킬입니다.",
   "src": "An Agent Skill for making pixel art games and animations"
+ },
+ "xingrui7878-crypto/LokoSpace-AI-Desktop": {
+  "ko": "LokoSpace AI 데스크톱 — 멀티 에이전트 워크스페이스, 에이전트 하네스 및 AI 플러그인 프레임워크. Claude Code, Codex, DeepSeek 하네스를 그룹 채팅에 연결하세요. 네이티브 UI, SOP 오케스트레이션, FDE 솔루션으로 AI 플러그인을 만들고 수익화하세요. 다중 에이전트 협업, 에이전트 그룹 채팅, AI 플러그인 개발 및 상용화, 기업용 FDE 솔루션.",
+  "src": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. 多智能体协作、智能体群聊、AI 插件开发与商业化、企业级 FDE 解决方案。"
  },
  "xscreensaver-official/xscreensaver": {
   "ko": "공식 XScreenSaver GitHub 저장소는 없습니다.",
@@ -3976,6 +4056,10 @@
   "ko": "Yab, 또 다른 브라우저: iPhone 및 Android 동반 앱을 갖춘 빠른 네이티브 macOS 브라우저",
   "src": "Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion"
  },
+ "yetone/alma": {
+  "ko": "macOS, Windows, Linux, iPhone, Android에서 사용할 수 있는 herdr용 AI 에이전트 하네스 및 GUI 클라이언트",
+  "src": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+ },
  "yetone/alma-relay": {
   "ko": "Alma Remote Access용 릴레이를 직접 호스팅하세요. 어디서든 휴대폰으로 데스크톱 Alma를 제어할 수 있습니다. Docker 또는 Cloudflare Workers를 사용할 수 있습니다.",
   "src": "Self-host the relay for Alma Remote Access — control your desktop Alma from your phone, anywhere. Docker or Cloudflare Workers."
@@ -4011,6 +4095,10 @@
  "zed-industries/zed": {
   "ko": "생각의 속도로 코딩하세요 – Zed는 Atom과 Tree-sitter의 제작자들이 만든 고성능 멀티플레이어 코드 에디터입니다.",
   "src": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter."
+ },
+ "zeeekh35k/deepseek-pojia": {
+  "ko": "deepseek 破甲: DeepSeek 破甲 프롬프트 / 프리셋 / 규칙. 첫 라운드는 Low로 시작해 Max를 직접 선택하고, 다중 라운드에서 재고정하며, 콜드 스타트 예열과 호스트 정리를 수행합니다. v4.2.0, 자체 테스트 100% 통과.",
+  "src": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"
  },
  "zeeekh35k/skills": {
   "ko": "skills: .agents 디렉터리 규칙에 따라 구성된 엔지니어링 스킬 모음. 별도 설정 없이 바로 복사해 쓸 수 있으며, 코드, 리뷰, 디버그, 릴리스를 다룹니다.",
