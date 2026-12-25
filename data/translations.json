@@ -3,6 +3,10 @@
   "ko": "GTA VI PC 이식판",
   "src": "A GTA VI PC Port"
  },
+ "0x0funky/agent-sprite-forge": {
+  "ko": "요청을 2D 게임 아트로 바꿔주는 에이전트 스킬입니다. 캐릭터, 동작, 맵은 물론 이제 브라우저에서 플레이할 수 있는 완성된 게임까지 만들 수 있습니다.",
+  "src": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+ },
  "0x4m4/hexstrike-ai": {
   "ko": "HexStrike AI MCP Agents는 AI 에이전트(Claude, GPT, Copilot 등)가 150개 이상의 사이버보안 도구를 자율적으로 실행하도록 해주는 고급 MCP 서버로, 자동 침투 테스트, 취약점 탐색, 버그 바운티 자동화, 보안 연구에 쓰입니다. LLM과 실제 공격 보안 기능을 매끄럽게 연결합니다.",
   "src": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
@@ -275,6 +279,10 @@
   "ko": "ConardLi가 공개한 오픈소스 스킬 모음으로, 웹 디자인, 지식 검색, 이미지 생성 등을 포함합니다.",
   "src": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more."
  },
+ "ConnorAILaurent/PawMuse": {
+  "ko": "🐾 PawMuse(爪语) — 3D/2D 실시간 키보드·마우스 연동 AI 반려 펫(야마하 C5 네 손 연주, AI 아침·저녁 리포트, 4인 클라우드 공유, 실제 반려동물 사진을 0.1초 만에 3D로 변환). macOS, Windows, 웹용 라이브 3D 데스크톱 AI 펫입니다.",
+  "src": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web"
+ },
  "CoolkHz/gptibo": {
   "ko": "자체 호스팅 가능한 GPTibo 스토어프론트, 관리자 페이지, Go 백엔드. 민감 정보를 제거한 MIT 라이선스 소스",
   "src": "Self-hosted GPTibo storefront, admin and Go backend — sanitized MIT source"
@@ -447,6 +455,10 @@
   "ko": "그랜드 테프트 오토 VI는 가상의 주 레오니다를 배경으로, 상징적인 바이스 시티와 다양한 환경, 세밀한 거리, 광범위한 범죄 세계를 담고 있습니다.",
   "src": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld."
  },
+ "Gamer92000/echo-dot-assist": {
+  "ko": "아마존 에코(Echo Dot 3, Echo Dot 2, Echo 2)를 로컬 홈 어시스턴트 음성 위성으로 바꿔줍니다. 아마존의 마이크 처리와 웨이크 워드 엔진은 그대로 유지하고, Alexa는 ESPHome 또는 Wyoming을 사용하는 작은 C 데몬으로 대체합니다. Music Assistant를 통한 다중 룸 음악, 블루투스 스피커 및 프록시를 지원하며 클라우드는 사용하지 않습니다.",
+  "src": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud."
+ },
  "Gathin23/cleanyourtv": {
   "ko": "Wi-Fi로 모든 Android 또는 Google TV의 불필요한 기능을 정리하고, Apple TV 스타일의 홈 화면을 만들어 줍니다.",
   "src": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home."
@@ -612,8 +624,8 @@
   "src": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
  },
  "Jakubantalik/transitions.dev": {
-  "ko": "UI 모션 에이전트. 43개 이상의 정교한 전환 효과 라이브러리이며, 여러분의 워크플로에 맞는 스킬을 제공합니다.",
-  "src": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow."
+  "ko": "UI 모션 에이전트. 66개 이상의 정교한 트랜지션 라이브러리와 워크플로에 맞는 스킬을 제공합니다.",
+  "src": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow."
  },
  "JamesDimachkie/make-the-film": {
   "ko": "열린 브리프로부터 화면과 소리가 동기화된 짧은 영화와 모션 작품을 만드는 코딩 에이전트용 에이전트 스킬",
@@ -1123,6 +1135,10 @@
   "ko": "탈옥된 PS5 또는 PS5 Pro에서 PS5 게임용 프레임 생성을 지원합니다. 30→60, 40→120fps를 지원하며 게임 내 메뉴를 제공합니다.",
   "src": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu"
  },
+ "Symbolia-Assurance/hybrid-cls-v2": {
+  "ko": "코딩과 언어 처리를 위한 효율적인 KV 캐시 및 고속 가중치 프리필입니다.",
+  "src": "Efficient KV-Cache & Fast-Weight Prefill for coding and language"
+ },
  "TG-Twilight/c001apk": {
   "ko": "가볍고 비공식적인 쿠안(酷安) 클라이언트",
   "src": "一个轻量的非官方酷安客户端"
@@ -1567,6 +1583,10 @@
   "ko": "AI 와이푸 생성기: 대화하고 당신을 기억하며 사진을 보내는 애니메이션 여자친구(또는 남자친구)를 만듭니다. 스트리밍 사이트나 API가 아니며 코딩이 필요 없습니다. 18세 이상. 무료로 시작: https://dchai.in/g/github.com/ss",
   "src": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss"
  },
+ "armanlife/arman-vpn-client": {
+  "ko": "안드로이드, 윈도우, macOS, 리눅스용 비공식 파이어폭스 VPN 클라이언트입니다. Mozilla 계정으로 사용할 수 있습니다.",
+  "src": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account."
+ },
  "aronhy/pibrowse": {
   "ko": "오픈소스 브라우저 프로필 워크스페이스",
   "src": "Open-source browser profile workspaces"
@@ -1744,8 +1764,12 @@
   "src": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler."
  },
  "ccch1mneyyy/dsh-Go": {
-  "ko": "dsh-go — 주머니 속 DeepSeek Harness: 휴대폰에서 로컬로 실행되며, 내 컴퓨터를 원격으로 제어할 수도 있습니다.",
-  "src": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+  "ko": "dsh-go — 주머니 속 DeepSeek Harness. Claude Code, Codex, Antigravity 등 에이전트를 휴대폰에서 로컬로 실행하고, 내 컴퓨터도 원격으로 제어할 수 있습니다.",
+  "src": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+ },
+ "ccch1mneyyy/dsh-TUI": {
+  "ko": "DSH 공식 추천 1순위 TUI 플러그인. 고성능에 자원 사용량이 낮고, 귀여운 픽셀 고래와 부드러운 마우스 인터랙션을 제공합니다. npm으로 명령어 한 번이면 설치됩니다.",
+  "src": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装"
  },
  "chadyi/StudyOnTV": {
   "ko": "StudyOnTV(Tiledaoti TV) — 아이들이 질문에 답해 화면 시청 시간을 여는 오픈소스 Android TV 앱입니다. 서버나 계정 없이 TV에서 완전히 실행됩니다. 부모는 QR 코드를 스캔해 LAN을 통해 질문을 관리합니다. 먼저 배우고, 나중에 보세요.",
@@ -1778,6 +1802,10 @@
  "cicinauramaya/NemesIIS-Mitigation": {
   "ko": "Microsoft IIS 및 ASP.NET 서버를 NemesIIS(CVE-2026-142748) RCE 취약점으로부터 보호하기 위한 자동 완화, 보안 강화 및 복구 도구.",
   "src": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability."
+ },
+ "cihataykas/talktofit-3d-exercises": {
+  "ko": "남성과 여성 신체에서 하는 3D 운동 동작 680개. 웹, 아이폰, 안드로이드에서 재생할 수 있습니다.",
+  "src": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android."
  },
  "cjpais/Handy": {
   "ko": "완전히 오프라인으로 작동하는 무료 오픈소스 확장 가능 음성-텍스트 변환 애플리케이션",
@@ -1987,6 +2015,10 @@
   "ko": "Solana Bot Cli, Windows용 Solana Bot Cli, Solana Bot Cli, Solana",
   "src": "Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana"
  },
+ "ehmo/imsg": {
+  "ko": "순수 Rust로 만든 iMessage 프로토콜 클라이언트, CLI, 단계별 프로토콜 쿡북입니다(ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency 포함).",
+  "src": "Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency)"
+ },
  "eikkapine/jaxe": {
   "ko": "jaxe: 안정적인 프레임 페이싱에 맞춰 조정된 Xbox Series 호환 레이어. GPL-3.0.",
   "src": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0."
@@ -2187,6 +2219,10 @@
   "ko": "stock Android용 Skydive 포그라운드 프로토타입",
   "src": "Skydive foreground prototype for stock Android"
  },
+ "fursonek/smooth": {
+  "ko": "Rust로 작성된 윈도우 11용 바, 홈 패널, 시작 메뉴 및 창 전환기입니다.",
+  "src": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+ },
  "future-agi/omega": {
   "ko": "장기 실행되며 스스로 개선되는 자율 AI 에이전트와 에이전트 팀을 위한 차세대 오픈소스 프레임워크(Apache-2.0)",
   "src": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
@@ -2306,6 +2342,10 @@
  "grafana/loki": {
   "ko": "Prometheus와 비슷하지만 로그용입니다.",
   "src": "Like Prometheus, but for logs."
+ },
+ "graphviceroymodify/Lossless-Scaling-Desktop": {
+  "ko": "Lossless Scaling은 이미지와 비디오를 화질 손실 없이 크기 조정할 수 있는 다용도 애플리케이션입니다. 여러 포맷과 알고리즘을 지원하며, 플랫폼 전반에서 어떤 해상도에서도 선명함을 유지합니다.",
+  "src": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
  },
  "groschen81-web/secure-desktop-installer": {
   "ko": "강화된 보안 기능을 갖춘 전문가용 데스크톱 설치 프로그램",
@@ -2634,6 +2674,10 @@
  "krisgfx9/Wireless-Device-Battery-Monitor": {
   "ko": "무선 마우스, 헤드셋, 키보드, 컨트롤러의 배터리 잔량을 Windows 10/11 작업 표시줄에 표시합니다. 가벼운 트레이 앱이며 제조사 소프트웨어가 필요 없습니다. Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox 및 블루투스 장치를 지원합니다.",
   "src": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices."
+ },
+ "ktiays/UiUi": {
+  "ko": "UIKit 스타일의 크로스 플랫폼 C++20 UI 프레임워크. 뷰, 컨트롤, 내비게이션, 제스처, 스프링 애니메이션, 글라스 머티리얼을 제공하며 iOS, macOS, 안드로이드, 웹을 지원합니다.",
+  "src": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web"
  },
  "kunkundi/crossdesk": {
   "ko": "웹 클라이언트 접근을 지원하는 경량 크로스 플랫폼 원격 데스크톱 소프트웨어",
@@ -3227,6 +3271,10 @@
   "ko": "어떤 컴퓨터나 휴대폰에서든 Claude Code, Codex 등을 제어하는 최고의 방법",
   "src": "The best way to control Claude Code, Codex and more from any computer or phone"
  },
+ "pingdotgg/t3os": {
+  "ko": "에이전트를 위한 OS. 꽤 엉성하고 초기 알파 단계이니 주의하세요.",
+  "src": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."
+ },
  "pollen-robotics/microduck": {
   "ko": "작은 이족보행 오리 로봇 🦆",
   "src": "A Tiny biped duck robot 🦆"
@@ -3816,8 +3864,8 @@
   "src": "Open, Multi-modal Catalog for Data & AI"
  },
  "unslothai/unsloth": {
-  "ko": "LLM과 디퓨전 모델을 빠르게 실행하고 학습할 수 있는 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다.",
-  "src": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+  "ko": "LLM과 디퓨전 모델을 로컬에서 실행하고 학습시킬 수 있습니다. GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX 등을 지원합니다.",
+  "src": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
  },
  "uplandmiller/claude-code-cli-studio-x64": {
   "ko": "Claude Code CLI, Windows x64용 Claude Code CLI 무료 다운로드, Claude Code CLI 휴대용 설치 스튜디오 에디션, Claude Code Cli",
@@ -3948,8 +3996,8 @@
   "src": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity."
  },
  "wondelai/skills": {
-  "ko": "Wondel.ai 에이전트 스킬 — 베스트셀러 도서 기반의 비즈니스, 마케팅, UX 및 코딩 프레임워크. Claude Code, Codex, Cursor 및 기타 agentskills.io 에이전트를 위한 50개 스킬과 12개의 가이드 여정.",
-  "src": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents."
+  "ko": "유명 도서의 방법론으로 비즈니스, 디자인, 코드 문제를 해결합니다. Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot 등 AI 에이전트용 에이전트 스킬 67개를 제공하며, 그중 14개는 단계별 가이드 프로젝트입니다.",
+  "src": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents."
  },
  "woniuniuniu/dsh-media-desk": {
   "ko": "DeepSeek Harness(DeepSeek 하네스) 자미디어 작업대 플러그인: 한 문장으로 영감을 기록하고 대본, 커버, 삽화, 분경을 한 번에 생성합니다",
@@ -4139,6 +4187,10 @@
  "zhuyansen/new-term-radar": {
   "ko": "새로운 AI 용어를 매일 탐지하는 레이더. 키워드 도구가 목록에 올리기 전에 X, Hugging Face, GitHub, 사이트맵에서 새 모델, 제품, 저장소 이름을 찾아냅니다.",
   "src": "Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them."
+ },
+ "zidhuship/silvex": {
+  "ko": "Apple Silicon용 게임 런처. 1080p 프리셋, 60Hz 프레임 생성, 안정적인 사운드를 제공합니다.",
+  "src": "A game launcher for Apple Silicon with 1080p presets, 60 Hz frame generation and steady sound"
  },
  "zita-ch/supermimic_vibed": {
   "ko": "1시간 만에 바이브 코딩으로 만든 supermimic, 1.5 GPU시간 학습으로 LAFAN 통과",

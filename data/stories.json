@@ -804,6 +804,39 @@
    ],
    "subheadline": "고객 지원부터 컴퓨터 제어, 매니지드 에이전트까지 배포 가능한 예제 프로젝트를 한곳에"
   },
+  "ccch1mneyyy/dsh-Go": {
+   "date": "2026-12-26",
+   "headline": "DSH Go, 코딩 에이전트를 주머니 속에 담다",
+   "highlights": [
+    "DSH, Claude Code, Codex, Gemini CLI 등 다수 에이전트를 한 UI에서 사용",
+    "Android·iOS·HarmonyOS·Windows·macOS·Linux 지원, 로컬 실행과 SSH 원격 모두 가능",
+    "Agent Hive로 여러 기기의 에이전트를 대등하게 협업시키는 방",
+    "Plugin Market, MCP 관리, 영어·중국어·일본어·러시아어·한국어·스페인어 등 6개 언어 UI",
+    "비공식 무료 오픈소스, 코어 AGPL-3.0·sdk와 examples MIT"
+   ],
+   "image": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/HEAD/docs/assets/qr-qq-en-light.webp",
+   "image_caption": "휴대폰과 PC에서 여러 코딩 에이전트를 함께 다루는 DSH Go의 앱 화면",
+   "lead": "ccch1mneyyy/dsh-Go는 DeepSeek Harness와 여러 코딩 에이전트를 Android·iOS·HarmonyOS·Windows·macOS·Linux에서 하나의 UI로 쓰게 해 주는 Dart 기반 오픈소스 커뮤니티 클라이언트다. 휴대폰에서 로컬로 실행할 수도 있고 SSH 등으로 원격 컴퓨터를 조종할 수도 있다.",
+   "sections": [
+    {
+     "heading": "무엇인가: 하나의 앱, 여러 에이전트",
+     "text": "DSH Go는 DSH(DeepSeek Harness)를 휴대폰에서 네이티브로 대화하며 쓰도록 만든 앱이다. 같은 화면에서 Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, 그리고 사용자 정의 ACP 에이전트로 전환할 수 있다. Model Channels에 API 키를 한 번 입력하면 호환되는 에이전트끼리 공유되며, DSH가 설치되지 않은 머신에도 SSH로 연결할 수 있다. README는 이 프로젝트가 공식 제품이 아니며 DeepSeek과 제휴 관계도 아니라고 분명히 밝힌다."
+    },
+    {
+     "heading": "작동 방식: 로컬과 원격을 오가는 구조",
+     "text": "Android에서는 Ubuntu 환경, iOS에서는 NodeMobile과 선택형 Alpine Linux, HarmonyOS에서는 Node와 선택형 Linux 위에 DSH 0.3.0-rc.2를 내장해 실행한다. Windows·macOS·Linux 데스크톱판은 Node 22와 암호화된 LAN 게이트웨이를 포함하며, Windows에서는 휴대폰으로 QR 코드를 스캔해 LAN 페어링을 할 수 있다. 첫 실행 때 '이 휴대폰', '원격 호스트', 'Tavern 전용' 중에서 고를 수 있고, 원격 전용이나 Tavern 전용 구성에서는 로컬 런타임을 건너뛴다. 모델 요청은 사용자가 설정한 제공자로 직접 전달되며 요금도 해당 제공자 정책을 따른다."
+    },
+    {
+     "heading": "차별점: Agent Hive와 캐릭터 요소",
+     "text": "Agent Hive는 휴대폰, Windows PC, Mac, Linux 서버에 흩어진 에이전트를 하나의 벌집 지도에 모으는 기능이다. 고정된 우두머리 없이 모든 에이전트가 대등하게 대화하며, 공유 작업 보드에서 일을 나누는 Split 방식이나 각자 독립적으로 생각하는 Think 방식으로 방을 열 수 있다. 좌석별 권한과 사용자 대기 명령용 단일 큐도 제공한다. 여기에 기억이 휴대폰에 남는 Live2D 컴패니언 룸, 친구와 엽서를 주고받는 Porch, 3D Whale Island, Deepy와 Whale girl 펫, 여섯 가지 강조색과 앱 아이콘 같은 꾸미기 요소까지 더했다. 쓰지 않는 모듈은 간단 모드에서 숨길 수 있다."
+    },
+    {
+     "heading": "활용과 주의점",
+     "text": "채팅 중 메시지를 끼워 넣거나 대기열에 쌓을 수 있고, 네이티브 UI와 공식 웹 UI를 같은 세션에서 오갈 수 있다. 플러그인 마켓, Feishu·WeCom·DingTalk·Notion·Linear 커넥터, 그리고 Codex·Claude Code에서 가져올 수 있는 MCP 서버 관리도 지원한다. 선택형 기기 제어는 Android 접근성/Shizuku, iOS CoreDevice/XCTest, HarmonyOS 시스템 동작을 쓰며 비밀번호·결제 같은 민감한 단계는 기본 차단된다. 다만 AI 출력과 도구 호출은 오류가 나거나 신뢰할 수 없는 페이지에 속을 수 있어, 민감한 기기에서는 기본 안전장치를 유지하고 중요한 파일은 백업하라고 README는 권한다. 코어는 AGPL-3.0, sdk/와 examples/는 MIT 라이선스이며 외부 풀 리퀘스트는 현재 닫혀 있고 이슈로 제보를 받는다."
+    }
+   ],
+   "subheadline": "DeepSeek Harness부터 Claude Code·Codex까지 한 앱에서, 휴대폰과 PC를 넘나드는 커뮤니티 클라이언트"
+  },
   "cloudflare/security-audit-skill": {
    "date": "2026-11-07",
    "headline": "코딩 에이전트를 보안 감사관으로 바꾸는 스킬",
@@ -1870,6 +1903,11 @@
   }
  },
  "blurbs": {
+  "0x0funky/agent-sprite-forge": {
+   "date": "2026-12-26",
+   "long": false,
+   "text": "Agent Sprite Forge는 Claude Code, Codex, Grok, Antigravity 같은 에이전트에서 쓸 수 있는 스킬 모음으로, 텍스트 요청을 2D 게임 아트로 바꿔 줍니다. 승인한 캐릭터 정지 이미지 하나를 바탕으로 각 동작의 이미지-투-비디오 클립을 만들고, 키 처리, 루프, 재생 속도 조정 등을 거쳐 Godot, Aseprite, 웹 게임용으로 내보낼 수 있습니다. v1.0에서는 한 장의 그림으로 만든 캐릭터를 넘어 브라우저에서 플레이할 수 있는 게임까지 다루며, HD-2D 보스전, 사이드 스크롤러, 걸어 다닐 수 있는 맵 세 가지 형태를 소개합니다."
+  },
   "1jehuang/jcode": {
    "date": "2026-12-21",
    "long": false,
@@ -1949,6 +1987,11 @@
    "date": "2026-11-02",
    "long": false,
    "text": "FreeToken은 일반 데스크톱과 게이밍 PC 같은 개인 장비에서 데이터센터급 대형 모델을 돌릴 수 있도록 설계된 엣지 특화 MoE(Mixture-of-Experts) 추론 엔진입니다. GPU, CPU, 호스트 메모리를 하나의 유연한 자원처럼 묶어 290B 이상의 프론티어 MoE 모델을 로컬에서 대화형 속도로 실행하는 것을 목표로 합니다. 전문가 모델 캐싱과 VRAM의 동적 재할당을 지원하며, Anthropic 및 OpenAI 호환 API를 제공해 코딩 에이전트와 연동하기도 쉽습니다."
+  },
+  "Gamer92000/echo-dot-assist": {
+   "date": "2026-12-26",
+   "long": true,
+   "text": "echo-dot-assist는 Echo Dot 3, Echo Dot 2, Echo 2 같은 오래된 아마존 에코 기기를 Home Assistant의 로컬 음성 위성으로 바꿔 주는 프로젝트입니다. 아마존의 마이크 처리와 웨이크 워드 엔진은 그대로 쓰고 Alexa만 작은 C 데몬인 hassmic으로 교체하며, ESPHome 또는 Wyoming 방식으로 동작합니다. Music Assistant를 통한 멀티룸 음악 재생과 블루투스 스피커 연결도 지원하고, 클라우드를 거치지 않는다는 점이 특징입니다. 다만 README는 이 코드가 AI가 작성해 감사를 거치지 않았으며, 펌웨어 잠금 해제 과정에서 기기가 벽돌이 될 수 있다고 강하게 경고하고 있습니다."
   },
   "GoogleChrome/modern-web-guidance-src": {
    "date": "2026-11-12",
@@ -2295,6 +2338,11 @@
    "long": true,
    "text": "Trivy는 컨테이너 이미지, 파일 시스템, Git 저장소, 가상 머신 이미지, 쿠버네티스를 대상으로 취약점, 잘못된 설정, 민감 정보, SBOM 등을 찾아내는 범용 보안 스캐너입니다. brew install trivy나 docker run aquasec/trivy 같은 간단한 명령으로 시작할 수 있어 진입 장벽이 낮습니다. GitHub Actions와 쿠버네티스 오퍼레이터 등 여러 도구와 연동되는 점도 실무에서 활용하기 좋은 이유입니다."
   },
+  "armanlife/arman-vpn-client": {
+   "date": "2026-12-26",
+   "long": true,
+   "text": "Arman VPN은 Firefox 계정으로 로그인해 쓰는 비공식 VPN 클라이언트로, Android, Windows, macOS, Linux를 지원합니다. 트래픽은 Mozilla의 서버를 거쳐 전달되며, 광고 없이 무료로 제공된다고 소개되어 있습니다. 계정마다 월 50GB를 쓸 수 있고, 특정 사이트와 앱만 VPN을 건너뛰게 하는 분할 터널링과 Firefox와 비슷한 TLS 지문 사용 같은 기능이 눈에 띕니다. 다만 Mozilla와는 무관한 독립 프로젝트라는 점을 함께 기억해 두면 좋습니다."
+  },
   "ashhart/TensorFold": {
    "date": "2026-11-13",
    "long": false,
@@ -2344,6 +2392,11 @@
    "date": "2026-11-20",
    "long": true,
    "text": "diagram-design은 Claude Code, Codex, GitHub Copilot, Cursor 등 여러 AI 코딩 도구에서 쓸 수 있는 에이전트 스킬로, 다이어그램을 하나의 자체 완결형 HTML과 SVG 파일로 그려 줍니다. 자연어로 아키텍처 다이어그램이나 사분면, 시퀀스 다이어그램을 요청하면 에이전트가 적합한 유형을 골라 파일을 만들며, 사이트의 색상과 폰트를 가져와 브랜드에 맞출 수 있습니다. Mermaid 특유의 어색한 결과물 대신 그림자 없는 편집 디자인을 지향하는 점이 특징입니다."
+  },
+  "ccch1mneyyy/dsh-TUI": {
+   "date": "2026-12-26",
+   "long": false,
+   "text": "dsh-TUI는 DSH의 공식 추천 TUI 플러그인으로, 터미널에서 동작하는 코딩 에이전트 인터페이스를 제공합니다. npm 한 줄 명령으로 설치할 수 있고, Windows용 오프라인 설치 파일도 Releases에서 받을 수 있다고 안내되어 있습니다. /kernel 명령으로 DSH, Claude, Codex를 전환할 수 있고, 좌우 나란히 보이는 diff 카드와 사이드 패널 같은 화면 구성이 특징입니다. ACP 기반 에이전트들도 같은 UI를 공유하도록 지원합니다."
   },
   "cjpais/Handy": {
    "date": "2026-11-02",
@@ -2971,9 +3024,9 @@
    "text": "claude-mem은 Claude Code를 위한 영속적 메모리 압축 시스템으로, 에이전트가 세션 중 수행한 도구 사용 기록을 자동으로 수집하고 AI로 의미 있는 요약을 만든 뒤 이후 세션에 관련 맥락으로 다시 주입합니다. 세션이 끝나거나 다시 연결되어도 프로젝트에 대한 지식을 이어갈 수 있게 해 준다는 점이 핵심입니다. Claude Code뿐 아니라 OpenCode, Codex, Gemini 등 여러 에이전트 환경을 지원한다고 소개되어 있으며, README는 한국어를 포함한 다국어로 제공됩니다."
   },
   "thesysdev/openui": {
-   "date": "2026-12-05",
+   "date": "2026-12-26",
    "long": true,
-   "text": "OpenUI는 특정 프레임워크에 묶이지 않는 생성형 UI 프레임워크로, 스트리밍에 최적화된 간결한 언어인 OpenUI Lang을 중심으로 구성되어 있다. React, Vue, Svelte, Angular용 런타임을 제공하며, React에는 내장 컴포넌트 라이브러리와 채팅 인터페이스까지 포함된다. 모델이 생성한 UI를 토큰이 도착하는 대로 점진적으로 렌더링할 수 있고, README에 따르면 같은 내용을 JSON으로 표현할 때보다 최대 67% 적은 토큰을 쓴다고 한다."
+   "text": "OpenUI는 모델이 생성한 UI를 스트리밍 방식으로 그려 주는 프레임워크 중립적인 Generative UI 프레임워크입니다. 핵심은 OpenUI Lang이라는 간결한 언어로, README에 따르면 같은 내용을 JSON보다 최대 67% 적은 토큰으로 표현합니다. React, Vue, Svelte, Angular, SwiftUI, Jetpack Compose용 런타임을 제공하고, Slack, Microsoft Teams, Discord, Telegram, WhatsApp에서는 마크다운 대신 상호작용하는 네이티브 카드 메시지로 응답할 수 있습니다. 컴포넌트 라이브러리에서 모델 프롬프트를 자동으로 만들어 주는 점도 AI 앱 개발자에게 유용해 보입니다."
   },
   "toeverything/AFFiNE": {
    "date": "2026-11-28",
