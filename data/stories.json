@@ -470,6 +470,39 @@
    ],
    "subheadline": "Commander가 목표를 할 일로 쪼개고 16개 전문 에이전트와 외부 CLI 에이전트를 함께 지휘한다"
   },
+  "Panniantong/Agent-Reach": {
+   "date": "2026-12-28",
+   "headline": "AI 에이전트에 인터넷의 눈을 달아주다",
+   "highlights": [
+    "Twitter, Reddit, YouTube, GitHub, 비리비리, 샤오홍슈 등을 한 도구로 읽고 검색",
+    "무료 오픈소스 로컬 설치와 설치 없는 클라우드 버전(원격 MCP) 두 가지 제공",
+    "Claude Code, Codex, Cursor, OpenClaw, WorkBuddy 등 다양한 에이전트 지원",
+    "읽기 전용 설계, 로그인 상태는 로컬에만 보관",
+    "PyPI 동명 패키지는 별개 프로젝트이므로 GitHub 릴리스로 설치해야 함"
+   ],
+   "image": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/HEAD/docs/wechat-group-qr.jpg",
+   "image_caption": "에이전트 리치(Agent Reach)는 AI 에이전트에 인터넷을 읽는 능력을 더해 준다.",
+   "lead": "깃허브 저장소 Panniantong/Agent-Reach는 AI 에이전트가 Twitter, Reddit, YouTube, GitHub, 비리비리(哔哩哔哩), 샤오홍슈(小红书) 등을 읽고 검색하도록 돕는 무료 오픈소스 도구다. 단순한 제목 검색을 넘어 로그인이 필요한 콘텐츠와 영상 자막까지 다루는 것이 특징이다.",
+   "sections": [
+    {
+     "heading": "무엇인가: 일반 웹 검색이 놓치는 영역을 메운다",
+     "text": "README는 요즘 AI가 대부분 웹 검색 기능을 갖추고 있지만 여전히 막히는 영역이 있다고 설명한다. 로그인해야 전체를 볼 수 있는 샤오홍슈 게시물과 댓글, 채용 공고, 소셜 플랫폼 게시물이 대표적이다. 비리비리와 YouTube의 자막, YouTube 영상과 샤오위주(小宇宙) 팟캐스트의 음성 텍스트 변환도 대상이다. V2EX, 쉐추(雪球) 같은 중국어 커뮤니티와 GitHub 저장소·이슈 토론처럼 구조화된 정보도 포함된다. 저장소 설명은 이를 'one CLI, zero API fees'로 요약한다."
+    },
+    {
+     "heading": "어떻게 쓰나: 명령어 대신 일상어로 요청",
+     "text": "설치 후 사용자는 명령어를 외울 필요 없이 AI에게 자연어로 요청하면 된다. README의 예시는 샤오홍슈에서 특정 제품의 후기와 높은 추천을 받은 댓글을 찾아 달라는 요청, 비리비리나 YouTube 영상의 자막을 뽑아 요점을 정리해 달라는 요청, Reddit과 V2EX의 평가를 장단점 표로 정리해 달라는 요청 등이다. 설치와 업그레이드는 모두 에이전트에게 한 문장을 전달하는 방식으로 이뤄진다. 필요하면 에이전트가 uv라는 도구를 먼저 설치하며, 모든 설정과 로그인 정보는 `~/.agent-reach/` 한 폴더에 모인다."
+    },
+    {
+     "heading": "두 가지 사용 방식",
+     "text": "하나는 무료 오픈소스 로컬 버전이다. Claude Code, Codex, Cursor, OpenClaw, WorkBuddy 등 MCP를 지원하거나 로컬 명령을 실행할 수 있는 에이전트에 설치한다. 다른 하나는 설치가 필요 없는 클라우드 버전이다. ChatGPT나 Claude의 웹·앱 사용자는 커넥터 설정에서 원격 MCP 주소 `https://agent-reach.ai/mcp/`를 추가하고 OAuth 인증을 하면 된다. 클라우드 버전은 60개 이상의 데이터 소스를 추가로 제공하며 더우인(抖音), TikTok, 위챗 공식 계정(微信公众号) 등도 포함한다고 안내한다. 오픈소스 플랫폼은 기본, 선택, 실험 세 단계로 나뉜다. 기본은 설치만 하면 바로 쓸 수 있고, 선택은 요청하면 활성화되며, 실험은 반크롤링 정책으로 언제든 동작이 멈출 수 있다."
+    },
+    {
+     "heading": "안전성과 주의사항",
+     "text": "README는 이 도구가 읽기 전용이라고 밝힌다. 게시, 댓글, 좋아요, 쪽지 전송은 하지 않는다. 로그인 상태는 로컬에만 보관하고 비밀번호 저장소는 읽지 않으며, 에이전트가 대신 로그인하지도 않는다. 다만 Chrome의 기존 로그인 상태를 복사해 쓰므로 부계정 사용을 권장한다. PyPI의 `agent-reach` 패키지는 이 프로젝트와 무관하므로 GitHub 릴리스 주소로 설치해야 하며, 공식 사이트는 `https://agent-reach.ai`뿐이라고 강조한다. 암호화폐 프로젝트와도 관련이 없다고 못박았다. 라이선스는 MIT다."
+    }
+   ],
+   "subheadline": "에이전트 리치(Agent Reach), 샤오홍슈·비리비리·유튜브·레딧을 하나의 CLI로 읽는다"
+  },
   "RinDig/icm-architect": {
    "date": "2026-12-07",
    "headline": "폴더 구조로 에이전트를 설계하는 ICM 스킬",
@@ -2046,6 +2079,11 @@
    "long": true,
    "text": "HKUDS/Vibe-Trading은 AI 에이전트에 종합적인 트레이딩 기능을 더해 주는 개인용 트레이딩 에이전트 프로젝트입니다. 명령어 하나로 설치할 수 있도록 pip 패키지로 배포되며, 최신 릴리스 v0.1.21은 연구 및 트레이딩 엔진을 새로 구성했다고 소개합니다. README에는 팩터 기반 순위 전략, 시가와 종가 신호를 활용한 일간 백테스트, 포트폴리오 비중 알림, 텔레그램과 디스코드 등을 통한 결과 알림 기능이 나와 있습니다. 백테스팅과 퀀트 금융 분야에서 주목받는 프로젝트입니다."
   },
+  "HeyPuter/everything": {
+   "date": "2026-12-28",
+   "long": true,
+   "text": "Everything 프로젝트는 Office, Slack, Photoshop, AutoCAD 같은 상용 소프트웨어를 처음부터 다시 만들어 오픈소스로 공개하는 시도입니다. 문서 편집, 스프레드시트, 협업 메신저, 이미지 편집, CAD 등 여러 분야의 무료 대안 애플리케이션을 하나의 모노레포에서 함께 개발하고 있습니다. 실행을 위해서는 Node.js 22.12 이상이 필요합니다."
+  },
   "HiveForensics-AI/knolo-core": {
    "date": "2026-12-20",
    "long": false,
@@ -2155,6 +2193,11 @@
    "date": "2026-12-19",
    "long": true,
    "text": "PhysicsNeMo는 엔비디아가 공개한 PyTorch 기반 오픈소스 프레임워크로, 물리 머신러닝과 과학적 머신러닝, 과학·공학을 위한 AI 모델을 연구하고 학습하며 배포하는 데 쓰입니다. 기존 PyTorch 작업 흐름을 그대로 유지하면서 아키텍처, 연산자, 데이터 변환을 재사용할 수 있고, ShardTensor로 고해상도 샘플 하나를 여러 GPU에 나눠 처리할 수 있습니다. 항공역학, 기상 예측, 의료, 지구물리 등 분야별 레시피가 함께 제공되는 점도 눈에 띕니다."
+  },
+  "NVIDIA/warp": {
+   "date": "2026-12-28",
+   "long": false,
+   "text": "NVIDIA Warp는 GPU 가속 시뮬레이션, 로보틱스, 머신러닝을 위한 Python 프레임워크입니다. 일반 Python 함수를 JIT 컴파일로 CPU나 GPU에서 실행되는 커널 코드로 변환해 줍니다. 커널은 미분 가능하여 PyTorch, JAX, Paddle 같은 프레임워크와 함께 머신러닝 파이프라인에 쓸 수 있으며, Python 3.11 이상이 필요합니다."
   },
   "NationalSecurityAgency/ghidra": {
    "date": "2026-10-16",
@@ -2761,6 +2804,11 @@
    "long": true,
    "text": "claude-howto는 Claude Code를 처음 쓰는 사람부터 고급 에이전트를 다루는 사용자까지 단계적으로 익힐 수 있도록 만든 시각적 예제 중심 가이드입니다. 슬래시 명령, CLAUDE.md 템플릿, 훅 스크립트, MCP 설정 등을 바로 복사해 프로젝트에 적용할 수 있는 템플릿으로 제공하며, Mermaid 다이어그램으로 각 기능이 내부적으로 어떻게 동작하는지도 설명합니다. 공식 문서가 기능을 나열하는 데 그친다는 점을 보완하려는 학습 자료로, Claude Code를 실무에 활용하려는 개발자에게 유용합니다."
   },
+  "lusor-ai/lusor": {
+   "date": "2026-12-28",
+   "long": false,
+   "text": "Lusor는 Claude, ChatGPT, Cursor 같은 AI 에이전트가 실제 iPhone과 Android 앱을 직접 조작하도록 해주는 도구입니다. 시뮬레이터가 아닌 실제 기기와 클라우드에 호스팅된 폰에서 앱을 다룰 수 있습니다. 안드로이드는 Mac이나 Lusor 계정 없이도 npx lusor-ai로 로컬에서 실행할 수 있습니다."
+  },
   "lz4/lz4": {
    "date": "2026-11-06",
    "long": false,
@@ -2895,6 +2943,11 @@
    "date": "2026-12-15",
    "long": false,
    "text": "openai/plugins는 Codex 플러그인 예제를 모아 둔 저장소로, 각 플러그인은 .codex-plugin/plugin.json 매니페스트와 선택적인 skills, MCP 설정, hooks 같은 파일로 구성됩니다. figma, notion, expo, netlify 등 여러 서비스용 플러그인 예시가 포함되어 있으며, 기본 마켓플레이스와 API 키 로그인 사용자용 마켓플레이스가 따로 있다고 설명합니다. 직접 플러그인을 만들려는 개발자가 구조를 참고하기에 적합한 자료입니다."
+  },
+  "openai/whisper": {
+   "date": "2026-12-28",
+   "long": true,
+   "text": "Whisper는 OpenAI가 공개한 범용 음성 인식 모델로, 다양한 오디오 대규모 데이터로 학습되었습니다. 다국어 음성 인식뿐 아니라 음성 번역과 언어 식별도 하나의 모델로 수행할 수 있는 다중 작업 모델입니다. pip install -U openai-whisper 명령으로 설치할 수 있으며, 시스템에 ffmpeg가 필요합니다."
   },
   "opendatalab/MinerU": {
    "date": "2026-12-27",
@@ -3200,6 +3253,11 @@
    "date": "2026-12-12",
    "long": true,
    "text": "xtool은 Swift로 만든 크로스 플랫폼 Xcode 대체 도구로, Linux, WSL, macOS에서 SwiftPM 패키지를 iOS 앱으로 빌드하고 서명해 기기에 설치할 수 있습니다. Apple Developer Services와 프로그램 방식으로 상호작용하는 기능도 제공합니다. 2.0 베타에는 핫 리로딩, Xcode 프로젝트 빌드, macOS 앱 컴파일 지원이 포함되어 있어, 맥이 없는 환경에서도 iOS 앱 개발을 시도할 수 있다는 점이 눈에 띕니다. 다만 README는 Swift 인터페이스에 대해 CLI만큼의 하위 호환 보장이 없다고 명시하고 있습니다."
+  },
+  "yushui2022/Moltskin-Browser": {
+   "date": "2026-12-28",
+   "long": true,
+   "text": "Moltskin Browser는 패치된 Chromium을 기반으로 만든 오픈소스 안티디텍트 지문 브라우저입니다. 창마다 독립된 프로필, 고유한 하드웨어와 OS 지문, 쿠키, 프록시를 적용해 여러 계정을 따로 운영할 수 있습니다. 또한 Claude Code, Codex, Playwright 같은 AI 에이전트 도구와 MCP로 연동할 수 있고, 로컬 중심으로 동작하며 MIT 라이선스로 배포됩니다."
   },
   "zed-industries/zed": {
    "date": "2026-11-07",
