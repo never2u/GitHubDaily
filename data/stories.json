@@ -100,37 +100,37 @@
    "subheadline": "12개 하네스·61개 제공자를 하나의 로컬 프록시로 묶는 오픈소스 프로젝트"
   },
   "BitterSecurity/Decepticon": {
-   "date": "2026-12-16",
-   "headline": "자율 레드팀 AI 에이전트 데카이콘 공개",
+   "date": "2026-12-29",
+   "headline": "레드팀 자동화 에이전트 '디셉티콘', 실전형 공격 체인 구현 나서",
    "highlights": [
-    "정찰·익스플로잇·권한 상승·횡적 이동·C2까지 실제 공격 체인 수행",
-    "Kali Linux 샌드박스와 이중 네트워크로 격리 실행",
-    "킬체인 단계별 16개 전문 에이전트, 목표마다 새 컨텍스트 사용",
-    "주요 LLM 제공자와 구독 OAuth를 지원하는 폴백 체인",
-    "명시적 서면 승인 없는 시스템에 사용 금지, Apache-2.0 라이선스"
+    "정찰부터 C2까지 실제 공격자 방식의 킬체인을 수행하는 레드팀 전용 에이전트",
+    "16개 전문 에이전트가 킬체인 단계별로 구성, 매 목표마다 새로운 컨텍스트 적용",
+    "Kali Linux 샌드박스와 관리 플레인을 분리한 2-네트워크 아키텍처 채택",
+    "Rust 포팅과 Quantum Agent 런타임 전환이 최우선 로드맵 과제",
+    "데스크톱 앱은 대기자 명단 운영 중이며 모바일 앱은 아직 착수되지 않음"
    ],
    "image": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/HEAD/assets/web-preview/01-workspace.png",
-   "image_caption": "Decepticon 오픈소스 CLI 데모 화면",
-   "lead": "BitterSecurity가 공개한 Decepticon은 정찰부터 권한 상승, 횡적 이동, C2까지 실제 공격자의 방식으로 수행하는 자율 레드팀 에이전트입니다. Docker Compose 기반으로 로컬에서 실행되며 터미널 CLI와 Python SDK를 함께 제공합니다.",
+   "image_caption": "Decepticon의 오픈소스 CLI 데모 화면",
+   "lead": "보안 프로젝트 BitterSecurity가 공개한 Decepticon은 단순 스캔 및 보고서 생성에 그치지 않고 정찰, 익스플로잇, 권한 상승, 횡적 이동, C2까지 실제 공격자의 행동을 재현하는 자율형 레드팀 에이전트다. 현재는 터미널 CLI와 Docker Compose 스택 형태로 배포되고 있으며, 데스크톱 앱은 대기자 명단을 통해 사전 공개를 준비 중이다.",
    "sections": [
     {
-     "heading": "스캐너가 아닌 레드팀 에이전트",
-     "text": "README는 AI와 해킹을 결합한 많은 데모가 nmap을 돌려 보고서를 내는 수준에 그친다고 지적하며, Decepticon은 전문적인 자율 레드팀 에이전트라고 소개합니다. OPPLAN을 읽고 열리는 경로에 따라 피벗과 기법 연계를 통해 목표를 추구합니다. 모든 레드 작전은 운영자가 승인한 대상과 RoE에서 시작합니다. 선택형 Plan 모드를 쓰면 Soundwave의 논의와 7개의 계획 문서가 읽기 전용 RoE와 함께 추가됩니다."
+     "heading": "무엇을 하는가",
+     "text": "Decepticon은 운영자가 승인한 타깃과 RoE(교전수칙)를 바탕으로 OPPLAN을 수행하는 전문 레드팀 에이전트다. 16개의 전문 에이전트가 킬체인 단계별로 구성되어 있으며, 정찰·익스플로잇·후속 공격·취약점 연구·도메인 전문(AD, 클라우드, 스마트컨트랙트, 리버싱 등) 영역을 담당한다. 단순 체크리스트 스캔이 아니라 OPPLAN을 읽고 상황에 따라 경로를 바꾸며 목표를 추적하는 방식으로 작동한다."
     },
     {
-     "heading": "구조와 샌드박스 격리",
-     "text": "네트워크는 둘로 나뉩니다. 관리 영역(decepticon-net)에는 LiteLLM, PostgreSQL, Skillogy, LangGraph가 상시 가동되고, 샌드박스와 C2 서버, 대상은 sandbox-net에 놓입니다. 모든 명령은 Kali Linux 샌드박스 안에서 실행되며, msfconsole, sliver-client, evil-winrm 같은 대화형 도구도 tmux 세션과 자동 프롬프트 감지로 다룹니다. BloodHound CE, Sliver C2, REA/Ghidra 등 전문 워크로드는 오케스트레이터가 ops_start(...)를 호출할 때만 기동합니다. Neo4j는 두 네트워크에 걸쳐 있어 샌드박스에서 얻은 결과를 지식 그래프에 저장할 수 있습니다."
+     "heading": "어떻게 작동하는가",
+     "text": "모든 명령은 Kali Linux 샌드박스 내 tmux 세션에서 실행되며, msfconsole, sliver-client, evil-winrm 같은 실제 인터랙티브 도구를 자동 프롬프트 감지로 다룬다. 아키텍처는 관리 플레인(LiteLLM, PostgreSQL, Skillogy, LangGraph)과 샌드박스 플레인으로 분리된 2-네트워크 구조이며, BloodHound CE, Sliver C2, Ghidra 등 전문 워크로드는 오케스트레이터 호출 시에만 동적으로 구동된다. Neo4j는 양쪽 네트워크에 걸쳐 있어 샌드박스 내에서 발견한 정보를 관리 플레인에 기록한다."
     },
     {
-     "heading": "16개 전문 에이전트와 모델 지원",
-     "text": "에이전트는 킬체인 단계별로 16개가 구성되며 목표마다 새 컨텍스트 윈도우를 사용해 불필요한 누적 정보를 줄입니다. 오케스트레이션, 정찰, 공격, 사후 공격, 취약점 연구와 함께 AD, 클라우드, 스마트 컨트랙트, 리버싱, 분석 전문 에이전트가 있습니다. 모델은 Anthropic, OpenAI, Google Gemini, DeepSeek, xAI, Mistral, OpenRouter, Ollama(로컬) 등을 지원하며 보유한 자격 증명 우선순위에 따라 폴백 체인을 구성합니다. Claude나 ChatGPT 등의 구독 OAuth도 쓸 수 있고 설정은 decepticon onboard로 합니다."
+     "heading": "로드맵과 향후 계획",
+     "text": "프로젝트는 Rust로의 포팅과 에이전트 런타임을 'Quantum Agent'로 전환하는 작업을 최우선 과제로 진행 중이다. 이후 데스크톱 앱, 모바일 앱 출시가 예정돼 있으며, 최종적으로는 공격과 방어가 상호작용하는 AI 보안 시스템 'AutoBot'과의 통합을 목표로 한다. 현재 배포되는 v2.2.2는 Python 기반 langgraph 경로를 사용하지만, 라이브 소스는 이미 Quantum 이미지로 전환을 시작한 상태다."
     },
     {
-     "heading": "사용 방법과 향후 계획",
-     "text": "macOS, Linux, Windows(PowerShell 또는 WSL2)에서 Docker와 Docker Compose v2로 설치합니다. 인터랙티브 CLI는 슬래시 명령, 입력 기록 검색, /resume, /queue 등을 제공합니다. MCP 서버를 등록해 Claude Code나 Codex에서 쓸 수 있고, PyPI의 decepticon 클라이언트 SDK로 에이전트 팩토리, 미들웨어, 도구, 스킬을 가져다 쓸 수도 있습니다. 프로젝트는 Rust 이식과 데스크톱 앱을 준비 중이며, 터미널·브라우저·Ghidra·BloodHound를 한 화면에 모은 웹 워크스페이스를 자체 호스팅 Docker 이미지로 무료 공개할 예정입니다."
+     "heading": "누가 사용할 수 있나",
+     "text": "Docker Compose 환경만 갖추면 CLI로 바로 사용할 수 있고, Claude Code나 Codex 같은 코딩 에이전트에도 MCP 서버로 등록해 연동할 수 있다. 또한 pip로 설치 가능한 클라이언트 SDK 형태로 제공되어, 자체 오케스트레이터나 연구용 통합을 구축하려는 개발자도 활용할 수 있다. Anthropic, OpenAI, Google Gemini, DeepSeek, Ollama 등 다양한 모델 제공자와 구독형 OAuth 인증을 지원한다."
     }
    ],
-   "subheadline": "nmap 실행과 보고서 작성을 넘어 실제 공격 체인을 수행하는 오픈소스 해킹 에이전트"
+   "subheadline": "nmap 스캔 수준 넘어 정찰부터 C2까지 수행하는 오픈소스 AI 해킹 에이전트"
   },
   "Comfy-Org/ComfyUI": {
    "date": "2026-10-19",
@@ -3143,6 +3143,11 @@
    "date": "2026-12-26",
    "long": true,
    "text": "OpenUI는 모델이 생성한 UI를 스트리밍 방식으로 그려 주는 프레임워크 중립적인 Generative UI 프레임워크입니다. 핵심은 OpenUI Lang이라는 간결한 언어로, README에 따르면 같은 내용을 JSON보다 최대 67% 적은 토큰으로 표현합니다. React, Vue, Svelte, Angular, SwiftUI, Jetpack Compose용 런타임을 제공하고, Slack, Microsoft Teams, Discord, Telegram, WhatsApp에서는 마크다운 대신 상호작용하는 네이티브 카드 메시지로 응답할 수 있습니다. 컴포넌트 라이브러리에서 모델 프롬프트를 자동으로 만들어 주는 점도 AI 앱 개발자에게 유용해 보입니다."
+  },
+  "thisnick/agent-wechat": {
+   "date": "2026-12-29",
+   "long": true,
+   "text": "Agent WeChat은 공식 WeChat 앱을 실행하지 않고도 데스크톱, 명령줄(CLI), HTTP API, 그리고 OpenClaw AI 에이전트를 통해 WeChat 계정을 사용할 수 있게 해 주는 Rust 기반 오픈소스 클라이언트다. 공식 WeChat for Linux 구현을 바탕으로 하며, 메시지, 그룹, 사진과 영상, 음성 메시지, 통화 등 일상적인 기능을 API와 CLI로 다룰 수 있도록 설계되었다. GUI 클릭이나 화면 스크래핑 대신 Rust로 WeChat과 직접 통신하는 방식이라 클라이언트 업데이트에 쉽게 깨지지 않는다는 점이 특징이다. 자동화 스크립트나 AI 에이전트가 메신저를 다뤄야 하는 개발자에게 유용한 프로젝트다."
   },
   "toeverything/AFFiNE": {
    "date": "2026-11-28",
